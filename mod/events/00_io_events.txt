@@ -111,6 +111,7 @@ io_events.2 = {
 		if = {
 			limit = { var:io_pending_org = 1 }
 			add_to_global_variable_list = { name = io_un_members target = ROOT }
+			je:je_united_nations ?= { add_involved_country = ROOT }
 		}
 		if = {
 			limit = { var:io_pending_org = 2 }
@@ -150,6 +151,7 @@ io_events.2 = {
 			limit = { var:io_pending_org = 4 }
 			add_to_global_variable_list = { name = io_opec_members target = ROOT }
 			add_modifier = { name = io_opec_member }
+			je:je_opec ?= { add_involved_country = ROOT }
 		}
 		if = {
 			limit = { var:io_pending_org = 5 }

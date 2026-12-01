@@ -538,6 +538,7 @@ io_rejection_cleanup = {
 		if = {
 			limit = { is_target_in_global_variable_list = { name = io_un_members target = this } }
 			remove_list_global_variable = { name = io_un_members target = this }
+			je:je_united_nations ?= { remove_involved_country = prev }
 		}
 		if = {
 			limit = { is_target_in_global_variable_list = { name = io_nato_members target = this } }
@@ -557,6 +558,7 @@ io_rejection_cleanup = {
 			limit = { is_target_in_global_variable_list = { name = io_opec_members target = this } }
 			remove_list_global_variable = { name = io_opec_members target = this }
 			remove_modifier = io_opec_member
+			je:je_opec ?= { remove_involved_country = prev }
 		}
 		if = {
 			limit = { is_target_in_global_variable_list = { name = io_eec_members target = this } }

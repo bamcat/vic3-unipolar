@@ -28,6 +28,7 @@
 
 io_ai_request_join_nato = {
 	is_shown = {
+		NOT = { c:EUR ?= this }
 		is_ai = yes
 		NOT = { is_target_in_global_variable_list = { name = io_nato_members target = this } }
 		OR = {
@@ -151,6 +152,7 @@ io_ai_request_join_g7 = {
 
 io_ai_request_join_opec = {
 	is_shown = {
+		NOT = { c:EUR ?= this }
 		is_ai = yes
 		NOT = { is_target_in_global_variable_list = { name = io_opec_members target = this } }
 		any_scope_state = { has_building = building_oil_rig }
@@ -192,6 +194,7 @@ io_ai_request_join_opec = {
 
 io_ai_request_join_eec = {
 	is_shown = {
+		NOT = { c:EUR ?= this }
 		is_ai = yes
 		NOT = { has_global_variable = io_eec_dissolved }
 		NOT = { is_target_in_global_variable_list = { name = io_eec_members target = this } }
@@ -250,6 +253,7 @@ io_ai_request_join_eec = {
 
 io_ai_request_join_eu = {
 	is_shown = {
+		NOT = { c:EUR ?= this }
 		is_ai = yes
 		has_global_variable = io_eu_formed
 		NOT = { is_target_in_global_variable_list = { name = io_eu_members target = this } }
@@ -308,6 +312,7 @@ io_ai_request_join_eu = {
 
 io_ai_request_join_arab_league = {
 	is_shown = {
+		NOT = { c:EUR ?= this }
 		is_ai = yes
 		NOT = { is_target_in_global_variable_list = { name = io_arab_league_members target = this } }
 		OR = {
@@ -359,6 +364,7 @@ io_ai_request_join_arab_league = {
 
 io_ai_request_join_imf = {
 	is_shown = {
+		NOT = { c:EUR ?= this }
 		is_ai = yes
 		is_country_type = recognized
 		NOT = { is_target_in_global_variable_list = { name = io_imf_members target = this } }
@@ -404,6 +410,7 @@ io_ai_request_join_imf = {
 
 io_ai_request_join_asean = {
 	is_shown = {
+		NOT = { c:EUR ?= this }
 		is_ai = yes
 		NOT = { is_target_in_global_variable_list = { name = io_asean_members target = this } }
 		capital = { is_in_geographic_region = geographic_region_south_east_asia }
@@ -445,6 +452,7 @@ io_ai_request_join_asean = {
 
 io_ai_request_join_saarc = {
 	is_shown = {
+		NOT = { c:EUR ?= this }
 		is_ai = yes
 		NOT = { is_target_in_global_variable_list = { name = io_saarc_members target = this } }
 		capital = { is_in_geographic_region = geographic_region_india }
@@ -482,6 +490,7 @@ io_ai_request_join_saarc = {
 
 io_ai_request_join_cis = {
 	is_shown = {
+		NOT = { c:EUR ?= this }
 		is_ai = yes
 		NOT = { is_target_in_global_variable_list = { name = io_cis_members target = this } }
 		OR = {
@@ -541,6 +550,7 @@ io_ai_request_join_cis = {
 
 io_ai_request_join_who = {
 	is_shown = {
+		NOT = { c:EUR ?= this }
 		is_ai = yes
 		is_country_type = recognized
 		NOT = { is_target_in_global_variable_list = { name = io_who_members target = this } }

@@ -1,6 +1,6 @@
 ﻿l_simp_chinese:
  je_united_nations: "联 合 国"
- je_united_nations_reason: "\n\n 联合国是外交、维持和平和人道主义努力的国际机构. \n\n 安全理事会常任理事国: \n- > [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n- >x id=7/><x x=x=x=x=x=x=x=x=x=x=x9/x9/x10/x10/x><x><x><x><x=x=x=x=x=x=x=x=/12/>x><x><x><x><x><x><x><x><x><x=x=x=x=x=x=x=x=x><x><x><x><x><x><x><x><x><x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x/x=x=x= 联合国是外交、维持和平和人道主义努力的国际机构。 联合国——特别是安全理事会——的决定可直接影响贵国今后的事件。"
+ je_united_nations_reason: "\n\n 联合国是外交、维持和平和人道主义努力的国际机构. \n\n 安全理事会常任理事国: \n- > [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n- >x id=7/><x x=x=x=x=x=x=x=x=x=x=x9/x9/x10/x10/x><x><x><x><x=x=x=x=x=x=x=x=/12/>x><x><x><x><x><x><x><x><x><x=x=x=x=x=x=x=x=x><x><x><x><x><x><x><x><x><x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x/x=x=x= 联合国是外交、维持和平和人道主义努力的国际机构。 联合国，特别是安全理事会，的决定可直接影响贵国今后的事件。"
 
  un_propose_motion_button: "提出一项决议"
  un_propose_motion_button_desc: "提出由所有会员国投票表决的联合国决议。 如果决议获得通过,所有国家将获得五年的生效。 每年只能提议一次。"
@@ -22,7 +22,7 @@
  smd_un_unsc_no_pending_tt: "No membership application pending, and no Security Council application in the past 10 years"
  io_vote_projection_unsc_tt: "#header Projected Security Council vote#!\nPermanent members who would veto us: #negative [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_against_projected')|0]#! out of [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_members')|0]\nAny single permanent member can veto us, but only with a real reason: we are rivals, at war, under embargo, they are antagonistic or belligerent toward us, or relations are poor or worse."
 
- un_events.100.t: "联合国——提出一项决议"
+ un_events.100.t: "联合国，提出一项决议"
  un_events.100.d: "作为联合国会员国, " x id=0 " 可提出一项决议供大会表决。 选择提交辩论的决议。 将通知所有会员国,并可使用联合国日记条目中的按钮进行投票。"
  un_events.100.a: "关于环境保护的决议"
  un_events.100.b: "关于世界和平的决议"
@@ -54,16 +54,16 @@
  un_motion_progress_bar_second_desc: ""
  un_motion_progress_from_yes_votes: ""
 
- un_resolution_environment: "联合国决议——环境保护"
+ un_resolution_environment: "联合国决议，环境保护"
  un_resolution_environment_desc: "联合国通过了一项关于环境保护的决议。 [ROOT.GetCountry.GetName]承诺在今后五年内减少污染并改进环境标准。"
 
- un_resolution_peace: "联合国决议——世界和平"
+ un_resolution_peace: "联合国决议，世界和平"
  un_resolution_peace_desc: "联合国已经通过了一项关于世界和平的决议。 [ROOT.GetCountry.GetName] 在今后五年中减少丑闻和提高外交地位的好处。"
 
- un_resolution_economy: "联合国决议——经济发展"
+ un_resolution_economy: "联合国决议，经济发展"
  un_resolution_economy_desc: "联合国已通过一项关于经济发展的决议。 [ROOT.GetCountry.GetName] 获得反映今后五年国际经济合作的建筑和投资奖金。"
 
- un_resolution_technology: "联合国决议——教科文组织技术"
+ un_resolution_technology: "联合国决议，教科文组织技术"
  un_resolution_technology_desc: "联合国已经通过了一项关于技术和教育的决议。 [ROOT.GetCountry.GetName] 今后五年可享受更好的教育机会和流行资格。"
 
  sb_request_peacekeepers: "请求联合国维持和平人员"
@@ -113,18 +113,18 @@
  defense_attache_desc: "向目标国家的武装部队派驻军事顾问和联络官。 目标积累了经验并减少了军事费用;来源增加了影响力和外交地位。 来源国必须保持比目标更大的电能投射."
 
  cultural_exchange: "文化交流"
- cultural_exchange_desc: "建立正式的文化交流方案——共享展览,学术方案,以及人与人的联系. 这两个国家都获得了声望、影响力,对移民更具吸引力。"
+ cultural_exchange_desc: "建立正式的文化交流方案，共享展览,学术方案,以及人与人的联系. 这两个国家都获得了声望、影响力,对移民更具吸引力。"
 
  research_partnership: "研究伙伴关系"
  research_partnership_desc: "正式协议共享研究方案和学术机构. 两国都受益于研究速度的提高和技术传播。 要求双方至少是公认的权力."
 
  human_development_collaboration: "人类发展协作"
- human_development_collaboration_desc: "较富裕的国家为目标中的发展方案提供资金——保健、教育、福利。 来源支付不断的费用,以换取影响力和声望。 如果来源国的经济低于目标,协议就会破裂。"
+ human_development_collaboration_desc: "较富裕的国家为目标中的发展方案提供资金，保健、教育、福利。 来源支付不断的费用,以换取影响力和声望。 如果来源国的经济低于目标,协议就会破裂。"
 
  research_partnership_rank_tt: "两国必须至少是公认的建立研究伙伴关系的权力"
 
  financial_sanctions: "金融制裁"
- financial_sanctions_desc: "切断了[ROOT.GetCountry.GetName]与目标的财务关系——阻碍进入信贷市场,限制证券交易. 目标银行和金融部门将遭受重大损失。"
+ financial_sanctions_desc: "切断了[ROOT.GetCountry.GetName]与目标的财务关系，阻碍进入信贷市场,限制证券交易. 目标银行和金融部门将遭受重大损失。"
 
  condemn: "谴责"
  condemn_desc: "正式公开谴责目标国家的行为。 目标受到声望、合法性和外交声誉的长期打击。 要求目标具有显著的不光彩."
@@ -171,9 +171,9 @@
  un_condemnation_target: "联合国谴责"
  un_condemnation_target_desc: "联合国已正式谴责 " x id=0 " 。 特权、合法性和外交声誉都受到影响。 5年来,谴责一直记录在案。"
 
- un_je_voting_sanctions_tt: "#bold 联合国制裁投票——进行中。 #! 安全理事会一常任理事国已提议对[GetGlobalVariable('un_sanction_target').GetCountry.GetName]实行制裁。 用下面的"Yay"或"Nay"按钮来投出你的选票. 如果动议通过,目标将面临五年的严厉经济处罚."
+ un_je_voting_sanctions_tt: "#bold 联合国制裁投票，进行中。 #! 安全理事会一常任理事国已提议对[GetGlobalVariable('un_sanction_target').GetCountry.GetName]实行制裁。 用下面的"Yay"或"Nay"按钮来投出你的选票. 如果动议通过,目标将面临五年的严厉经济处罚."
 
- un_je_voting_condemnation_tt: "#bold 联合国谴责投票——在表决中。 #! 安全理事会一常任理事国已提议正式谴责 " x id=2/ " 。 用下面的"Yay"或"Nay"按钮来投出你的选票. 如果动议通过,目标将遭受对其威望和合法性的长期损害。"
+ un_je_voting_condemnation_tt: "#bold 联合国谴责投票，在表决中。 #! 安全理事会一常任理事国已提议正式谴责 " x id=2/ " 。 用下面的"Yay"或"Nay"按钮来投出你的选票. 如果动议通过,目标将遭受对其威望和合法性的长期损害。"
 
  un_je_under_sanctions_tt: "@warning! #bold [ROOT.GetCountry.GetName]目前受到联合国制裁。 #! 国际社会投票决定对[ROOT.GetCountry.GetName]实施经济处罚。 银行业吞吐量,投资量和建筑业被严重削减. 制裁将一直有效,直至到期。"
 
@@ -225,7 +225,7 @@
  un_vetoed_desc: "“x id=0”动议被“x id=1”否决。"
 
  je_european_union: "欧洲联盟"
- je_european_union_reason: "欧洲联盟是现代最雄心勃勃的政治和经济项目之一。 欧盟以经济一体化、共同治理和集体安全等原则为基础,为其成员国提供了共同市场、协调的贸易政策以及决定非洲大陆未来的席位。 成员资格带来了商品、服务、资本和人员自由流动的希望——一个前所未有的繁荣机会。 然而,欧盟并非没有挑战。 各成员必须主持复杂的谈判,遵守超国家规章,并妥协国家主权要素。 更深入地融合,每个成员的命运与集体的命运联系得越多.\n\n 一个国家能否在欧盟内兴起或斗争,取决于它能否在国家利益与共同利益之间取得平衡,在联盟内形成一条旨在超越其各部分之和的道路。"
+ je_european_union_reason: "欧洲联盟是现代最雄心勃勃的政治和经济项目之一。 欧盟以经济一体化、共同治理和集体安全等原则为基础,为其成员国提供了共同市场、协调的贸易政策以及决定非洲大陆未来的席位。 成员资格带来了商品、服务、资本和人员自由流动的希望，一个前所未有的繁荣机会。 然而,欧盟并非没有挑战。 各成员必须主持复杂的谈判,遵守超国家规章,并妥协国家主权要素。 更深入地融合,每个成员的命运与集体的命运联系得越多.\n\n 一个国家能否在欧盟内兴起或斗争,取决于它能否在国家利益与共同利益之间取得平衡,在联盟内形成一条旨在超越其各部分之和的道路。"
 
  eu_events.1.t: "对欧洲联盟的邀请"
  eu_events.1.d: "欧洲联盟已邀请我国作为正式成员加入。"
@@ -283,10 +283,10 @@
  je_imf_loan_reason: "国际货币基金组织的贷款已延长至[ROOT.GetCountry.GetName]。 作为紧急融资的交换条件,国家接受了一些重大条件:高利率、强制性自由贸易和对承接基金的大国的义务。"
 
  imf_je_obligations_active_tt: "大国义务仍然有效。 外国债权人保持对关键经济政策决定的影响力。"
- imf_je_obligations_met_tt: "大国义务已经履行。 该国保留充分的经济主权——尽管贷款条件仍然有效。"
+ imf_je_obligations_met_tt: "大国义务已经履行。 该国保留充分的经济主权，尽管贷款条件仍然有效。"
 
  decision_leave_imf: "离开货币基金组织"
- decision_leave_imf_desc: "退出国际货币基金组织. 如果该国面临破产,将不再有资格获得货币基金组织的贷款支助,但将不受债权人义务和干涉。 此决定不能被倒转 。 <x id=0/\\\ x id=1> 注:持有IMF现行贷款时不能离开."
+ decision_leave_imf_desc: "退出国际货币基金组织。如果国家濒临破产，将不再有资格获得基金组织的贷款支持，但也将摆脱债权人的义务和干预。此决定不可撤销。\n\n注意：持有未偿还的基金组织贷款时无法退出。"
  imf_cannot_leave_while_indebted_tt: "在有贷款时不能离开IMF"
 
  imf_button_pay_obligations_name: "支付债务"
@@ -295,16 +295,16 @@
  imf_obligations_paid_tt: "债务提前偿还。 大权力关系改善."
 
  imf_events.1.t: "货币基金组织的干预"
- imf_events.1.d: "[ROOT.GetCountry.GetName] 的金库处于危机之中。 债务已达到使市场紧张和债权人谨慎的水平。 国际货币基金组织已注意到——并已派遣一个代表团提供紧急融资。 条件并不慷慨。 利率将定为惩罚性水平。 不论现行经济政策如何,该国都必须实行自由贸易。 而承接基金的大国会期望某些义务得到履行. 但是,替代办法——在没有安全网的情况下走向彻底破产——可能更糟。"
+ imf_events.1.d: "[ROOT.GetCountry.GetName] 的金库处于危机之中。 债务已达到使市场紧张和债权人谨慎的水平。 国际货币基金组织已注意到，并已派遣一个代表团提供紧急融资。 条件并不慷慨。 利率将定为惩罚性水平。 不论现行经济政策如何,该国都必须实行自由贸易。 而承接基金的大国会期望某些义务得到履行. 但是,替代办法，在没有安全网的情况下走向彻底破产，可能更糟。"
  imf_events.1.f: "主权和偿付能力很少同时存在。"
- imf_events.1.a: "接受贷款——我们需要资金。"
- imf_events.1.b: "拒绝——我们将管理自己的事务"
+ imf_events.1.a: "接受贷款，我们需要资金。"
+ imf_events.1.b: "拒绝，我们将管理自己的事务"
 
  imf_events.2.t: "货币基金组织贷款延期"
  imf_events.2.d: "[SCOPE.sCountry('imf_debtor_scope').GetName]已接受基金组织的一揽子贷款。 作为支持该基金的大国之一, " x id=1/ " 现在承担债务国的义务。 这一安排既涉及战略问题,也涉及经费问题。"
  imf_events.2.f: "债务是一种外交形式。"
  imf_events.2.a: "好,这让我们有影响力"
- imf_events.2.b: "不幸——强加的条件太苛刻了."
+ imf_events.2.b: "不幸，强加的条件太苛刻了."
 
  imf_events.3.t: "货币基金组织方案完成"
  imf_events.3.d: "在接受货币基金组织贷款五年后, " x id=0 " 已履行其方案义务。 利息已经支付,条件已经维持,大国债权人也满意。 该国从恢复主权的经验中脱颖而出,人们所希望的是,其财政比其开始时更有秩序。"
@@ -312,20 +312,20 @@
  imf_events.3.a: "我们通过它"
 
  imf_events.4.t: "退出货币基金组织"
- imf_events.4.d: "[ROOT.GetCountry.GetName]正在退出国际货币基金组织。 该决定反映了一种信念,即成员资格的代价——危机期间的条件、义务、经济主权的丧失——超过获得紧急融资的好处。 诸大国不乐. 如果[ROOT.GetCountry.GetName]再接近破产,就不会有安全网。"
+ imf_events.4.d: "[ROOT.GetCountry.GetName]正在退出国际货币基金组织。 该决定反映了一种信念,即成员资格的代价，危机期间的条件、义务、经济主权的丧失，超过获得紧急融资的好处。 诸大国不乐. 如果[ROOT.GetCountry.GetName]再接近破产,就不会有安全网。"
  imf_events.4.f: "独立是有代价的。 依赖性也是"
- imf_events.4.a: "我们孤立无援——我们应该"
+ imf_events.4.a: "我们孤立无援，我们应该"
 
  imf_events.5.t: "一个国家离开了货币基金组织"
- imf_events.5.d: "[SCOPE.sCountry('imf_leaver_scope').GetName]已退出国际货币基金组织。 这一决定是对国际金融秩序的斥责——并表明`x id=1' 无论好坏,都打算规划自己的经济道路。"
+ imf_events.5.d: "[SCOPE.sCountry('imf_leaver_scope').GetName]已退出国际货币基金组织。 这一决定是对国际金融秩序的斥责，并表明`x id=1' 无论好坏,都打算规划自己的经济道路。"
  imf_events.5.f: "少一个债务人。 少一个杠杆。"
  imf_events.5.a: "已注意到"
 
  imf_events.10.t: "战争债券"
- imf_events.10.d: "随着国库紧张和战争不断,财政部提出了紧急措施:发行战争债券。 将邀请公民和投资者向国家出借资金,以换取未来用利息还款,并立即提供现金注入,以资助战争努力。 债券将起作用——但它们是债务,而债务在战时很快会化为乌有。 随着资金流入军事机器,供应消耗会增加。"
+ imf_events.10.d: "随着国库紧张和战争不断,财政部提出了紧急措施:发行战争债券。 将邀请公民和投资者向国家出借资金,以换取未来用利息还款,并立即提供现金注入,以资助战争努力。 债券将起作用，但它们是债务,而债务在战时很快会化为乌有。 随着资金流入军事机器,供应消耗会增加。"
  imf_events.10.f: "一国借取取取其后来来保卫其现在."
  imf_events.10.a: "发行债券,我们现在需要钱"
- imf_events.10.b: "衰落——我们不会抵押我们的未来"
+ imf_events.10.b: "衰落，我们不会抵押我们的未来"
 
  imf_loan_modifier: "货币基金组织贷款条件"
  imf_loan_modifier_desc: "货币基金组织贷款到位。 利率高得要命,自由贸易是强制性的。 外国投资流入,但经济主权受到限制,合法性受到损害。"
@@ -337,7 +337,7 @@
  imf_refused_loan_modifier_desc: "该国拒绝了货币基金组织的援助,并将单独管理其债务。 信贷条件因此恶化。"
 
  imf_post_loan_stability: "方案后恢复"
- imf_post_loan_stability_desc: "货币基金组织的方案已经结束。 在履行其义务后,政府获得了一定程度的信誉——国家财政状况较好."
+ imf_post_loan_stability_desc: "货币基金组织的方案已经结束。 在履行其义务后,政府获得了一定程度的信誉，国家财政状况较好."
 
  imf_left_modifier: "基金组织外"
  imf_left_modifier_desc: "该国已退出货币基金组织。 它没有债权人义务,但与国际紧急融资隔绝。 投资流量减少。"
@@ -349,7 +349,7 @@
  war_bonds_refused_modifier_desc: "政府拒绝发行战争债券. 财政纪律得以维持,但军队感到紧张。"
 
  un_events.6.t: "我们的部队从联合国特派团返回"
- un_events.6.d: "[ROOT.GetCountry.GetAdjective]部队已完成在联合国维持和平特派团的服务,正在回国。 这一贡献在军事上是有限的,但在外交上是有意义的—— " x id=1/ " 。 将军归来."
+ un_events.6.d: "[ROOT.GetCountry.GetAdjective]部队已完成在联合国维持和平特派团的服务,正在回国。 这一贡献在军事上是有限的,但在外交上是有意义的，" x id=1/ " 。 将军归来."
  un_events.6.a: "欢迎回家"
 
  un_peacekeeping_contribution: "联合国维持和平贡献"
@@ -357,13 +357,13 @@
 
  un_events.300.t: "联合国决议获得通过"
  un_events.300.d: "大会已商定一项决议,以解决世界性问题并协调关于特定专题的全球合作。"
- un_events.300.f: "该决议具有国际共识的份量——就价值而言。"
+ un_events.300.f: "该决议具有国际共识的份量，就价值而言。"
  un_events.300.a: "已注意到"
 
  UN_RES_DESC_ENVIRONMENT: "#bold 关于环境保护的分辨率 #!\n 成员国承诺协调环境标准和可持续资源管理. \n\n#tooltip_separator!\n@green_checkmark! 所有国家都收到#bold联合国环境溶液#!修改剂,为期12个月。"
  UN_RES_DESC_PEACE: "#bold 关于世界和平的决议 #!\n 大会重申对和平解决争端和减少国家间冲突的承诺. \n\n#tooltip_separator!\n@green_checkmark! 所有国家都得到#bold联合国和平决议#!修改文本,为期12个月。"
  UN_RES_DESC_ECONOMY: "#bold 关于经济发展的解决方案 #!\n 成员国支持对发展中经济体的协调投资和降低贸易壁垒. \n\n#tooltip_separator!\n@green_checkmark! 所有国家都收到#bold联合国经济发展决议#!修改文本,为期12个月。"
- UN_RES_DESC_TECHNOLOGY: "#bold UNESCO Technology resolution #!<x id=2/ 大会为成员国之间的技术共享和合作科学研究建立了框架. \n\n#tooltip_separator!\n@green_checkmark! 所有国家都得到#bold联合国技术分辨率#!修改器,为期12个月。"
+ UN_RES_DESC_TECHNOLOGY: "#bold 联合国教科文组织技术决议#!\n联合国大会为成员国之间的技术共享和科学研究合作建立框架。\n\n#tooltip_separator!\n@green_checkmark! 所有国家获得为期12个月的#bold 联合国技术决议#!修正。"
 
  un_events.301.t: "联合国决议未能通过"
  un_events.301.d: "提交联合国大会的动议未能获得必要的多数。 决议被否决,届会休会后无结果。\n\n不执行任何措施。 提案国代表团已表示失望。 其他人没有。"
@@ -407,7 +407,7 @@
 
  io_nato_name: "北大西洋公约组织"
  io_nato_abbreviation: "北约"
- io_nato_desc: "[concept_nato]是一个成立于1949年的"x id=1/",在集体防御中约束北美和欧洲国家. 对一名成员的武装攻击被视为对所有成员的攻击。 北约协调联合军事演习,使装备标准化并维持综合指挥结构。"
+ io_nato_desc: "[concept_nato]是一个成立于1949年的"x id=1/"在集体防御中约束北美和欧洲国家. 对一名成员的武装攻击被视为对所有成员的攻击。 北约协调联合军事演习,使装备标准化并维持综合指挥结构。"
 
  io_g7_name: "七国集团"
  io_g7_abbreviation: "7国集团"
@@ -423,7 +423,7 @@
 
  io_arab_league_name: "阿拉伯联盟"
  io_arab_league_abbreviation: "阿盟"
- io_arab_league_desc: "`x id=0'是阿拉伯国家的 " x id=1 " ,促进成员国之间的政治、经济、文化和社会合作。 联盟协调有关共同利益事项的政策并调解阿拉伯国家之间的争端。"
+ io_arab_league_desc: "`x id=0'是阿拉伯国家的 " x id=1 "促进成员国之间的政治、经济、文化和社会合作。 联盟协调有关共同利益事项的政策并调解阿拉伯国家之间的争端。"
 
  io_imf_name: "国际货币基金组织"
  io_imf_abbreviation: "货币基金组织"
@@ -441,7 +441,7 @@
  io_saarc_desc: "`x id=0'是南亚国家之间旨在区域合作、发展协调和多边对话的 " x id=1/ " 。"
 
  io_cis_name: "独立国家联合体"
- io_cis_desc: "后苏联国家之间的"x id=0"是"x id=1/",专注于区域协商,经济协调,以及务实的政府间合作."
+ io_cis_desc: "后苏联国家之间的"x id=0"是"x id=1/"专注于区域协商,经济协调,以及务实的政府间合作."
 
  io_who_name: "世界卫生组织"
  io_who_abbreviation: "卫生组织"
@@ -454,7 +454,7 @@
  io_treaty_cwc_desc: "《化学武器公约》是一项禁止发展、生产、获取、储存、保留、转让和使用化学武器的 " x id=0 " 公约。 签署国同意在国际核查下销毁现有储存。"
 
  io_treaty_npt_name: "不扩散条约"
- io_treaty_npt_desc: "《不扩散核武器条约》是一项 " x id=0 " ,旨在防止核武器扩散,促进裁军并便利在国际保障监督下和平利用核能。"
+ io_treaty_npt_desc: "《不扩散核武器条约》是一项 " x id=0 "旨在防止核武器扩散,促进裁军并便利在国际保障监督下和平利用核能。"
 
  io_treaty_bwc_name: "《生物武器公约》"
  io_treaty_bwc_desc: "《生物武器公约》禁止发展、生产和储存生物和毒素武器。 这是第一个禁止一整类武器的多边裁军条约。"
@@ -520,7 +520,7 @@
  concept_nongovernmental_organization_desc: "非政府组织是独立的机构,在国际上运作,不受任何政府控制。 所有国家默认都附属于非政府组织。 政府可选择禁止、容忍或补贴这些影响非政府组织的意见和它们提供的利益。"
 
  concept_international_treaty: "国际条约"
- concept_international_treaty_desc: "国际条约是主权国家之间具有约束力的正式协定。 与 " x id=0 " 不同,条约并不要求持续组织成员资格——一个国家不是签署国就是不是。 签字者享受外交利益,而退出则会损害与其他签字者的关系."
+ concept_international_treaty_desc: "国际条约是主权国家之间具有约束力的正式协定。 与 " x id=0 " 不同,条约并不要求持续组织成员资格，一个国家不是签署国就是不是。 签字者享受外交利益,而退出则会损害与其他签字者的关系."
 
  international_treaty_type:0 "[concept_international_treaty]"
  concept_free_trade_agreement: "自由贸易协定"
@@ -539,13 +539,13 @@
  concept_cooperative_agreement_desc: "合作协定是侧重于广泛的多边外交的 " x id=0 " 。 与其他组织类型不同,合作协议并不直接提供修改语. 它们通过决议和倡议发挥影响力。"
 
  concept_united_nations: "联 合 国"
- concept_united_nations_desc: "联合国是世界各国的 " xid=0 " ,致力于维护国际和平与安全与合作。"
+ concept_united_nations_desc: "联合国是世界各国的 " xid=0 "致力于维护国际和平与安全与合作。"
 
  concept_nato: "北约"
  concept_nato_desc: "北大西洋公约组织是一个在集体防御中具有约束力的北美和欧洲国家。"
 
  concept_g7: "7国集团"
- concept_g7_desc: "七国集团是世界上最大的发达经济体的 "x id=0",协调财政和货币政策。"
+ concept_g7_desc: "七国集团是世界上最大的发达经济体的 "x id=0"协调财政和货币政策。"
 
  concept_opec: "欧佩克"
  concept_opec_desc: "石油输出国组织是一个协调主要石油生产国石油政策的 " x id=0 " 组织。"
@@ -901,3 +901,4 @@
  notification_smd_un_condemnation_passed_name:0 "联合国谴责获得通过"
  notification_smd_un_condemnation_passed_desc:0 "联合国已正式谴责[GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName]。"
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
+ smd_io_eu_cannot_join_tt:0 "欧洲联盟是超国家机构，不能加入国际组织。"

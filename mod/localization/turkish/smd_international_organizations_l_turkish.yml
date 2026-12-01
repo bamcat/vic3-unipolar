@@ -1,6 +1,6 @@
 ﻿l_turkish:
  je_united_nations: "Birleşmiş Milletler"
- je_united_nations_reason: "\n\n Birleşmiş Milletler, diplomasi, barışgücü ve insani çabalar için uluslararası bir beden olarak hizmet eder.\n\n\n [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n\n\n\n[GetGlobalVariable('permanent_members_3').GetCountry.GetName]\n\n\n\n\n<x id=><x id=><x id= Birleşmiş Milletler, diplomasi, barışgücü ve insani çabalar için uluslararası bir beden olarak hizmet ediyor. UN tarafından kararlar - özellikle Güvenlik Konseyi - ülkenizde gelecekteki olayları doğrudan etkileyebilir."
+ je_united_nations_reason: "\n\nBirleşmiş Milletler diplomasi, barışı koruma ve insani yardım çalışmaları için uluslararası bir kuruluş olarak hizmet eder.\n\nGüvenlik Konseyi Daimi Üyeleri:\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]\n\n\nBirleşmiş Milletler diplomasi, barışı koruma ve insani yardım çalışmaları için uluslararası bir kuruluş olarak hizmet eder. BM'nin, özellikle de Güvenlik Konseyi'nin kararları ülkenizdeki gelecek olayları doğrudan etkileyebilir."
 
  un_propose_motion_button: "Bir Karar"
  un_propose_motion_button_desc: "Tüm üye devletlerin oy kullanması için bir UN kararı. Karar geçerse, tüm ülkeler beş yıl boyunca etkilerini alacak. Sadece yılda bir kez önerilebilir."
@@ -22,16 +22,16 @@
  smd_un_unsc_no_pending_tt: "No membership application pending, and no Security Council application in the past 10 years"
  io_vote_projection_unsc_tt: "#header Projected Security Council vote#!\nPermanent members who would veto us: #negative [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_against_projected')|0]#! out of [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_members')|0]\nAny single permanent member can veto us, but only with a real reason: we are rivals, at war, under embargo, they are antagonistic or belligerent toward us, or relations are poor or worse."
 
- un_events.100.t: "Birleşmiş Milletler – Bir Karar Vermek"
+ un_events.100.t: "Birleşmiş Milletler, Bir Karar Vermek"
  un_events.100.d: "Birleşmiş Milletler üyesi olarak [ROOT.GetCountry.GetName] Genel Kurul'un oy kullanması için bir karar önerebilir. Tartışmayı sunmak için karar seçin. Tüm üye devletler, Birleşmiş Milletler dergisindeki düğmeleri kullanarak bilgilendirilecektir."
  un_events.100.a: "Çevre Koruma Hakkında Karar"
  un_events.100.b: "Dünya Barışı Hakkında Karar"
  un_events.100.c: "Ekonomik Kalkınma Hakkında Karar"
  un_events.100.e: "UNESCO Teknolojisi Hakkında Karar"
 
- un_events.101.t: "Birleşmiş Milletler – Debate altında Karar"
+ un_events.101.t: "Birleşmiş Milletler, Debate altında Karar"
  un_events.101.d: "Birleşmiş Milletler Genel Kurulunda bir karar önerilmiştir. [ROOT.GetCountry.GetName] Birleşmiş Milletler dergisindeki Yay veya Yok düğmeleri kullanarak oylarını alabilir. Kalıcı Güvenlik Konseyi üyeleri çifte ağırlık oy kullandılar. Sonuç 120 gün içinde açıklanacaktır."
- un_events.101.a: "Understood – biz kasıtlı olacağız"
+ un_events.101.a: "Understood, biz kasıtlı olacağız"
 
  un_motion_passed: "Birleşmiş Milletler Kararı Geçti"
  un_motion_passed_desc: "Birleşmiş Milletler kararı geçti. [ROOT.GetCountry.GetName] önümüzdeki beş yıl boyunca etkilerini alacak."
@@ -54,16 +54,16 @@
  un_motion_progress_bar_second_desc: ""
  un_motion_progress_from_yes_votes: ""
 
- un_resolution_environment: "Birleşmiş Milletler Kararı – Çevre Koruma"
+ un_resolution_environment: "Birleşmiş Milletler Kararı, Çevre Koruma"
  un_resolution_environment_desc: "Birleşmiş Milletler çevresel koruma konusunda bir karar aldı. [ROOT.GetCountry.GetName], önümüzdeki beş yıl boyunca kirliliğin üretimini azaltmaya ve çevresel standartları geliştirmeye karar verdi."
 
- un_resolution_peace: "Birleşmiş Milletler Kararı – Dünya Barışı"
+ un_resolution_peace: "Birleşmiş Milletler Kararı, Dünya Barışı"
  un_resolution_peace_desc: "Birleşmiş Milletler dünya barışı konusunda bir karar aldı. [ROOT.GetCountry.GetName] daha düşük infamy neslinden gelen avantajlar ve önümüzdeki beş yıl boyunca ayakta kalan diplomatik gelişme."
 
  un_resolution_economy: "Birleşmiş Milletler Çözümü - Ekonomik Kalkınma"
  un_resolution_economy_desc: "Birleşmiş Milletler ekonomik gelişme konusunda bir karar aldı. [ROOT.GetCountry.GetName] önümüzdeki beş yıl boyunca uluslararası ekonomik işbirliğini yansıtan inşaat ve yatırım bonuslarını alır."
 
- un_resolution_technology: "UN Decision – UNESCO Teknolojisi"
+ un_resolution_technology: "UN Decision, UNESCO Teknolojisi"
  un_resolution_technology_desc: "Birleşmiş Milletler teknoloji ve eğitim konusunda bir karar aldı. [ROOT.GetCountry.GetName] Gelecek beş yıl boyunca gelişmiş eğitim erişim ve pop niteliklerinden yararlanır."
 
  sb_request_peacekeepers: "Birleşmiş Milletler Barışgücü İstemesi"
@@ -149,7 +149,7 @@
  condemn_requires_infamy_tt: "Hedefin dikkat çekici olması gerekir"
  propose_un_sanctions_perm_member_tt: "Sadece kalıcı Güvenlik Konseyi üyeleri BM yaptırımları veya mahkumları önerebilir"
 
- un_events.102.t: "Birleşmiş Milletler – Sanctions Oy"
+ un_events.102.t: "Birleşmiş Milletler, Sanctions Oy"
  un_events.102.d: "Güvenlik Konseyi'nin daimi bir üyesi, bir üye durumuna karşı bir karar önerdi. [ROOT.GetCountry.GetName] Birleşmiş Milletler dergisindeki Yay veya Yok düğmeleri kullanarak oylarını alabilir. Sonuç 120 gün içinde açıklanacaktır."
  un_events.102.a: "Dikkatlice dikkatli olacağız"
 
@@ -314,7 +314,7 @@
  imf_events.4.t: "IMF'den vazgeçmek"
  imf_events.4.d: "[ROOT.GetCountry.GetName] Uluslararası Para Fonu'ndan çekilir. Karar, üyeliğin maliyetlerinin - bir kriz sırasında ekonomik egemenliğin kaybı - acil finansmana erişimin faydalarına bağlı olarak \n\n Büyük güçler memnun olmayacak. Ve [ROOT.GetCountry.GetName] bir daha iflasa yaklaşmalı, güvenlik ağı olmayacak."
  imf_events.4.f: "Bağımsızlık bir fiyata sahiptir. Bu yüzden bağımlılık yapar."
- imf_events.4.a: "Yalnız duruyoruz – gerektiği gibi"
+ imf_events.4.a: "Yalnız duruyoruz, gerektiği gibi"
 
  imf_events.5.t: "Bir Ülke IMF'den ayrıldı"
  imf_events.5.d: "[SCOPE.sCountry('imf_leaver_scope').GetName] Uluslararası Para Fonu'ndan geri çekildi. Karar, uluslararası finansal düzenine geri dönüşmektedir - ve [SCOPE.sCountry('imf_leaver_scope').GetName] Kendi ekonomik dersini daha iyi veya daha kötüsü için yayınlamayı amaçlamaktadır."
@@ -325,7 +325,7 @@
  imf_events.10.d: "treasury ve devam eden savaşla, Maliye Bakanlığı acil bir önlem önerdi: savaş tahvillerinin ihraç edilmesi. Vatandaşlar ve yatırımcılar gelecekteki geri ödeme için ülkeye para vermeye davet edilecek, savaş çabasını finanse etmek için acil bir nakit enjeksiyonu sağlayacaktır.\n\n tahviller çalışacak - ama onlar borçtur ve savaş zamanında bileşiklerde borç hızla. Tedarik tüketimi, para askeri makineye kadar yükselecektir."
  imf_events.10.f: "Bir ulus, bugünküni savunmak için geleceğine karşı ödünç alır."
  imf_events.10.a: "tahviller - şimdi paraya ihtiyacımız var"
- imf_events.10.b: "Decline – geleceğimizi ipoteklemeyeceğiz"
+ imf_events.10.b: "Decline, geleceğimizi ipoteklemeyeceğiz"
 
  imf_loan_modifier: "IMF Kredi Koşulları"
  imf_loan_modifier_desc: "Bir IMF kredisi yerindedir. İlgi oranları oldukça yüksek ve ücretsiz ticaret zorunludur. Yabancı yatırımlar akıyor, ancak ekonomik egemenlik kısıtlanıyor ve meşruiyet acı çekiyor."
@@ -901,3 +901,4 @@
  notification_smd_un_condemnation_passed_name:0 "BM Kınaması Kabul Edildi"
  notification_smd_un_condemnation_passed_desc:0 "Birleşmiş Milletler [GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName] ülkesini resmen kınadı."
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
+ smd_io_eu_cannot_join_tt:0 "Avrupa Birliği uluslarüstü bir kuruluştur ve uluslararası örgütlere katılamaz."

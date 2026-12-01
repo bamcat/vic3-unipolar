@@ -363,6 +363,7 @@ cartel_button_deploy_general = {
 	}
 
 	effect = {
+		custom_tooltip = smd_cartel_general_bar_effects_tt
 		trigger_event = { id = cartel_fight.11 popup = yes }
 	}
 
@@ -382,6 +383,7 @@ mdw_button_declare_war = {
 	}
 
 	effect = {
+		custom_tooltip = smd_mdw_declare_war_bar_tt
 		set_variable = mdw_war_declared
 		trigger_event = { id = mdw_events.1 popup = yes }
 	}
@@ -413,6 +415,7 @@ mdw_button_deploy_commander = {
 	}
 
 	effect = {
+		custom_tooltip = smd_mdw_commander_bar_effects_tt
 		trigger_event = { id = mdw_events.2 popup = yes }
 	}
 

@@ -119,6 +119,9 @@ wot_coalition.10 = {
 	option = {
 		name = wot_coalition.10.a
 		default_option = yes
+		ai_chance = {
+			base = 100
+		}
 
 		custom_tooltip = wot_pakistan_cooperate_tt
 
@@ -138,6 +141,9 @@ wot_coalition.10 = {
 
 	option = {
 		name = wot_coalition.10.b
+		ai_chance = {
+			base = 0
+		}
 
 		custom_tooltip = wot_pakistan_refuse_tt
 

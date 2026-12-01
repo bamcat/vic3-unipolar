@@ -22,16 +22,16 @@
  smd_un_unsc_no_pending_tt: "No membership application pending, and no Security Council application in the past 10 years"
  io_vote_projection_unsc_tt: "#header Projected Security Council vote#!\nPermanent members who would veto us: #negative [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_against_projected')|0]#! out of [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_members')|0]\nAny single permanent member can veto us, but only with a real reason: we are rivals, at war, under embargo, they are antagonistic or belligerent toward us, or relations are poor or worse."
 
- un_events.100.t: "Die Vereinten Nationen — eine Entschließung auslösen"
+ un_events.100.t: "Die Vereinten Nationen, eine Entschließung auslösen"
  un_events.100.d: "Als Mitglied der Vereinten Nationen kann [ROOT.GetCountry.GetName] eine Entschließung zur Abstimmung der Generalversammlung vorschlagen. Wählen Sie die Entschließung zur Aussprache aus. Alle Mitgliedstaaten werden benachrichtigt und können über die Schaltflächen im Journaleintrag der Vereinten Nationen abstimmen."
  un_events.100.a: "Entschließung zum Umweltschutz"
  un_events.100.b: "Entschließung zum Weltfrieden"
  un_events.100.c: "Entschließung zur wirtschaftlichen Entwicklung"
  un_events.100.e: "Entschließung zur UNESCO-Technologie"
 
- un_events.101.t: "Entschließung der Vereinten Nationen — Debatte"
+ un_events.101.t: "Entschließung der Vereinten Nationen, Debatte"
  un_events.101.d: "In der Generalversammlung der Vereinten Nationen wurde eine Entschließung vorgeschlagen. [ROOT.GetCountry.GetName] kann seine Stimme mit den Yay- oder Nay-Buttons in der Zeitschrifteneingabe der Vereinten Nationen abgeben. Die Mitglieder des Ständigen Sicherheitsrats haben doppelte Stimmen abgegeben. Das Ergebnis wird in 120 Tagen bekannt gegeben."
- un_events.101.a: "Verstanden — wir werden absichtlich"
+ un_events.101.a: "Verstanden, wir werden absichtlich"
 
  un_motion_passed: "UN-Resolution Passiert"
  un_motion_passed_desc: "Eine Resolution der Vereinten Nationen ist vergangen. [ROOT.GetCountry.GetName] erhält seine Wirkung für die nächsten fünf Jahre."
@@ -41,29 +41,29 @@
 
  un_je_no_motion_tt: "Derzeit wird keine Entschließung diskutiert. Verwenden Sie die #bold Legen Sie eine Resolution#! Taste ein, um eine Bewegung zur Generalversammlung zu bringen."
 
- un_je_voting_environment_tt: "#bold Entschließung zum Umweltschutz — Abstimmung im Gange.#! Die Mitgliedstaaten stimmen zu. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Das Ergebnis wird bekannt gegeben, wenn die Abstimmungsperiode schließt."
+ un_je_voting_environment_tt: "#bold Entschließung zum Umweltschutz, Abstimmung im Gange.#! Die Mitgliedstaaten stimmen zu. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Das Ergebnis wird bekannt gegeben, wenn die Abstimmungsperiode schließt."
 
- un_je_voting_peace_tt: "#bold Entschließung zum Weltfrieden — Abstimmung im Gange.#! Die Mitgliedstaaten stimmen zu. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Das Ergebnis wird bekannt gegeben, wenn die Abstimmungsperiode schließt."
+ un_je_voting_peace_tt: "#bold Entschließung zum Weltfrieden, Abstimmung im Gange.#! Die Mitgliedstaaten stimmen zu. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Das Ergebnis wird bekannt gegeben, wenn die Abstimmungsperiode schließt."
 
- un_je_voting_economy_tt: "#bold Entschließung zur wirtschaftlichen Entwicklung — Abstimmung im Gange.#! Die Mitgliedstaaten stimmen zu. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Das Ergebnis wird bekannt gegeben, wenn die Abstimmungsperiode schließt."
+ un_je_voting_economy_tt: "#bold Entschließung zur wirtschaftlichen Entwicklung, Abstimmung im Gange.#! Die Mitgliedstaaten stimmen zu. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Das Ergebnis wird bekannt gegeben, wenn die Abstimmungsperiode schließt."
 
- un_je_voting_technology_tt: "#bold Entschließung zur UNESCO-Technologie — Abstimmung im Gange.#! Die Mitgliedstaaten stimmen zu. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Das Ergebnis wird bekannt gegeben, wenn die Abstimmungsperiode schließt."
+ un_je_voting_technology_tt: "#bold Entschließung zur UNESCO-Technologie, Abstimmung im Gange.#! Die Mitgliedstaaten stimmen zu. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Das Ergebnis wird bekannt gegeben, wenn die Abstimmungsperiode schließt."
 
  un_motion_progress_bar: "Unterstützung der Auflösung"
  un_motion_progress_bar_desc: "Lieblingsanteil der Votes: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%1]x id=2/> Votes in Aroma: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0])"
  un_motion_progress_bar_second_desc: ""
  un_motion_progress_from_yes_votes: ""
 
- un_resolution_environment: "UN-Resolution — Umweltschutz"
+ un_resolution_environment: "UN-Resolution, Umweltschutz"
  un_resolution_environment_desc: "Die Vereinten Nationen haben eine Entschließung zum Umweltschutz verabschiedet. [ROOT.GetCountry.GetName] hat sich verpflichtet, die Verschmutzungserzeugung zu reduzieren und die Umweltstandards für die nächsten fünf Jahre zu verbessern."
 
- un_resolution_peace: "UN-Resolution — Weltfrieden"
+ un_resolution_peace: "UN-Resolution, Weltfrieden"
  un_resolution_peace_desc: "Die Vereinten Nationen haben eine Entschließung zum Weltfrieden verabschiedet. [ROOT.GetCountry.GetName] profitiert von reduzierter infamy-Generation und verbesserter diplomatischen Stand für die nächsten fünf Jahre."
 
- un_resolution_economy: "UN-Resolution — Wirtschaftsentwicklung"
- un_resolution_economy_desc: "Die Vereinten Nationen haben eine Entschließung zur wirtschaftlichen Entwicklung verabschiedet. <x id============================================================================================================================================================================================================================================================"
+ un_resolution_economy: "UN-Resolution, Wirtschaftsentwicklung"
+ un_resolution_economy_desc: "Die Vereinten Nationen haben eine Resolution zur wirtschaftlichen Entwicklung verabschiedet. [ROOT.GetCountry.GetName] erhält für die nächsten fünf Jahre Bau- und Investitionsboni als Ausdruck der internationalen wirtschaftlichen Zusammenarbeit."
 
- un_resolution_technology: "UN-Resolution — UNESCO-Technologie"
+ un_resolution_technology: "UN-Resolution, UNESCO-Technologie"
  un_resolution_technology_desc: "Die Vereinten Nationen haben eine Entschließung über Technologie und Bildung verabschiedet. [ROOT.GetCountry.GetName] profitiert von einem verbesserten Bildungszugang und Popqualifikationen für die nächsten fünf Jahre."
 
  sb_request_peacekeepers: "UN-Friedenstruppen anfordern"
@@ -113,18 +113,18 @@
  defense_attache_desc: "Einbettung von Militärberatern und Verbindungsbeamten mit den Streitkräften des Ziellands. Das Ziel gewinnt Erfahrung und senkt die militärischen Kosten; die Quelle gewinnt Einfluss und diplomatischen Stand. Das Quellland muss eine größere Stromprojektion als das Ziel beibehalten."
 
  cultural_exchange: "Kulturaustausch"
- cultural_exchange_desc: "Gründung eines formalen Programms des kulturellen Austauschs — gemeinsame Ausstellungen, akademische Programme und Personen-zu-Personen-Kontakt. Beide Länder gewinnen Ansehen, Einfluss und werden attraktiver für Migranten."
+ cultural_exchange_desc: "Gründung eines formalen Programms des kulturellen Austauschs, gemeinsame Ausstellungen, akademische Programme und Personen-zu-Personen-Kontakt. Beide Länder gewinnen Ansehen, Einfluss und werden attraktiver für Migranten."
 
  research_partnership: "Forschungspartnerschaft"
  research_partnership_desc: "Eine formale Vereinbarung, Forschungsprogramme und akademische Institutionen zu teilen. Beide Länder profitieren von einer verbesserten Forschungsgeschwindigkeit und Technologieausbreitung. Erfordert beide Parteien, zumindest anerkannte Befugnisse zu sein."
 
  human_development_collaboration: "Zusammenarbeit im Bereich Human Development"
- human_development_collaboration_desc: "Die reichen Länderfonds-Entwicklungsprogramme im Ziel — Gesundheitswesen, Bildung, Wohlfahrt. Die Quelle zahlt laufende Kosten im Austausch für Einfluss und Prestige. Die Vereinbarung bricht, wenn die Wirtschaft des Herkunftslandes unter das Ziel fällt."
+ human_development_collaboration_desc: "Die reichen Länderfonds-Entwicklungsprogramme im Ziel, Gesundheitswesen, Bildung, Wohlfahrt. Die Quelle zahlt laufende Kosten im Austausch für Einfluss und Prestige. Die Vereinbarung bricht, wenn die Wirtschaft des Herkunftslandes unter das Ziel fällt."
 
  research_partnership_rank_tt: "Beide Länder müssen zumindest anerkannte Befugnisse zur Teilnahme an einer Forschungspartnerschaft haben"
 
  financial_sanctions: "Finanzsanktionen"
- financial_sanctions_desc: "Abgekürzt [ROOT.GetCountry.GetName]s finanzielle Beziehung zum Ziel — Sperrung des Zugangs zu Kreditmärkten und Einschränkung des Wertpapierhandels. Der Banken- und Finanzsektor des Ziels wird deutlich leiden."
+ financial_sanctions_desc: "Abgekürzt [ROOT.GetCountry.GetName]s finanzielle Beziehung zum Ziel, Sperrung des Zugangs zu Kreditmärkten und Einschränkung des Wertpapierhandels. Der Banken- und Finanzsektor des Ziels wird deutlich leiden."
 
  condemn: "Condeme"
  condemn_desc: "Legen Sie eine formale öffentliche Verurteilung der Handlungen des Ziellands vor. Das Ziel erleidet einen dauerhaften Schlag auf Prestige, Legitimität und diplomatischen Ruf. Erfordert das Ziel, eine signifikante Scham zu haben."
@@ -149,7 +149,7 @@
  condemn_requires_infamy_tt: "Ziel muss notable infamy"
  propose_un_sanctions_perm_member_tt: "Nur ständige Mitglieder des Sicherheitsrates können UN-Sanktionen oder Verurteilungen vorschlagen"
 
- un_events.102.t: "Die Vereinten Nationen — Sanktionen"
+ un_events.102.t: "Die Vereinten Nationen, Sanktionen"
  un_events.102.d: "Ein ständiges Mitglied des Sicherheitsrates hat eine Entschließung gegen einen Mitgliedstaat vorgeschlagen. [ROOT.GetCountry.GetName] kann seine Stimme mit den Yay- oder Nay-Buttons in der Zeitschrifteneingabe der Vereinten Nationen abgeben. Das Ergebnis wird in 120 Tagen bekannt gegeben."
  un_events.102.a: "Wir werden uns sorgfältig"
 
@@ -171,9 +171,9 @@
  un_condemnation_target: "UN-Kondemie"
  un_condemnation_target_desc: "Die Vereinten Nationen haben formell [ROOT.GetCountry.GetName] verurteilt. Prestige, Legitimität und diplomatischen Ruf haben gelitten. Die Verurteilung bleibt für fünf Jahre auf Rekord."
 
- un_je_voting_sanctions_tt: "#bold UN-Sanktionen Vote — Abstimmung in progress.#! Ein ständiges Mitglied des Sicherheitsrates hat Sanktionen gegen [GetGlobalVariable('un_sanction_target').GetCountry.GetName] vorgeschlagen. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Wenn der Antrag geht, wird das Ziel für fünf Jahre schwere wirtschaftliche Strafen angehen."
+ un_je_voting_sanctions_tt: "#bold UN-Sanktionen Vote, Abstimmung in progress.#! Ein ständiges Mitglied des Sicherheitsrates hat Sanktionen gegen [GetGlobalVariable('un_sanction_target').GetCountry.GetName] vorgeschlagen. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Wenn der Antrag geht, wird das Ziel für fünf Jahre schwere wirtschaftliche Strafen angehen."
 
- un_je_voting_condemnation_tt: "#bold UN Condemnation Vote — Abstimmung in progress.#! Ein ständiges Mitglied des Sicherheitsrates hat eine formale Verurteilung von [GetGlobalVariable('un_sanction_target').GetCountry.GetName] vorgeschlagen. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Wenn die Bewegung passiert, wird das Ziel dauerhafte Schäden an seinem Prestige und Legitimität leiden."
+ un_je_voting_condemnation_tt: "#bold UN Condemnation Vote, Abstimmung in progress.#! Ein ständiges Mitglied des Sicherheitsrates hat eine formale Verurteilung von [GetGlobalVariable('un_sanction_target').GetCountry.GetName] vorgeschlagen. Verwenden Sie die Schaltflächen Yay oder Nay unten, um Ihre Stimme zu geben. Wenn die Bewegung passiert, wird das Ziel dauerhafte Schäden an seinem Prestige und Legitimität leiden."
 
  un_je_under_sanctions_tt: "@warning! #bold [ROOT.GetCountry.GetName] ist derzeit unter den Sanktionen der Vereinten Nationen.#! Die internationale Gemeinschaft hat zur Verhängung wirtschaftlicher Sanktionen gegen [ROOT.GetCountry.GetName] gestimmt. Der Bankdurchsatz, die Investition und der Bau werden stark eingeschränkt. Die Sanktionen bleiben in Kraft, bis sie ablaufen."
 
@@ -220,7 +220,7 @@
  un_vetoed_desc: "Die Bewegung '[GetGlobalVariable('un_current_motion_name')]' wurde durch [GetGlobalVariable('un_motion_veto').GetCountry.GetName] vetot."
 
  je_european_union: "Europäische Union"
- je_european_union_reason: "Die Europäische Union gehört zu den ehrgeizigsten politischen und wirtschaftlichen Projekten des modernen Zeitalters.\nx id=1/> Aufbauend auf den Grundsätzen der wirtschaftlichen Integration, der gemeinsamen Governance und der kollektiven Sicherheit bietet die EU ihren Mitgliedern einen gemeinsamen Markt, eine koordinierte Handelspolitik und einen Sitz am Tisch bei der Gestaltung der Zukunft des Kontinents. Die Mitgliedschaft bringt das Versprechen des freien Waren-, Dienstleistungs-, Kapital- und Personenverkehrs — eine beispiellose Möglichkeit zum Wohlstand.\nx id=3/> Die Union ist jedoch nicht ohne ihre Herausforderungen. Die Mitglieder müssen komplexe Verhandlungen, die Einhaltung supranationaler Vorschriften und Kompromisse zu Elementen nationaler Souveränität navigieren. Die tiefere Integration wächst, je mehr das Schicksal jedes Mitglieds an das des Kollektivs gebunden ist.\nx id=5/> Ob ein Land in der EU gedeiht oder kämpft, hängt von seiner Fähigkeit ab, nationale Interessen mit dem Gemeinwohl auszugleichen und einen Weg innerhalb einer Union zu formulieren, die mehr als die Summe ihrer Teile sein soll."
+ je_european_union_reason: "Die Europäische Union gehört zu den ehrgeizigsten politischen und wirtschaftlichen Projekten des modernen Zeitalters.\nx id=1/> Aufbauend auf den Grundsätzen der wirtschaftlichen Integration, der gemeinsamen Governance und der kollektiven Sicherheit bietet die EU ihren Mitgliedern einen gemeinsamen Markt, eine koordinierte Handelspolitik und einen Sitz am Tisch bei der Gestaltung der Zukunft des Kontinents. Die Mitgliedschaft bringt das Versprechen des freien Waren-, Dienstleistungs-, Kapital- und Personenverkehrs, eine beispiellose Möglichkeit zum Wohlstand.\nx id=3/> Die Union ist jedoch nicht ohne ihre Herausforderungen. Die Mitglieder müssen komplexe Verhandlungen, die Einhaltung supranationaler Vorschriften und Kompromisse zu Elementen nationaler Souveränität navigieren. Die tiefere Integration wächst, je mehr das Schicksal jedes Mitglieds an das des Kollektivs gebunden ist.\nx id=5/> Ob ein Land in der EU gedeiht oder kämpft, hängt von seiner Fähigkeit ab, nationale Interessen mit dem Gemeinwohl auszugleichen und einen Weg innerhalb einer Union zu formulieren, die mehr als die Summe ihrer Teile sein soll."
 
  eu_events.1.t: "Einladung an die Europäische Union"
  eu_events.1.d: "Die Europäische Union hat eine Einladung für unser Land als Vollmitglied verlängert."
@@ -259,7 +259,7 @@
  eu_cultural_exchange: "Kulturaustausch EU"
  eu_cultural_exchange_desc: "Die Mitgliedschaft in der Europäischen Union hat das kulturelle Verständnis, die Migration und die Verbreitung neuer Ideen und Technologien gefördert."
  je_eu_membership_request: "Antrag auf EU-Mitgliedschaft"
- je_eu_membership_request_reason: "Ihre Regierung hat einen förmlichen Antrag auf Beitritt zur Europäischen Union gestellt.\nx id=1/> Dieser Prozess umfasst langwierige Verhandlungen, politische Reformen und die Angleichung an EU-Gesetze und -Standards. In den kommenden Jahren wird Ihr Land auf seiner wirtschaftlichen Stabilität, Governance, Menschenrechte und Einhaltung demokratischer Prinzipien bewertet.\nx id=3/>Erfolgreicher Beitritt würde Ihnen gewähren:\n Zugang zum EU-Binnenmarkt\n- Freier Waren-, Dienstleistungs-, Kapital- und Personenverkehr mit anderen Mitgliedstaaten<x id=>6/- Beteiligung an EU-Entscheidungsgremien\nx id=8/> Der Prozess ist jedoch politisch sensibel und kann sowohl im Inland als auch in den bestehenden EU-Mitgliedern Widerstand leisten."
+ je_eu_membership_request_reason: "Ihre Regierung hat einen förmlichen Antrag auf Beitritt zur Europäischen Union gestellt.\n\nDieser Prozess umfasst langwierige Verhandlungen, politische Reformen und die Angleichung an das Recht und die Standards der EU. In den kommenden Jahren wird Ihr Land hinsichtlich seiner wirtschaftlichen Stabilität, Regierungsführung, Menschenrechte und Achtung demokratischer Grundsätze bewertet.\n\nEin erfolgreicher Beitritt würde Ihnen Folgendes gewähren:\n- Zugang zum EU-Binnenmarkt\n- Freien Verkehr von Waren, Dienstleistungen, Kapital und Personen mit den anderen Mitgliedstaaten\n- Mitwirkung in den Entscheidungsgremien der EU\n\nDer Prozess ist jedoch politisch heikel und kann sowohl im Inland als auch bei bestehenden EU-Mitgliedern auf Widerstand stoßen."
  eu_membership_process: "Beginnt der EU-Mitgliedschaftsprozess"
  request_to_join_eu_decision: "Antrag auf Beitritt zur EU"
  request_to_join_eu_decision_desc: "förmlich für den Beitritt zur Europäischen Union gelten."
@@ -278,7 +278,7 @@
  je_imf_loan_reason: "Ein Darlehen des Internationalen Währungsfonds wurde auf [ROOT.GetCountry.GetName] ausgeweitet. Im Gegenzug zur Notfinanzierung hat das Land erhebliche Bedingungen akzeptiert: hohe Zinsen, obligatorischer Freihandel und Verpflichtungen gegenüber den großen Befugnissen, die den Fonds unterschreiben."
 
  imf_je_obligations_active_tt: "Große Machtverpflichtungen sind noch in Kraft. Ausländische Gläubiger halten Druck auf wichtige wirtschaftspolitische Entscheidungen."
- imf_je_obligations_met_tt: "Große Leistungsverpflichtungen wurden entbunden. Das Land behält volle wirtschaftliche Souveränität — obwohl die Kreditbedingungen in Kraft bleiben."
+ imf_je_obligations_met_tt: "Große Leistungsverpflichtungen wurden entbunden. Das Land behält volle wirtschaftliche Souveränität, obwohl die Kreditbedingungen in Kraft bleiben."
 
  decision_leave_imf: "Lassen Sie den IWF"
  decision_leave_imf_desc: "Rücktritt vom Internationalen Währungsfonds. Das Land wird nicht mehr für IWF-Darlehen unterstützt werden, wenn es sich um einen Konkurs handelt, sondern frei von Gläubigerverpflichtungen und Störungen sein wird. Diese Entscheidung kann nicht rückgängig gemacht werden.\nx id=1/> Hinweis: Sie können während eines aktiven IWF-Darlehens nicht gehen."
@@ -292,22 +292,22 @@
  imf_events.1.t: "IWF Intervention"
  imf_events.1.d: "Die Schatzkammer von [ROOT.GetCountry.GetName] ist in der Krise. Schulden haben ein Niveau erreicht, das Märkte nervös macht und Gläubiger vorsichtig. Der Internationale Währungsfonds hat eine Delegation zur Notfinanzierung versandt.\nx id=2/> Die Bedingungen sind nicht großzügig. Die Zinssätze werden auf Strafebene festgesetzt. Das Land wird verpflichtet sein, den freien Handel unabhängig von seiner bestehenden Wirtschaftspolitik zu übernehmen. Und die großen Befugnisse, die den Fonds unterschreiben, erwarten, dass bestimmte Verpflichtungen erfüllt werden. Aber die Alternative, die sich ohne Sicherheitsnetz auf einen unrechtmäßigen Konkurs nähert, kann schlimmer sein."
  imf_events.1.f: "Souveränität und Solvenz sind selten gleichzeitig verfügbar."
- imf_events.1.a: "Annahme des Darlehens — wir brauchen die Finanzierung"
- imf_events.1.b: "Verweigerung — wir werden unsere eigenen Angelegenheiten verwalten"
+ imf_events.1.a: "Annahme des Darlehens, wir brauchen die Finanzierung"
+ imf_events.1.b: "Verweigerung, wir werden unsere eigenen Angelegenheiten verwalten"
 
  imf_events.2.t: "IWF-Darlehen erweitert"
  imf_events.2.d: "[SCOPE.sCountry('imf_debtor_scope').GetName] hat ein IWF-Darlehenpaket akzeptiert. Als eine der großen Befugnisse, die den Fonds unterschreiben, hält [ROOT.GetCountry.GetName] jetzt Verpflichtungen aus dem Schuldnerstaat. Die Vereinbarung kommt mit strategischen und finanziellen Auswirkungen."
  imf_events.2.f: "Schulden sind eine Form der Diplomatie."
  imf_events.2.a: "Gut - das gibt uns Hebel"
- imf_events.2.b: "Unglücklicherweise — die auferlegten Bedingungen sind zu hart"
+ imf_events.2.b: "Unglücklicherweise, die auferlegten Bedingungen sind zu hart"
 
  imf_events.3.t: "IWF-Programm abgeschlossen"
- imf_events.3.d: "Fünf Jahre nach Übernahme eines IWF-Darlehens hat [ROOT.GetCountry.GetName] seine Programmverpflichtungen erfüllt. Die Zinszahlungen wurden geleistet, die Bedingungen sind ausgedauert, und die großen Macht Gläubiger zufrieden. Das Land entsteht aus der Erfahrung mit seiner Souveränität wiederhergestellt — und man hofft, mit seinen Finanzen in besserer Ordnung als wenn es begann."
+ imf_events.3.d: "Fünf Jahre nach Übernahme eines IWF-Darlehens hat [ROOT.GetCountry.GetName] seine Programmverpflichtungen erfüllt. Die Zinszahlungen wurden geleistet, die Bedingungen sind ausgedauert, und die großen Macht Gläubiger zufrieden. Das Land entsteht aus der Erfahrung mit seiner Souveränität wiederhergestellt, und man hofft, mit seinen Finanzen in besserer Ordnung als wenn es begann."
  imf_events.3.f: "Die Führung ist ausgewogen. Die Lektionen sind schwerer zu messen."
  imf_events.3.a: "Wir haben es geschafft"
 
  imf_events.4.t: "Rücktritt vom IWF"
- imf_events.4.d: "[ROOT.GetCountry.GetName] wird vom Internationalen Währungsfonds zurückgezogen. Die Entscheidung spiegelt die Überzeugung wider, dass die Kosten der Mitgliedschaft — die Bedingungen, die Verpflichtungen, der Verlust der wirtschaftlichen Souveränität während einer Krise — die Vorteile des Zugangs zur Notfinanzierung überwiegen.\nx id=2/> Die großen Mächte werden nicht zufrieden sein. Und sollte [ROOT.GetCountry.GetName] immer wieder in Konkurs gehen, es wird kein Sicherheitsnetz geben."
+ imf_events.4.d: "[ROOT.GetCountry.GetName] wird vom Internationalen Währungsfonds zurückgezogen. Die Entscheidung spiegelt die Überzeugung wider, dass die Kosten der Mitgliedschaft, die Bedingungen, die Verpflichtungen, der Verlust der wirtschaftlichen Souveränität während einer Krise, die Vorteile des Zugangs zur Notfinanzierung überwiegen.\nx id=2/> Die großen Mächte werden nicht zufrieden sein. Und sollte [ROOT.GetCountry.GetName] immer wieder in Konkurs gehen, es wird kein Sicherheitsnetz geben."
  imf_events.4.f: "Unabhängigkeit hat einen Preis. Und auch Abhängigkeit."
  imf_events.4.a: "Wir stehen allein."
 
@@ -319,8 +319,8 @@
  imf_events.10.t: "War Bonds"
  imf_events.10.d: "Mit der Verhaftung und dem Krieg hat das Finanzministerium eine Sofortmaßnahme vorgeschlagen: die Ausgabe von Kriegsanleihen. Bürgerinnen und Bürger und Investoren würden aufgefordert, dem Staat im Gegenzug für die künftige Rückzahlung Zinsen zu gewähren und eine sofortige Bargeldinjektion zur Finanzierung der Kriegsanstrengung bereitzustellen.\nx id=1/> Die Anleihen werden funktionieren - aber sie sind Schulden und Schulden in Kriegszeiten Verbindungen schnell. Der Verbrauch wird steigen, da das Geld in die Militärmaschine fließt."
  imf_events.10.f: "Eine Nation leiht sich gegen ihre Zukunft, um ihre Gegenwart zu verteidigen."
- imf_events.10.a: "Ausgeben der Anleihen — wir brauchen jetzt Geld"
- imf_events.10.b: "Dezline — wir werden unsere Zukunft nicht vernichten"
+ imf_events.10.a: "Ausgeben der Anleihen, wir brauchen jetzt Geld"
+ imf_events.10.b: "Dezline, wir werden unsere Zukunft nicht vernichten"
 
  imf_loan_modifier: "IWF Kreditbedingungen"
  imf_loan_modifier_desc: "Ein IWF-Darlehen ist vorhanden. Zinssätze sind strafrechtlich hoch und der freie Handel ist obligatorisch. Ausländische Investitionen fließen ein, aber die wirtschaftliche Souveränität ist eingeschränkt und die Legitimität gelitten hat."
@@ -332,7 +332,7 @@
  imf_refused_loan_modifier_desc: "Das Land lehnte die IWF-Hilfe ab und wird seine Schulden allein verwalten. Die Kreditbedingungen haben sich dadurch verschlechtert."
 
  imf_post_loan_stability: "Rückforderung nach dem Programm"
- imf_post_loan_stability_desc: "Das IWF-Programm ist abgeschlossen. Nach Erfüllung seiner Verpflichtungen hat die Regierung ein Maß an Glaubwürdigkeit gewonnen — und die Finanzen des Landes sind in besserer Ordnung."
+ imf_post_loan_stability_desc: "Das IWF-Programm ist abgeschlossen. Nach Erfüllung seiner Verpflichtungen hat die Regierung ein Maß an Glaubwürdigkeit gewonnen, und die Finanzen des Landes sind in besserer Ordnung."
 
  imf_left_modifier: "Außerhalb des IWF"
  imf_left_modifier_desc: "Dieses Land wurde vom IWF zurückgezogen. Es ist frei von Gläubigerverpflichtungen, aber von der internationalen Notfallfinanzierung abgeschnitten. Die Investitionsströme werden reduziert."
@@ -344,7 +344,7 @@
  war_bonds_refused_modifier_desc: "Die Regierung lehnte die Ausgabe von Kriegsanleihen ab. Die fiskale Disziplin wird aufrechterhalten, aber die Armee fühlt die Prise."
 
  un_events.6.t: "Unsere Kräfte Rückkehr aus der UN-Mission"
- un_events.6.d: "[ROOT.GetCountry.GetAdjective] Kräfte haben ihren Dienst in der UN-Friedensmission abgeschlossen und sind nach Hause zurückgekehrt. Der Beitrag war in militärischer Hinsicht bescheiden, aber aussagekräftig diplomatisch — [ROOT.GetCountry.GetName] war anwesend, wenn es darum ging. Der General ist zurück."
+ un_events.6.d: "[ROOT.GetCountry.GetAdjective] Kräfte haben ihren Dienst in der UN-Friedensmission abgeschlossen und sind nach Hause zurückgekehrt. Der Beitrag war in militärischer Hinsicht bescheiden, aber aussagekräftig diplomatisch, [ROOT.GetCountry.GetName] war anwesend, wenn es darum ging. Der General ist zurück."
  un_events.6.a: "Willkommen zu Hause"
 
  un_peacekeeping_contribution: "Beitrag der Vereinten Nationen zur Friedenssicherung"
@@ -352,13 +352,13 @@
 
  un_events.300.t: "UN-Resolution Passiert"
  un_events.300.d: "Die Generalversammlung hat sich auf eine Entschließung zur Bewältigung weltweiter Fragen und zur Koordinierung der globalen Zusammenarbeit zu einem bestimmten Thema geeinigt."
- un_events.300.f: "Die Entschließung trägt das Gewicht des internationalen Konsenses — für das, was das wert ist."
+ un_events.300.f: "Die Entschließung trägt das Gewicht des internationalen Konsenses, für das, was das wert ist."
  un_events.300.a: "Notierte"
 
- UN_RES_DESC_ENVIRONMENT: "#bold Resolution of Environmental Protection#!x id=2/>Die Mitgliedstaaten verpflichten sich zu koordinierten Umweltstandards und nachhaltigem Ressourcenmanagement.\nx id=4/>x id=5/>x id=6/>x id=7/> Alle Länder erhalten den #bold UN-Umweltresolution<x id=>9/ modifier für 12 Monate."
- UN_RES_DESC_PEACE: "#bold Resolution on World Peace#!x id=2/>Die Generalversammlung bekräftigt erneut die Verpflichtung zur friedlichen Beilegung von Streitigkeiten und zur Verringerung des interstaatlichen Konflikts.\nx id=4/>x id=5/>x id=6/>x id=7/>x id=7/> Alle Länder erhalten den #bold UN Peace Resolution<x id=>9/ modifier für 12 Monate."
+ UN_RES_DESC_ENVIRONMENT: "#bold Resolution zum Umweltschutz#!\nDie Mitgliedstaaten verpflichten sich zu koordinierten Umweltstandards und nachhaltiger Ressourcenbewirtschaftung.\n\n#tooltip_separator!\n@green_checkmark! Alle Länder erhalten für 12 Monate den Modifikator #bold UN-Umweltresolution#!."
+ UN_RES_DESC_PEACE: "#bold Resolution zum Weltfrieden#!\nDie Generalversammlung bekräftigt ihr Bekenntnis zur friedlichen Beilegung von Streitigkeiten und zur Verringerung zwischenstaatlicher Konflikte.\n\n#tooltip_separator!\n@green_checkmark! Alle Länder erhalten für 12 Monate den Modifikator #bold UN-Friedensresolution#!."
  UN_RES_DESC_ECONOMY: "#bold Resolution on Economic Development#!x id=2/>Die Mitgliedstaaten befürworten koordinierte Investitionen in Entwicklungsländer und die Senkung der Handelshemmnisse.\nx id=4/>x id=5/>x id=6/>x id=7/> Alle Länder erhalten den #bold UN Economic Development Resolution#! Modifier für 12 Monate."
- UN_RES_DESC_TECHNOLOGY: "#bold UNESCO-Technologie-Resolution#!x id=2/>Die Generalversammlung stellt Rahmen für den Technologieaustausch und die kooperative wissenschaftliche Forschung zwischen Mitgliedsstaaten fest.\nx id=4/>x id=5/>x id=6/>x id=7/> Alle Länder erhalten den #bold UN Technology Resolution<x id=>9/ modifier für 12 Monate."
+ UN_RES_DESC_TECHNOLOGY: "#bold UNESCO-Technologieresolution#!\nDie Generalversammlung schafft Rahmenbedingungen für den Technologieaustausch und die wissenschaftliche Zusammenarbeit zwischen den Mitgliedstaaten.\n\n#tooltip_separator!\n@green_checkmark! Alle Länder erhalten für 12 Monate den Modifikator #bold UN-Technologieresolution#!."
 
  un_events.301.t: "UN-Resolution verfehlt"
  un_events.301.d: "Der Antrag vor der Generalversammlung der Vereinten Nationen hat die notwendige Mehrheit nicht gesichert. Die Entschließung wurde besiegt und die Sitzung ohne Ergebnis unterbrochen.\nx id=1/>No Maßnahmen werden umgesetzt. Die Sponsoring-Delegation hat ihre Enttäuschung zum Ausdruck gebracht. Andere haben es nicht."
@@ -410,7 +410,7 @@
 
  io_opec_name: "Organisation der Petroleum exportierenden Länder"
  io_opec_abbreviation: "OPEC"
- io_opec_desc: "Die <x id=========================================================================================================================================================================================================================================================== Die OPEC will eine Stabilisierung der Ölmärkte und faire Renditen für die Produktion von Nationen gewährleisten."
+ io_opec_desc: "Die [concept_opec] ist eine Organisation großer Erdöl exportierender Staaten, die ihre Förderpolitik abstimmen. Die Mitgliedstaaten profitieren von der Preismacht des Kartells, erhalten einen deutlichen Handelsvorteil beim Ölexport und eine höhere Förderleistung durch koordinierte Investitionen."
 
  io_eec_name: "Europäische Wirtschaftsgemeinschaft"
  io_eec_abbreviation: "EWG"
@@ -430,13 +430,13 @@
 
  io_asean_name: "Vereinigung der südostasiatischen Nationen"
  io_asean_abbreviation: "ASEAN"
- io_asean_desc: "Die <x id=========================================================================================================================================================================================================================================================== Die ASEAN erleichtert die regionale Stabilität und bietet einen Rahmen für den multilateralen Dialog in der Region Asien-Pazifik."
+ io_asean_desc: "Die [concept_asean] ist ein [concept_cooperative_agreement] südostasiatischer Staaten, das Wirtschaftswachstum, sozialen Fortschritt und kulturelle Entwicklung fördert. Die ASEAN trägt zur regionalen Stabilität bei und bietet einen Rahmen für den multilateralen Dialog im asiatisch-pazifischen Raum."
 
  io_saarc_name: "Südasiatischer Verband für regionale Zusammenarbeit"
  io_saarc_desc: "Die [concept_saarc] ist eine [concept_cooperative_agreement] unter südasiatischen Nationen, die auf die regionale Zusammenarbeit, die Entwicklungszusammenarbeit und den multilateralen Dialog abzielen."
 
  io_cis_name: "Gemeinsamkeit unabhängiger Staaten"
- io_cis_desc: "Die <x id==========================================================================================================================================================================================================================================================="
+ io_cis_desc: "Die [concept_cis] ist ein [concept_cooperative_agreement] postsowjetischer Staaten mit Schwerpunkt auf regionaler Abstimmung, wirtschaftlicher Koordinierung und praktischer zwischenstaatlicher Zusammenarbeit."
 
  io_who_name: "Weltgesundheitsorganisation"
  io_who_abbreviation: "Wer"
@@ -515,7 +515,7 @@
  concept_nongovernmental_organization_desc: "Nicht-Governmental Organizations sind unabhängige Institutionen, die international tätig sind, ohne von jeder Regierung kontrolliert zu werden. Alle Nationen sind standardmäßig mit NRO verbunden. Regierungen können wählen, sie zu verbieten, zu tolerieren oder zu subventionieren, was die Meinung der NGO und die Vorteile, die sie bieten, betrifft."
 
  concept_international_treaty: "Internationaler Vertrag"
- concept_international_treaty_desc: "Ein internationaler Vertrag ist ein formelles verbindliches Abkommen zwischen souveränen Nationen. Im Gegensatz zu [concept_intergovernmental_organization]s erfordern Verträge keine laufende Organisationsmitgliedschaft — eine Nation ist entweder ein Unterzeichner oder sie ist es nicht. Die Unterzeichner erhalten diplomatische Vorteile, während der Rücktritt die Beziehungen zu anderen Unterzeichnern beschädigt."
+ concept_international_treaty_desc: "Ein internationaler Vertrag ist ein formelles verbindliches Abkommen zwischen souveränen Nationen. Im Gegensatz zu [concept_intergovernmental_organization]s erfordern Verträge keine laufende Organisationsmitgliedschaft, eine Nation ist entweder ein Unterzeichner oder sie ist es nicht. Die Unterzeichner erhalten diplomatische Vorteile, während der Rücktritt die Beziehungen zu anderen Unterzeichnern beschädigt."
 
  international_treaty_type:0 "[concept_international_treaty]"
  concept_free_trade_agreement: "Freihandelsabkommen"
@@ -626,7 +626,7 @@
  dissolve_european_union_desc: "Ohne weitere Mitglieder in der Europäischen Wirtschaftsgemeinschaft hat die Europäische Union ihren Zweck verloren. Wir können die Institution formell auflösen und ihre restlichen Gebiete aufnehmen."
 
  io_mod_influence_5pct: "@influence! #p +5%<x=2/> Einfluss"
- io_mod_diplo_rep_1: "@diplomatic_reputation! #p +1<x id=>2/> Diplomatische Reputation"
+ io_mod_diplo_rep_1: "@diplomatic_reputation! #p +1#! Diplomatisches Ansehen"
 
  io_mod_military_defense_pact: "@alliance_icon! #v Kollektive Verteidigung:#! Wird ein Mitglied angegriffen, treten alle anderen Mitglieder auf seine Seite"
  io_mod_prestige_2pct: "@prestige! #p +2%<x=2/> Prestige"
@@ -670,7 +670,7 @@
 
  io_opec_desc: "Die [concept_opec] ist eine Organisation von großen Erdölexportierenden Nationen, die die Ölproduktionspolitik koordiniert. Die Mitgliedstaaten profitieren von Kartellpreisen, gewinnen einen erheblichen Handelsvorteil bei Ölexporten und einen verbesserten Extraktionsdurchsatz von koordinierten Investitionen."
 
- io_eec_desc: "Die <x id=========================================================================================================================================================================================================================================================== Die Mitglieder teilen einen gemeinsamen Markt mit standardisierten Produktvorschriften und koordinierten Handelspolitiken, wodurch Handelshemmnisse über Grenzen hinweg reduziert werden."
+ io_eec_desc: "Die [concept_eec] ist ein [concept_free_trade_agreement], das eine Zollunion zwischen europäischen Mitgliedstaaten begründet. Die Mitglieder teilen einen gemeinsamen Markt mit einheitlichen Produktvorschriften und abgestimmter Handelspolitik, was grenzüberschreitende Handelshemmnisse abbaut."
 
  io_arab_league_desc: "Die [concept_arab_league] ist eine [concept_cultural_pact] arabischsprachiger Nationen, die politische, wirtschaftliche, kulturelle und soziale Zusammenarbeit fördert. Gemeinsames Erbe beschleunigt den Austausch von Technologie und Ideen, während die Solidarität der Mitgliedsstaaten hilft, innere revolutionäre Drücke zu unterdrücken."
 
@@ -896,3 +896,4 @@
  notification_smd_un_condemnation_passed_name:0 "UN-Verurteilung beschlossen"
  notification_smd_un_condemnation_passed_desc:0 "Die Vereinten Nationen haben [GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName] förmlich verurteilt."
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
+ smd_io_eu_cannot_join_tt:0 "Die Europäische Union ist eine supranationale Körperschaft und kann internationalen Organisationen nicht beitreten."

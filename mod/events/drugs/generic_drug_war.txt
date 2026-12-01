@@ -247,16 +247,17 @@ cartel_fight.10 = {
 			limit = { has_variable = cartel_general_var }
 			save_scope_as = cartel_general
 		}
-	}
-
-	option = {
-		name = cartel_fight.10.a
-		default_option = yes
 		scope:cartel_general ?= {
 			set_character_busy_and_immortal = no
 			remove_variable = cartel_general_var
 		}
 		remove_variable = cartel_general_storage
+		remove_variable = drug_war_begins
+	}
+
+	option = {
+		name = cartel_fight.10.a
+		default_option = yes
 		add_modifier = {
 			name = cartel_fight_victory
 			months = 36

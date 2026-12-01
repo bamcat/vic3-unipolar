@@ -453,11 +453,6 @@ mdw_events.10 = {
 			limit = { has_variable = mdw_commander_var }
 			save_scope_as = mdw_commander
 		}
-	}
-
-	option = {
-		name = mdw_events.10.a
-		default_option = yes
 		scope:mdw_commander ?= {
 			set_character_busy_and_immortal = no
 			remove_variable = mdw_commander_var
@@ -467,6 +462,11 @@ mdw_events.10 = {
 		remove_variable = mdw_war_declared
 		remove_variable = mexican_drug_war_active
 		remove_modifier = mdw_war_declared_modifier
+	}
+
+	option = {
+		name = mdw_events.10.a
+		default_option = yes
 		add_modifier = {
 			name = mdw_victory_modifier
 			months = 60
@@ -499,20 +499,19 @@ mdw_events.11 = {
 			limit = { has_variable = mdw_commander_var }
 			save_scope_as = mdw_commander
 			set_variable = mdw_commander_killed_var
-			place_character_in_void = 24
+			remove_variable = mdw_commander_var
+			set_character_busy_and_immortal = no
 		}
+		remove_variable = mdw_commander_storage
+		remove_variable = mdw_commander_under_fire
 	}
 
 	option = {
 		name = mdw_events.11.a
 		default_option = yes
-		show_as_tooltip = {
-			scope:mdw_commander = {
-				kill_character = yes
-			}
+		scope:mdw_commander ?= {
+			kill_character = yes
 		}
-		remove_variable = mdw_commander_storage
-		remove_variable = mdw_commander_under_fire
 		every_scope_state = {
 			limit = {
 				owner = c:MEX

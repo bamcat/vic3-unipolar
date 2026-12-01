@@ -9,7 +9,7 @@
  cartel_je_cracking_down_tt:0 "Rząd aktywnie zwalcza handel narkotykami. Kampania odwadnia władzę, ale poprawia pozycję międzynarodową [ROOT.GetCountry.GetName]."
  cartel_je_no_policy_tt:0 "Nie ustalono żadnej polityki. Użyj poniższych przycisków, aby wybrać, jak [ROOT.GetCountry.GetName] będzie obsługiwać kartele."
  cartel_fight_je_commander_needed_tt:0 "Nie wysłano żadnego dowódcy. Użyj poniższego przycisku, aby wysłać generała w pole."
- cartel_fight_je_commander_active_tt:0 "[SCOPE.sCharacter('cartel_general_storage').GetFullName] prowadzi operacje kontrkartelowe w [ROOT.GetCountry.GetName]."
+ cartel_fight_je_commander_active_tt:0 "[ROOT.GetCountry.Var('cartel_general_storage').GetCharacter.GetFullName] prowadzi operacje kontrkartelowe w [ROOT.GetCountry.GetName]."
 
  mdw_events.7:0 "Badanie testowe"
 
@@ -195,7 +195,7 @@
 
  mdw_je_not_declared_tt:0 "Rząd [ROOT.GetCountry.GetName] nie wypowiedział jeszcze wojny kartelom. Sytuacja się pogarsza - sieci kartelowe aktywnie rozszerzają swoją kontrolę terytorialną. Użyj poniższego przycisku, aby włączyć [ROOT.GetCountry.GetAdjective] militarne do kampanii."
  mdw_je_commander_needed_tt:0 "Wojna została ogłoszona. [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetLastName] musi teraz wysłać dowódcę do prowadzenia operacji na terytorium kartelu."
- mdw_je_active_tt:0 "[SCOPE.sCharacter('mdw_commander_storage').GetFullName] prowadzi [ROOT.GetCountry.GetAdjective] operacje przeciwko kartelom. Terytorium kartelu nadal jest kwestionowane - wszystkie kontrolowane państwa muszą zostać oczyszczone zanim wojna zostanie ogłoszona wygrana."
+ mdw_je_active_tt:0 "[ROOT.GetCountry.Var('mdw_commander_storage').GetCharacter.GetFullName] prowadzi [ROOT.GetCountry.GetAdjective] operacje przeciwko kartelom. Terytorium kartelu nadal jest kwestionowane - wszystkie kontrolowane państwa muszą zostać oczyszczone zanim wojna zostanie ogłoszona wygrana."
 
  us_mdw_je_no_pact_tt:0 "Nie podpisano umowy o pomocy wojskowej z [SCOPE.sCountry('c:MEX').GetName]. Przejdź do ekranu dyplomacji, aby zaproponować traktat o pomocy wojskowej z [SCOPE.sCountry('c:MEX').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('c:MEX').GetRuler.GetLastName] rząd."
  us_mdw_je_pact_active_tt:0 "Umowa o pomocy wojskowej jest w mocy z [SCOPE.sCountry('c:MEX').GetName]. [ROOT.GetCountry.GetAdjective] wsparcie pomaga utrzymać [SCOPE.sCountry('c:MEX').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('c:MEX').GetRuler.GetLastName] kampanii kontrkartelowej."

@@ -9,7 +9,7 @@
  cartel_je_cracking_down_tt:0 "The government is actively cracking down on drug trafficking. The campaign is draining authority but improving [ROOT.GetCountry.GetName]'s international standing."
  cartel_je_no_policy_tt:0 "No policy has been set. Use the buttons below to choose how [ROOT.GetCountry.GetName] will handle the cartels."
  cartel_fight_je_commander_needed_tt:0 "No commander has been deployed. Use the button below to send a general into the field."
- cartel_fight_je_commander_active_tt:0 "[SCOPE.sCharacter('cartel_general_storage').GetFullName] is leading counter-cartel operations in [ROOT.GetCountry.GetName]."
+ cartel_fight_je_commander_active_tt:0 "[ROOT.GetCountry.Var('cartel_general_storage').GetCharacter.GetFullName] is leading counter-cartel operations in [ROOT.GetCountry.GetName]."
 
  mdw_events.7:0 "test test test"
 
@@ -199,7 +199,7 @@
 
  mdw_je_not_declared_tt:0 "The government of [ROOT.GetCountry.GetName] has not yet declared war on the cartels. The situation is worsening. Cartel networks are actively expanding their territorial control. Use the button below to commit the [ROOT.GetCountry.GetAdjective] military to the campaign."
  mdw_je_commander_needed_tt:0 "War has been declared. [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetLastName] must now deploy a commander to lead operations in cartel-held territory."
- mdw_je_active_tt:0 "[SCOPE.sCharacter('mdw_commander_storage').GetFullName] is leading [ROOT.GetCountry.GetAdjective] operations against the cartels. Cartel territory is still being contested, all controlled states must be cleared before the war can be declared won."
+ mdw_je_active_tt:0 "[ROOT.GetCountry.Var('mdw_commander_storage').GetCharacter.GetFullName] is leading [ROOT.GetCountry.GetAdjective] operations against the cartels. Cartel territory is still being contested, all controlled states must be cleared before the war can be declared won."
 
  us_mdw_je_no_pact_tt:0 "No military assistance agreement has been signed with [SCOPE.sCountry('c:MEX').GetName]. Navigate to the diplomacy screen to propose a military assistance treaty with [SCOPE.sCountry('c:MEX').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('c:MEX').GetRuler.GetLastName]'s government."
  us_mdw_je_pact_active_tt:0 "A military assistance agreement is in effect with [SCOPE.sCountry('c:MEX').GetName]. [ROOT.GetCountry.GetAdjective] support is helping sustain [SCOPE.sCountry('c:MEX').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('c:MEX').GetRuler.GetLastName]'s counter-cartel campaign."

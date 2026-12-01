@@ -1,6 +1,6 @@
 ﻿l_japanese:
  je_united_nations: "国連"
- je_united_nations_reason: "\n\n国連は、外交、平和、人道的努力のための国際機関として機能します。\n\n永続的セキュリティカウンシルメンバー:\n - [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n - [GetGlobalVariable('permanent_members_2').GetCountry.GetName]\n\n\n\n[GetGlobalVariable('permanent_members_1').GetCountry.GetName][GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<x 国連は外交、平和、人道的な努力のための国際機関として機能します。 国連による決定 — 特にセキュリティ評議会 — あなたの国の将来のイベントに直接影響することができます。"
+ je_united_nations_reason: "\n\n国連は、外交、平和、人道的努力のための国際機関として機能します。\n\n永続的セキュリティカウンシルメンバー:\n - [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n - [GetGlobalVariable('permanent_members_2').GetCountry.GetName]\n\n\n\n[GetGlobalVariable('permanent_members_1').GetCountry.GetName][GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<x 国連は外交、平和、人道的な努力のための国際機関として機能します。 国連による決定、特にセキュリティ評議会、あなたの国の将来のイベントに直接影響することができます。"
 
  un_propose_motion_button: "決断を提案して下さい"
  un_propose_motion_button_desc: "すべてのメンバーの状態が投票する国連の決議を行います。 解像度が通過すると、すべての国は5年間効果を受け取ります。 年に一度だけ提案できます。"
@@ -22,7 +22,7 @@
  smd_un_unsc_no_pending_tt: "No membership application pending, and no Security Council application in the past 10 years"
  io_vote_projection_unsc_tt: "#header Projected Security Council vote#!\nPermanent members who would veto us: #negative [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_against_projected')|0]#! out of [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_members')|0]\nAny single permanent member can veto us, but only with a real reason: we are rivals, at war, under embargo, they are antagonistic or belligerent toward us, or relations are poor or worse."
 
- un_events.100.t: "国連—決議を申し立てる"
+ un_events.100.t: "国連、決議を申し立てる"
  un_events.100.d: "国連の会員として、[ROOT.GetCountry.GetName] は、総会の決議を決議する場合があります。 議論のために提出する解像度を選択します。 会員の全ての州は、国連ジャーナルのエントリのボタンを使用して通知され、投票することができます。"
  un_events.100.a: "環境保護の決断"
  un_events.100.b: "世界の平和に対する決議"
@@ -31,7 +31,7 @@
 
  un_events.101.t: "国連 - 議論に基づく決議"
  un_events.101.d: "国連総会で決議を申し立てました。 [ROOT.GetCountry.GetName] は、国連ジャーナルエントリの Yay または Nay ボタンを使って投票をすることができます。 恒久的なセキュリティ協議会のメンバーは、ダブルウェイト投票をキャスト. 結果は120日間で発表されます。"
- un_events.101.a: "Understood — 意図しない"
+ un_events.101.a: "Understood、意図しない"
 
  un_motion_passed: "UNの決断 渡される"
  un_motion_passed_desc: "国連の決議が経過しました。 [ROOT.GetCountry.GetName] は、次の 5 年間の効果を受け取ります。"
@@ -41,26 +41,26 @@
 
  un_je_no_motion_tt: "現在、議論中です。 #bold を使う 決議を申し立てる#! ボタンを押して、一般アセンブリにモーションを持たせます。"
 
- un_je_voting_environment_tt: "#bold 環境保護の解決 — 進行中の投票。#! メンバーの状態は投票をキャストしています。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 投票期間が終了したときに結果が発表されます。"
+ un_je_voting_environment_tt: "#bold 環境保護の解決、進行中の投票。#! メンバーの状態は投票をキャストしています。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 投票期間が終了したときに結果が発表されます。"
 
- un_je_voting_peace_tt: "#bold 世界平和の決議 — 進行中の投票。#! メンバーの状態は投票をキャストしています。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 投票期間が終了したときに結果が発表されます。"
+ un_je_voting_peace_tt: "#bold 世界平和の決議、進行中の投票。#! メンバーの状態は投票をキャストしています。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 投票期間が終了したときに結果が発表されます。"
 
- un_je_voting_economy_tt: "#bold 経済発展に関する決議 — 進行中の投票。#! メンバーの状態は投票をキャストしています。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 投票期間が終了したときに結果が発表されます。"
+ un_je_voting_economy_tt: "#bold 経済発展に関する決議、進行中の投票。#! メンバーの状態は投票をキャストしています。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 投票期間が終了したときに結果が発表されます。"
 
- un_je_voting_technology_tt: "#bold ユネスコ技術に関する決議 — 進行中の投票。#! メンバーの状態は投票をキャストしています。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 投票期間が終了したときに結果が発表されます。"
+ un_je_voting_technology_tt: "#bold ユネスコ技術に関する決議、進行中の投票。#! メンバーの状態は投票をキャストしています。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 投票期間が終了したときに結果が発表されます。"
 
  un_motion_progress_bar: "決断 サポート"
  un_motion_progress_bar_desc: "投票の有利な共有: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%1]#! お気に入り: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0])"
  un_motion_progress_bar_second_desc: ""
  un_motion_progress_from_yes_votes: ""
 
- un_resolution_environment: "国連の決断—環境保護"
+ un_resolution_environment: "国連の決断、環境保護"
  un_resolution_environment_desc: "国連は、環境保護に関する決議を通過しました。 [ROOT.GetCountry.GetName] は、汚染の発生を削減し、次の5年間環境基準を改善することにコミットしています。"
 
- un_resolution_peace: "国連の決議—世界平和"
+ un_resolution_peace: "国連の決議、世界平和"
  un_resolution_peace_desc: "国連は、世界平和に関する決議を通過しました。 [ROOT.GetCountry.GetName] 不良発生を削減し、次の5年間ディプロマム性を向上するメリット"
 
- un_resolution_economy: "国連の決議—経済発展"
+ un_resolution_economy: "国連の決議、経済発展"
  un_resolution_economy_desc: "国連は経済発展に関する決議を通過しました。 [ROOT.GetCountry.GetName] は、次の5年間の国際経済協力を反映した建設および投資ボーナスを受け取ります。"
 
  un_resolution_technology: "ユネスコ・テクノロジー"
@@ -113,7 +113,7 @@
  defense_attache_desc: "ターゲット国の武力を持つ軍事顧問およびアリソン役員を埋め込む。 ターゲットは、軍事コストを経験し、削減します。 ソースは、影響力と外交の立っています。 ソースの国は、ターゲットよりも大きい電力投影を維持しなければなりません。"
 
  cultural_exchange: "文化交流"
- cultural_exchange_desc: "文化交流の正式なプログラムを確立 — 展覧会、学術プログラム、そして人々から人々へコンタクト。 両方の国は、移住者に威信、影響力、そしてより魅力的なものを得ます。"
+ cultural_exchange_desc: "文化交流の正式なプログラムを確立、展覧会、学術プログラム、そして人々から人々へコンタクト。 両方の国は、移住者に威信、影響力、そしてより魅力的なものを得ます。"
 
  research_partnership: "リサーチ・パートナーシップ"
  research_partnership_desc: "研究プログラムや学術機関の共有に関する正式な合意 両国は、改良された研究スピードと技術の普及から恩恵を受けています。 少なくとも認められた力であるために両者を要求します。"
@@ -149,7 +149,7 @@
  condemn_requires_infamy_tt: "ターゲットは注目すべきinfamy"
  propose_un_sanctions_perm_member_tt: "恒久的なセキュリティ協議会のメンバーは、国連の制裁や非難を提案することができます"
 
- un_events.102.t: "国連 — サンクションズ 投票"
+ un_events.102.t: "国連、サンクションズ 投票"
  un_events.102.d: "セキュリティ評議会の恒久的なメンバーは、メンバーの状態に対する決議を提案しました。 [ROOT.GetCountry.GetName] は、国連ジャーナルエントリの Yay または Nay ボタンを使って投票をすることができます。 結果は120日間で発表されます。"
  un_events.102.a: "慎重に検討します"
 
@@ -171,9 +171,9 @@
  un_condemnation_target: "国連非難"
  un_condemnation_target_desc: "国連は正式に[ROOT.GetCountry.GetName]を非難しました。 プレステージ、立法、および外交の評判は苦しんでいる。 5年間の記録に残っている非難。"
 
- un_je_voting_sanctions_tt: "#bold 国連Sanctions Vote — 進行中の投票。#! 永続保安協議会会員は、[GetGlobalVariable('un_sanction_target').GetCountry.GetName]に対する制裁を提案しました。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 運動が通過すると、ターゲットは5年間の厳しい経済罰に直面します。"
+ un_je_voting_sanctions_tt: "#bold 国連Sanctions Vote、進行中の投票。#! 永続保安協議会会員は、[GetGlobalVariable('un_sanction_target').GetCountry.GetName]に対する制裁を提案しました。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 運動が通過すると、ターゲットは5年間の厳しい経済罰に直面します。"
 
- un_je_voting_condemnation_tt: "#bold UNの非難投票 — 進行中の投票。#! 恒久的なセキュリティ協議会のメンバーは、[GetGlobalVariable('un_sanction_target').GetCountry.GetName]の正式な非難を提案しました。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 モーションが通過すると、ターゲットは、その威信と正当性に永続的な損傷を被ります。"
+ un_je_voting_condemnation_tt: "#bold UNの非難投票、進行中の投票。#! 恒久的なセキュリティ協議会のメンバーは、[GetGlobalVariable('un_sanction_target').GetCountry.GetName]の正式な非難を提案しました。 あなたの投票をキャストするために、以下のYayまたはNayボタンを使用します。 モーションが通過すると、ターゲットは、その威信と正当性に永続的な損傷を被ります。"
 
  un_je_under_sanctions_tt: "@warning! #bold [ROOT.GetCountry.GetName] は、現在国連の制裁下にある。#! 国際的なコミュニティは、[ROOT.GetCountry.GetName] に経済の罰則を課すことに投票しました。 銀行のスループット、投資および構造は厳しく治ります。 制裁は、期限が切れるまで強制的に残ります。"
 
@@ -297,14 +297,14 @@
  imf_events.1.t: "IMFの介入"
  imf_events.1.d: "[ROOT.GetCountry.GetName]の反論は危機にあります。 Debtは、市場を緊張させ、信用を慎重にするレベルに達しました。 国際通貨基金は、通知をとり、緊急融資を提供する委任を派遣しました。\n\n 条件は寛大ではありません。 有利率は罰レベルで設定されます。 国は、既存の経済政策に関係なく、無料の取引を採用する必要があります。 そして、資金を上書きする大きな力は、一定の義務が満たされていると期待します。 しかし、代替 - 安全ネットなしで直立した破産に近づいている - 悪化する可能性があります。"
  imf_events.1.f: "相続性と解体は、同時に利用できません。"
- imf_events.1.a: "融資を受け入れる — 融資が必要"
+ imf_events.1.a: "融資を受け入れる、融資が必要"
  imf_events.1.b: "個人情報の管理"
 
  imf_events.2.t: "IMF融資拡張"
  imf_events.2.d: "[SCOPE.sCountry('imf_debtor_scope').GetName] は、IMF 融資パッケージを受け入れています。 資金を下書きする大きな力の一つとして、[ROOT.GetCountry.GetName] 債務者国の義務を負います。 アレンジは、戦略的かつ金融的インプリケーションが付属しています。"
  imf_events.2.f: "Debtは外交の形態です。"
  imf_events.2.a: "お役に立てる"
- imf_events.2.b: "不幸 — 課される用語はあまりにも厳しい"
+ imf_events.2.b: "不幸、課される用語はあまりにも厳しい"
 
  imf_events.3.t: "IMFプログラム"
  imf_events.3.d: "IMFローン受入後5年、[ROOT.GetCountry.GetName]はプログラムの義務を果たしました。 利息の支払いが行われました, 条件が保証され, 偉大な電力の債権者満足. この国は、その創意工夫を凝らした経験から生まれます。そして、それが始まった時よりも、その資金をより良い注文で願っています。"
@@ -324,8 +324,8 @@
  imf_events.10.t: "戦争ボンド"
  imf_events.10.d: "強靭な緊張と戦争が進行して、財務省は、戦争債券の発行を緊急対策を提案しました。 市民や投資家は、将来の返済のための交換の州にお金を借りるために招待され、戦争の努力に資金を供給するための即時現金注射を提供します。\n\n 債券は機能しますが、債務であり、戦時化合物の債務は迅速に行われます。 供給の消費は軍機械にお金の流れとして上がります。"
  imf_events.10.f: "国民は、現在を守るために、その未来に対して借りています。"
- imf_events.10.a: "債券を発行 — 今のお金が必要"
- imf_events.10.b: "Decline — 私たちは未来を解決しません"
+ imf_events.10.a: "債券を発行、今のお金が必要"
+ imf_events.10.b: "Decline、私たちは未来を解決しません"
 
  imf_loan_modifier: "IMF融資条件"
  imf_loan_modifier_desc: "IMFローンが設置されています。 有利率は罰せられる高く、自由な貿易は必須です。 外国投資が流れていますが、経済社会は禁忌であり、正当な被害を受けています。"
@@ -371,7 +371,7 @@
  un_events.301.a: "保険会社"
 
  un_events.302.t: "[ROOT.GetCountry.GetName] 国連の制裁"
- un_events.302.d: "国連安全保障評議会は、[ROOT.GetCountry.GetName]に経済の制裁を指摘する決議を通過しました。 解像度は、必要な過半数でサポートされ、すぐに効果をとります。\n\n 取引制限は、現在進行中です。 分裂分離が深まる。 会員状態が予想される — 未対応 — sanctions regime.\n\n に従う 制裁は、セキュリティ評議会がそれらを確認するために招く場合を除き、5年間有効に残ります。"
+ un_events.302.d: "国連安全保障評議会は、[ROOT.GetCountry.GetName]に経済の制裁を指摘する決議を通過しました。 解像度は、必要な過半数でサポートされ、すぐに効果をとります。\n\n 取引制限は、現在進行中です。 分裂分離が深まる。 会員状態が予想される、未対応、sanctions regime.\n\n に従う 制裁は、セキュリティ評議会がそれらを確認するために招く場合を除き、5年間有効に残ります。"
  un_events.302.f: "全世界の意見から国を絶縁しない。"
  un_events.302.a: "この解決を拒絶する"
 
@@ -901,3 +901,4 @@
  notification_smd_un_condemnation_passed_name:0 "国連非難決議が可決"
  notification_smd_un_condemnation_passed_desc:0 "国際連合は[GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName]を正式に非難した。"
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
+ smd_io_eu_cannot_join_tt:0 "欧州連合は超国家的機関であり、国際機関に加盟することはできません。"

@@ -29,7 +29,7 @@
  un_events.100.c: "Resolución sobre el Desarrollo Económico"
  un_events.100.e: "Resolución sobre la tecnología de la UNESCO"
 
- un_events.101.t: "Naciones Unidas — Resolución bajo debate"
+ un_events.101.t: "Naciones Unidas, Resolución bajo debate"
  un_events.101.d: "Se ha propuesto una resolución en la Asamblea General de las Naciones Unidas. id=0/año puede votar utilizando los botones Yay o Nay en la entrada de la revista de las Naciones Unidas. Los miembros del Consejo de Seguridad Permanente emitieron votos de doble peso. El resultado será anunciado en 120 días."
  un_events.101.a: "Entendido, deliberaremos"
 
@@ -54,13 +54,13 @@
  un_motion_progress_bar_second_desc: ""
  un_motion_progress_from_yes_votes: ""
 
- un_resolution_environment: "UN Resolution — Environmental Protection"
+ un_resolution_environment: "UN Resolution, Environmental Protection"
  un_resolution_environment_desc: "Las Naciones Unidas han aprobado una resolución sobre protección ambiental. id=0/año se ha comprometido a reducir la generación de contaminación y mejorar las normas ambientales para los próximos cinco años."
 
- un_resolution_peace: "UN Resolution — World Peace"
+ un_resolution_peace: "UN Resolution, World Peace"
  un_resolution_peace_desc: "Las Naciones Unidas han aprobado una resolución sobre la paz mundial. id=0/ título se beneficia de la reducción de la generación de infamia y mejora de la posición diplomática durante los próximos cinco años."
 
- un_resolution_economy: "UN Resolution — Economic Development"
+ un_resolution_economy: "UN Resolution, Economic Development"
  un_resolution_economy_desc: "Las Naciones Unidas han aprobado una resolución sobre el desarrollo económico. id=0/¢ recibe bonos de construcción e inversión que reflejan la cooperación económica internacional durante los próximos cinco años."
 
  un_resolution_technology: "Resolución de la ONU - Tecnología de la UNESCO"
@@ -90,7 +90,7 @@
  un_events.4.a: "Estamos solos."
 
  un_events.10.t: "Miembro del Consejo de Seguridad electo"
- un_events.10.d: "La Asamblea General de las Naciones Unidas ha elegido un nuevo miembro rotatorio del Consejo de Seguridad: <x id=0/año."
+ un_events.10.d: "La Asamblea General de las Naciones Unidas ha elegido un nuevo miembro rotatorio del Consejo de Seguridad: [un_rotating_member.GetName]."
  un_events.10.a: "Anotado."
 
  unsc_member: "UNSC Member"
@@ -149,7 +149,7 @@
  condemn_requires_infamy_tt: "El objetivo debe tener una infamia notable"
  propose_un_sanctions_perm_member_tt: "Sólo los miembros permanentes del Consejo de Seguridad pueden proponer sanciones o condenas de las Naciones Unidas"
 
- un_events.102.t: "Naciones Unidas — Voto de sanciones"
+ un_events.102.t: "Naciones Unidas, Voto de sanciones"
  un_events.102.d: "Un miembro permanente del Consejo de Seguridad ha propuesto una resolución contra un Estado miembro. id=0/año puede votar utilizando los botones Yay o Nay en la entrada de la revista de las Naciones Unidas. El resultado será anunciado en 120 días."
  un_events.102.a: "Vamos a deliberar cuidadosamente"
 
@@ -207,7 +207,7 @@
  un_events.101.b: "Voto NO"
 
  un_events.202_veto.t: "UN Resolution Vetoed"
- un_events.202_veto.d: "La moción 'directx id=0/año' fue vetada por <x id=1/conferencia."
+ un_events.202_veto.d: "La moción '[GetGlobalVariable('un_current_motion_name')]' fue vetada por [GetGlobalVariable('un_motion_veto').GetCountry.GetName]."
 
  un_events.203_pass.t: "Resolución aprobada por la ONU"
  un_events.203_pass.d: "La moción 'directx id=0/año' ha aprobado el voto del Consejo de Seguridad."
@@ -222,7 +222,7 @@
  un_fail_desc: "La moción 'directx id=0/año' no logró una mayoría en el voto del Consejo de Seguridad."
 
  un_vetoed: "Resolución Vetoed"
- un_vetoed_desc: "La moción 'directx id=0/año' fue vetada por <x id=1/conferencia."
+ un_vetoed_desc: "La moción '[GetGlobalVariable('un_current_motion_name')]' fue vetada por [GetGlobalVariable('un_motion_veto').GetCountry.GetName]."
 
  je_european_union: "Unión Europea"
  je_european_union_reason: "La Unión Europea es uno de los proyectos políticos y económicos más ambiciosos de la era moderna. Construido sobre los principios de integración económica, gobernanza compartida y seguridad colectiva, la UE proporciona a sus miembros un mercado común, una política comercial coordinada y un asiento en la mesa para configurar el futuro del continente. La membresía trae la promesa de libre movimiento de bienes, servicios, capital y personas, una oportunidad sin precedentes para la prosperidad. Sin embargo, la Unión no está sin sus desafíos. Los miembros deben navegar por negociaciones complejas, acatar normas supranacionales y comprometer elementos de soberanía nacional. La integración más profunda crece, mientras más el destino de cada miembro está ligado a la del colectivo. Si un país prospera o lucha dentro de la UE depende de su capacidad para equilibrar los intereses nacionales con el bien común, forjando un camino dentro de un sindicato que pretende ser más que la suma de sus partes."
@@ -295,9 +295,9 @@
  imf_obligations_paid_tt: "Obligaciones pagadas temprano. Mejoraron las relaciones de poder."
 
  imf_events.1.t: "FMI Intervención"
- imf_events.1.d: "El tesorería de id=0/año está en crisis. La deuda ha alcanzado un nivel que hace que los mercados nerviosos y los acreedores cautelosos. El Fondo Monetario Internacional ha tomado nota y ha enviado una delegación para ofrecer financiación de emergencia. Los términos no son generosos. Los tipos de interés se establecerán en niveles de castigo. El país tendrá que adoptar el libre comercio, independientemente de su política económica actual. Y los grandes poderes que subescriben el fondo esperarán que se cumplan ciertas obligaciones. Pero la alternativa —acercándose a la bancarrota sin una red de seguridad— puede ser peor."
+ imf_events.1.d: "El tesorería de id=0/año está en crisis. La deuda ha alcanzado un nivel que hace que los mercados nerviosos y los acreedores cautelosos. El Fondo Monetario Internacional ha tomado nota y ha enviado una delegación para ofrecer financiación de emergencia. Los términos no son generosos. Los tipos de interés se establecerán en niveles de castigo. El país tendrá que adoptar el libre comercio, independientemente de su política económica actual. Y los grandes poderes que subescriben el fondo esperarán que se cumplan ciertas obligaciones. Pero la alternativa, acercándose a la bancarrota sin una red de seguridad, puede ser peor."
  imf_events.1.f: "La soberanía y la solvencia rara vez están disponibles al mismo tiempo."
- imf_events.1.a: "Aceptar el préstamo — necesitamos la financiación"
+ imf_events.1.a: "Aceptar el préstamo, necesitamos la financiación"
  imf_events.1.b: "Rechazar - gestionaremos nuestros propios asuntos"
 
  imf_events.2.t: "Préstamo del FMI extendido"
@@ -307,25 +307,25 @@
  imf_events.2.b: "Desgraciadamente: los términos impuestos son demasiado duros"
 
  imf_events.3.t: "Programa del FMI"
- imf_events.3.d: "Cinco años después de aceptar un préstamo del FMI, id=0/año ha cumplido sus obligaciones programáticas. Los pagos de intereses se han hecho, las condiciones soportadas, y los grandes acreedores de poder satisfechos. El país emerge de la experiencia con su soberanía restaurada — y, una esperanza, con sus finanzas en mejor orden que cuando comenzó."
+ imf_events.3.d: "Cinco años después de aceptar un préstamo del FMI, id=0/año ha cumplido sus obligaciones programáticas. Los pagos de intereses se han hecho, las condiciones soportadas, y los grandes acreedores de poder satisfechos. El país emerge de la experiencia con su soberanía restaurada, y, una esperanza, con sus finanzas en mejor orden que cuando comenzó."
  imf_events.3.f: "El libro está equilibrado. Las lecciones son más difíciles de medir."
  imf_events.3.a: "Hemos pasado por eso."
 
  imf_events.4.t: "Retirada del FMI"
- imf_events.4.d: "Se retira del Fondo Monetario Internacional. La decisión refleja la convicción de que los costos de afiliación —las condiciones, las obligaciones, la pérdida de soberanía económica durante una crisis— superan los beneficios del acceso a la financiación de emergencia. Los grandes poderes no estarán contentos. Y si se trata de una quiebra, no habrá red de seguridad."
+ imf_events.4.d: "Se retira del Fondo Monetario Internacional. La decisión refleja la convicción de que los costos de afiliación, las condiciones, las obligaciones, la pérdida de soberanía económica durante una crisis, superan los beneficios del acceso a la financiación de emergencia. Los grandes poderes no estarán contentos. Y si se trata de una quiebra, no habrá red de seguridad."
  imf_events.4.f: "La independencia tiene un precio. También depende."
  imf_events.4.a: "Estamos solos, como deberíamos"
 
  imf_events.5.t: "Un país ha abandonado el FMI"
- imf_events.5.d: "Se ha retirado del Fondo Monetario Internacional. La decisión es una reprensión al orden financiero internacional — y señales que <x id=1/ título tiene la intención de trazar su propio curso económico, para mejor o peor."
+ imf_events.5.d: "[SCOPE.sCountry('imf_leaver_scope').GetName] se ha retirado del Fondo Monetario Internacional. La decisión es una reprimenda al orden financiero internacional e indica que [SCOPE.sCountry('imf_leaver_scope').GetName] pretende trazar su propio rumbo económico, para bien o para mal."
  imf_events.5.f: "Un deudor menos. Una palanca menos."
  imf_events.5.a: "Notas"
 
  imf_events.10.t: "Bonos de guerra"
- imf_events.10.d: "Con el tesoro tenso y la guerra en curso, el Ministerio de Finanzas ha propuesto una medida de emergencia: la emisión de bonos de guerra. Se invitaría a ciudadanos e inversores a prestar dinero al Estado a cambio de futuros pagos con interés, proporcionando una inyección inmediata de efectivo para financiar el esfuerzo de guerra. Los bonos funcionarán —pero son deuda y deuda en compuestos de tiempo de guerra rápidamente. El consumo de suministros aumentará a medida que el dinero fluya en la máquina militar."
+ imf_events.10.d: "Con el tesoro tenso y la guerra en curso, el Ministerio de Finanzas ha propuesto una medida de emergencia: la emisión de bonos de guerra. Se invitaría a ciudadanos e inversores a prestar dinero al Estado a cambio de futuros pagos con interés, proporcionando una inyección inmediata de efectivo para financiar el esfuerzo de guerra. Los bonos funcionarán, pero son deuda y deuda en compuestos de tiempo de guerra rápidamente. El consumo de suministros aumentará a medida que el dinero fluya en la máquina militar."
  imf_events.10.f: "Una nación toma prestada contra su futuro para defender su presente."
- imf_events.10.a: "Emitir los bonos — necesitamos el dinero ahora"
- imf_events.10.b: "Decline — no hipotecaremos nuestro futuro"
+ imf_events.10.a: "Emitir los bonos, necesitamos el dinero ahora"
+ imf_events.10.b: "Decline, no hipotecaremos nuestro futuro"
 
  imf_loan_modifier: "Condiciones de préstamo del FMI"
  imf_loan_modifier_desc: "Un préstamo del FMI está en su lugar. Las tasas de interés son castigadamente altas y el libre comercio es obligatorio. La inversión extranjera está fluyendo, pero la soberanía económica está limitada y la legitimidad ha sufrido."
@@ -349,7 +349,7 @@
  war_bonds_refused_modifier_desc: "El gobierno se negó a emitir bonos de guerra. La disciplina fiscal se mantiene, pero el ejército siente la presión."
 
  un_events.6.t: "Nuestras fuerzas regresan de la Misión de la ONU"
- un_events.6.d: "Las fuerzas de id=0/año han completado su servicio en la misión de mantenimiento de la paz de las Naciones Unidas y regresan a casa. La contribución fue modesta en términos militares, pero significativa diplomáticamente — id=1/ título estaba presente cuando importaba. El general ha vuelto."
+ un_events.6.d: "Las fuerzas de id=0/año han completado su servicio en la misión de mantenimiento de la paz de las Naciones Unidas y regresan a casa. La contribución fue modesta en términos militares, pero significativa diplomáticamente, id=1/ título estaba presente cuando importaba. El general ha vuelto."
  un_events.6.a: "Bienvenido a casa"
 
  un_peacekeeping_contribution: "Contribución de las Naciones Unidas para el Mantenimiento de la Paz"
@@ -901,3 +901,4 @@
  notification_smd_un_condemnation_passed_name:0 "Condena de la ONU aprobada"
  notification_smd_un_condemnation_passed_desc:0 "Las Naciones Unidas han condenado formalmente a [GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName]."
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
+ smd_io_eu_cannot_join_tt:0 "La Unión Europea es un organismo supranacional y no puede unirse a organizaciones internacionales."

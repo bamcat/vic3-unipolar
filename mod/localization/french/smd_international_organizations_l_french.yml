@@ -22,16 +22,16 @@
  smd_un_unsc_no_pending_tt: "No membership application pending, and no Security Council application in the past 10 years"
  io_vote_projection_unsc_tt: "#header Projected Security Council vote#!\nPermanent members who would veto us: #negative [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_against_projected')|0]#! out of [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_members')|0]\nAny single permanent member can veto us, but only with a real reason: we are rivals, at war, under embargo, they are antagonistic or belligerent toward us, or relations are poor or worse."
 
- un_events.100.t: "Nations Unies — Proposer une résolution"
+ un_events.100.t: "Nations Unies, Proposer une résolution"
  un_events.100.d: "En tant que membre de l'Organisation des Nations Unies, [ROOT.GetCountry.GetName] peut proposer une résolution sur laquelle l'Assemblée générale votera. Sélectionnez la résolution à soumettre pour débat. Tous les Etats membres seront notifiés et pourront voter en utilisant les boutons de la rubrique des Nations Unies."
  un_events.100.a: "Résolution sur la protection de l ' environnement"
  un_events.100.b: "Résolution sur la paix dans le monde"
  un_events.100.c: "Résolution sur le développement économique"
  un_events.100.e: "Résolution sur la technologie de l'UNESCO"
 
- un_events.101.t: "Nations unies — Résolution en débat"
+ un_events.101.t: "Nations unies, Résolution en débat"
  un_events.101.d: "Une résolution a été proposée à l ' Assemblée générale des Nations Unies. [ROOT.GetCountry.GetName] peut voter en utilisant les boutons Yay ou Nay dans l'entrée du journal des Nations Unies. Les membres du Conseil permanent de sécurité votent pour deux poids. Le résultat sera annoncé dans 120 jours."
- un_events.101.a: "Compris — nous allons délibérer"
+ un_events.101.a: "Compris, nous allons délibérer"
 
  un_motion_passed: "Résolution adoptée"
  un_motion_passed_desc: "Une résolution de l'ONU a été adoptée. [ROOT.GetCountry.GetName] recevra ses effets pour les cinq prochaines années."
@@ -41,29 +41,29 @@
 
  un_je_no_motion_tt: "Aucune résolution n'est actuellement en discussion. Utilisez le #bold Proposer un bouton Résolution#! pour présenter une motion à l'Assemblée générale."
 
- un_je_voting_environment_tt: "#bold Résolution sur la protection de l'environnement — vote en cours.#! Les États membres votent. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Le résultat sera annoncé à la clôture de la période de vote."
+ un_je_voting_environment_tt: "#bold Résolution sur la protection de l'environnement, vote en cours.#! Les États membres votent. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Le résultat sera annoncé à la clôture de la période de vote."
 
- un_je_voting_peace_tt: "#bold Résolution sur la paix dans le monde — vote en cours.#! Les États membres votent. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Le résultat sera annoncé à la clôture de la période de vote."
+ un_je_voting_peace_tt: "#bold Résolution sur la paix dans le monde, vote en cours.#! Les États membres votent. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Le résultat sera annoncé à la clôture de la période de vote."
 
- un_je_voting_economy_tt: "#bold Résolution sur le développement économique — vote en cours.#! Les États membres votent. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Le résultat sera annoncé à la clôture de la période de vote."
+ un_je_voting_economy_tt: "#bold Résolution sur le développement économique, vote en cours.#! Les États membres votent. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Le résultat sera annoncé à la clôture de la période de vote."
 
- un_je_voting_technology_tt: "#bold Résolution sur la technologie de l'UNESCO — vote en cours.#! Les États membres votent. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Le résultat sera annoncé à la clôture de la période de vote."
+ un_je_voting_technology_tt: "#bold Résolution sur la technologie de l'UNESCO, vote en cours.#! Les États membres votent. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Le résultat sera annoncé à la clôture de la période de vote."
 
  un_motion_progress_bar: "Appui à la résolution"
  un_motion_progress_bar_desc: "Part favorable des voix: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%1]#! Votes en faveur: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0])"
  un_motion_progress_bar_second_desc: ""
  un_motion_progress_from_yes_votes: ""
 
- un_resolution_environment: "Résolution de l'ONU — Protection de l'environnement"
+ un_resolution_environment: "Résolution de l'ONU, Protection de l'environnement"
  un_resolution_environment_desc: "L'ONU a adopté une résolution sur la protection de l'environnement. [ROOT.GetCountry.GetName] s'est engagé à réduire la production de pollution et à améliorer les normes environnementales pour les cinq prochaines années."
 
- un_resolution_peace: "Résolution de l'ONU — Paix mondiale"
+ un_resolution_peace: "Résolution de l'ONU, Paix mondiale"
  un_resolution_peace_desc: "L ' ONU a adopté une résolution sur la paix mondiale. [ROOT.GetCountry.GetName] bénéficie de la réduction de la génération d'infamies et de l'amélioration de la position diplomatique pour les cinq prochaines années."
 
- un_resolution_economy: "Résolution de l'ONU — Développement économique"
+ un_resolution_economy: "Résolution de l'ONU, Développement économique"
  un_resolution_economy_desc: "L'ONU a adopté une résolution sur le développement économique. [ROOT.GetCountry.GetName] reçoit des primes de construction et d'investissement reflétant la coopération économique internationale pour les cinq prochaines années."
 
- un_resolution_technology: "Résolution de l'ONU — Technologie de l'UNESCO"
+ un_resolution_technology: "Résolution de l'ONU, Technologie de l'UNESCO"
  un_resolution_technology_desc: "L ' ONU a adopté une résolution sur la technologie et l ' éducation. [ROOT.GetCountry.GetName] bénéficie d'un meilleur accès à l'éducation et de qualifications pop pour les cinq prochaines années."
 
  sb_request_peacekeepers: "Demande aux Casques bleus des Nations Unies"
@@ -113,7 +113,7 @@
  defense_attache_desc: "Embarquez des conseillers militaires et des officiers de liaison avec les forces armées du pays cible. La cible gagne en expérience et réduit les coûts militaires; la source gagne en influence et en diplomatie. Le pays source doit maintenir une plus grande projection de puissance que la cible."
 
  cultural_exchange: "Échange culturel"
- cultural_exchange_desc: "Établir un programme officiel d'échange culturel — expositions partagées, programmes universitaires et contacts entre les gens. Les deux pays gagnent du prestige, de l'influence et deviennent plus attrayants pour les migrants."
+ cultural_exchange_desc: "Établir un programme officiel d'échange culturel, expositions partagées, programmes universitaires et contacts entre les gens. Les deux pays gagnent du prestige, de l'influence et deviennent plus attrayants pour les migrants."
 
  research_partnership: "Partenariat de recherche"
  research_partnership_desc: "Une entente officielle pour partager les programmes de recherche et les établissements universitaires. Les deux pays bénéficient d'une meilleure vitesse de recherche et d'une meilleure diffusion des technologies. Exige que les deux parties soient au moins des pouvoirs reconnus."
@@ -124,7 +124,7 @@
  research_partnership_rank_tt: "Les deux pays doivent être au moins des pouvoirs reconnus pour conclure un partenariat de recherche"
 
  financial_sanctions: "Les sanctions financières"
- financial_sanctions_desc: "Couper la relation financière de [ROOT.GetCountry.GetName] avec l'objectif — bloquer l'accès aux marchés de crédit et restreindre la négociation de titres. Les secteurs bancaire et financier de l'objectif souffriront considérablement."
+ financial_sanctions_desc: "Couper la relation financière de [ROOT.GetCountry.GetName] avec l'objectif, bloquer l'accès aux marchés de crédit et restreindre la négociation de titres. Les secteurs bancaire et financier de l'objectif souffriront considérablement."
 
  condemn: "Condamner"
  condemn_desc: "Condamner officiellement les actions du pays cible. La cible subit un impact durable sur le prestige, la légitimité et la réputation diplomatique. Exige que la cible ait une infamie importante."
@@ -149,7 +149,7 @@
  condemn_requires_infamy_tt: "La cible doit avoir une infamie notable"
  propose_un_sanctions_perm_member_tt: "Seuls les membres permanents du Conseil de sécurité peuvent proposer des sanctions ou des condamnations de l'ONU"
 
- un_events.102.t: "Organisation des Nations Unies — Vote pour les sanctions"
+ un_events.102.t: "Organisation des Nations Unies, Vote pour les sanctions"
  un_events.102.d: "Un membre permanent du Conseil de sécurité a proposé une résolution contre un État membre. [ROOT.GetCountry.GetName] peut voter en utilisant les boutons Yay ou Nay dans l'entrée du journal des Nations Unies. Le résultat sera annoncé dans 120 jours."
  un_events.102.a: "Nous délibérerons soigneusement"
 
@@ -171,9 +171,9 @@
  un_condemnation_target: "Condamnation de l'ONU"
  un_condemnation_target_desc: "Les Nations Unies ont officiellement condamné [ROOT.GetCountry.GetName]. Le prestige, la légitimité et la réputation diplomatique ont souffert. La condamnation reste en vigueur pendant cinq ans."
 
- un_je_voting_sanctions_tt: "#bold Vote des sanctions des Nations Unies — vote en cours.#! Un membre permanent du Conseil de sécurité a proposé des sanctions contre [GetGlobalVariable('un_sanction_target').GetCountry.GetName]. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Si la motion est adoptée, la cible sera passible de lourdes sanctions économiques pendant cinq ans."
+ un_je_voting_sanctions_tt: "#bold Vote des sanctions des Nations Unies, vote en cours.#! Un membre permanent du Conseil de sécurité a proposé des sanctions contre [GetGlobalVariable('un_sanction_target').GetCountry.GetName]. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Si la motion est adoptée, la cible sera passible de lourdes sanctions économiques pendant cinq ans."
 
- un_je_voting_condemnation_tt: "#bold Vote de condamnation de l'ONU — vote en cours.#! Un membre permanent du Conseil de sécurité a proposé de condamner officiellement [GetGlobalVariable('un_sanction_target').GetCountry.GetName]. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Si la motion passe, la cible subira des dommages durables à son prestige et à sa légitimité."
+ un_je_voting_condemnation_tt: "#bold Vote de condamnation de l'ONU, vote en cours.#! Un membre permanent du Conseil de sécurité a proposé de condamner officiellement [GetGlobalVariable('un_sanction_target').GetCountry.GetName]. Utilisez les boutons Yay ou Nay ci-dessous pour voter. Si la motion passe, la cible subira des dommages durables à son prestige et à sa légitimité."
 
  un_je_under_sanctions_tt: "@warning! #bold [ROOT.GetCountry.GetName] est actuellement sous sanctions des Nations Unies.#! La communauté internationale a voté pour imposer des sanctions économiques à [ROOT.GetCountry.GetName]. Le débit bancaire, les investissements et la construction sont fortement réduits. Les sanctions resteront en vigueur jusqu'à leur expiration."
 
@@ -294,15 +294,15 @@
  imf_obligations_paid_tt: "Les obligations ont été payées tôt. De grandes relations de pouvoir se sont améliorées."
 
  imf_events.1.t: "Intervention du FMI"
- imf_events.1.d: "Le trésor de [ROOT.GetCountry.GetName] est en crise. La dette a atteint un niveau qui rend les marchés nerveux et les créanciers prudents. Le Fonds monétaire international a pris note — et a envoyé une délégation pour offrir un financement d'urgence.\n\n Les termes ne sont pas généreux. Les taux d'intérêt seront fixés à des niveaux de sanction. Le pays sera tenu d'adopter le libre-échange, quelle que soit sa politique économique existante. Et les grandes puissances qui ont souscrit le fonds s'attendent à ce que certaines obligations soient remplies. Mais l'alternative — approcher de la faillite sans filet de sécurité — peut être pire."
+ imf_events.1.d: "Le trésor de [ROOT.GetCountry.GetName] est en crise. La dette a atteint un niveau qui rend les marchés nerveux et les créanciers prudents. Le Fonds monétaire international a pris note, et a envoyé une délégation pour offrir un financement d'urgence.\n\n Les termes ne sont pas généreux. Les taux d'intérêt seront fixés à des niveaux de sanction. Le pays sera tenu d'adopter le libre-échange, quelle que soit sa politique économique existante. Et les grandes puissances qui ont souscrit le fonds s'attendent à ce que certaines obligations soient remplies. Mais l'alternative, approcher de la faillite sans filet de sécurité, peut être pire."
  imf_events.1.f: "La souveraineté et la solvabilité sont rarement disponibles en même temps."
- imf_events.1.a: "Accepter le prêt — nous avons besoin du financement"
- imf_events.1.b: "Refuser — nous gérerons nos propres affaires"
+ imf_events.1.a: "Accepter le prêt, nous avons besoin du financement"
+ imf_events.1.b: "Refuser, nous gérerons nos propres affaires"
 
  imf_events.2.t: "Prêt prolongé du FMI"
  imf_events.2.d: "[SCOPE.sCountry('imf_debtor_scope').GetName] a accepté un ensemble de prêts du FMI. Comme l'un des grands pouvoirs de souscription du fonds, [ROOT.GetCountry.GetName] détient maintenant des obligations de la nation débitrice. Cet arrangement a des incidences stratégiques et financières."
  imf_events.2.f: "La dette est une forme de diplomatie."
- imf_events.2.a: "Bien — cela nous donne un effet de levier"
+ imf_events.2.a: "Bien, cela nous donne un effet de levier"
  imf_events.2.b: "Malheureusement, les conditions imposées sont trop sévères."
 
  imf_events.3.t: "Programme du FMI conclu"
@@ -311,20 +311,20 @@
  imf_events.3.a: "Nous y sommes parvenus."
 
  imf_events.4.t: "Retrait du FMI"
- imf_events.4.d: "[ROOT.GetCountry.GetName] se retire du Fonds monétaire international. La décision reflète la conviction que les coûts de l'adhésion — les conditions, les obligations, la perte de souveraineté économique en période de crise — l'emportent sur les avantages de l'accès au financement d'urgence.\n\n Les grandes puissances ne seront pas satisfaites. Et devrait [ROOT.GetCountry.GetName] jamais plus approcher la faillite, il n'y aura pas de filet de sécurité."
+ imf_events.4.d: "[ROOT.GetCountry.GetName] se retire du Fonds monétaire international. La décision reflète la conviction que les coûts de l'adhésion, les conditions, les obligations, la perte de souveraineté économique en période de crise, l'emportent sur les avantages de l'accès au financement d'urgence.\n\n Les grandes puissances ne seront pas satisfaites. Et devrait [ROOT.GetCountry.GetName] jamais plus approcher la faillite, il n'y aura pas de filet de sécurité."
  imf_events.4.f: "L'indépendance a un prix. Tout comme la dépendance."
- imf_events.4.a: "Nous sommes seuls — comme nous devrions"
+ imf_events.4.a: "Nous sommes seuls, comme nous devrions"
 
  imf_events.5.t: "Un pays a quitté le FMI"
- imf_events.5.d: "[SCOPE.sCountry('imf_leaver_scope').GetName] s'est retiré du Fonds monétaire international. La décision est un reproche à l'ordre financier international — et indique que [SCOPE.sCountry('imf_leaver_scope').GetName] a l'intention de tracer sa propre voie économique, pour le meilleur ou le pire."
+ imf_events.5.d: "[SCOPE.sCountry('imf_leaver_scope').GetName] s'est retiré du Fonds monétaire international. La décision est un reproche à l'ordre financier international, et indique que [SCOPE.sCountry('imf_leaver_scope').GetName] a l'intention de tracer sa propre voie économique, pour le meilleur ou le pire."
  imf_events.5.f: "Un débiteur de moins. Un levier de moins."
  imf_events.5.a: "Noté"
 
  imf_events.10.t: "Obligations de guerre"
  imf_events.10.d: "Avec la pression du Trésor et la guerre en cours, le ministère des Finances a proposé une mesure d'urgence : l'émission d'obligations de guerre. Les citoyens et les investisseurs seraient invités à prêter de l'argent à l'État en échange d'un remboursement futur avec intérêts, fournissant une injection de fonds immédiate pour financer l'effort de guerre.\n\n Les obligations fonctionneront, mais ce sont des dettes et des dettes en temps de guerre. La consommation d'approvisionnement augmentera à mesure que l'argent se déversera dans la machine militaire."
  imf_events.10.f: "Une nation emprunte contre son avenir pour défendre son présent."
- imf_events.10.a: "Émettre les obligations — nous avons besoin de l'argent maintenant"
- imf_events.10.b: "Déclin — nous n'hypothèquerons pas notre avenir"
+ imf_events.10.a: "Émettre les obligations, nous avons besoin de l'argent maintenant"
+ imf_events.10.b: "Déclin, nous n'hypothèquerons pas notre avenir"
 
  imf_loan_modifier: "Conditions de prêt du FMI"
  imf_loan_modifier_desc: "Un prêt du FMI est en place. Les taux d'intérêt sont très élevés et le libre-échange est obligatoire. L'investissement étranger se répand, mais la souveraineté économique est limitée et la légitimité a souffert."
@@ -336,7 +336,7 @@
  imf_refused_loan_modifier_desc: "Le pays a refusé l'aide du FMI et gérera sa dette seule. Les conditions de crédit se sont détériorées."
 
  imf_post_loan_stability: "Recouvrement après le programme"
- imf_post_loan_stability_desc: "Le programme du FMI a pris fin. Ayant rempli ses obligations, le gouvernement a acquis une certaine crédibilité — et les finances du pays sont en meilleur état."
+ imf_post_loan_stability_desc: "Le programme du FMI a pris fin. Ayant rempli ses obligations, le gouvernement a acquis une certaine crédibilité, et les finances du pays sont en meilleur état."
 
  imf_left_modifier: "En dehors du FMI"
  imf_left_modifier_desc: "Ce pays s'est retiré du FMI. Elle est exempte d'obligations des créanciers mais coupée du financement international d'urgence. Les flux d'investissement sont réduits."
@@ -348,7 +348,7 @@
  war_bonds_refused_modifier_desc: "Le gouvernement a refusé d'émettre des obligations de guerre. La discipline budgétaire est maintenue, mais l'armée en ressent la difficulté."
 
  un_events.6.t: "Nos forces reviennent de la mission des Nations Unies"
- un_events.6.d: "[ROOT.GetCountry.GetAdjective] les forces ont terminé leur service dans la mission de maintien de la paix des Nations Unies et rentrent chez elles. La contribution était modeste en termes militaires, mais diplomatiquement significative — [ROOT.GetCountry.GetName] était présente quand elle comptait. Le général est de retour."
+ un_events.6.d: "[ROOT.GetCountry.GetAdjective] les forces ont terminé leur service dans la mission de maintien de la paix des Nations Unies et rentrent chez elles. La contribution était modeste en termes militaires, mais diplomatiquement significative, [ROOT.GetCountry.GetName] était présente quand elle comptait. Le général est de retour."
  un_events.6.a: "Bienvenue chez vous"
 
  un_peacekeeping_contribution: "Contribution des Nations Unies pour le maintien de la paix"
@@ -900,3 +900,4 @@
  notification_smd_un_condemnation_passed_name:0 "Condamnation de l'ONU adoptée"
  notification_smd_un_condemnation_passed_desc:0 "Les Nations unies ont officiellement condamné [GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName]."
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
+ smd_io_eu_cannot_join_tt:0 "L'Union européenne est un organisme supranational et ne peut pas adhérer aux organisations internationales."

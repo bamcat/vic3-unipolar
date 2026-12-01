@@ -9,7 +9,7 @@
  cartel_je_cracking_down_tt:0 "El gobierno está luchando activamente contra el narcotráfico. La campaña es drenar autoridad pero mejorar la posición internacional de id=0/año."
  cartel_je_no_policy_tt:0 "No se ha establecido ninguna política. Utilice los botones de abajo para elegir cómo idx id=0/año manejará los cárteles."
  cartel_fight_je_commander_needed_tt:0 "No se ha desplegado ningún comandante. Utilice el botón de abajo para enviar un general al campo."
- cartel_fight_je_commander_active_tt:0 "id=0/año está llevando a cabo operaciones contra-cartel en <x id=1/Consejo."
+ cartel_fight_je_commander_active_tt:0 "[ROOT.GetCountry.Var('cartel_general_storage').GetCharacter.GetFullName] dirige las operaciones contra los cárteles en [ROOT.GetCountry.GetName]."
 
  mdw_events.7:0 "prueba de prueba"
 
@@ -24,7 +24,7 @@
  cartel_button_stop_crackdown_desc:0 "Fin de la campaña contra la trata para conservar la autoridad. Se levantará la prohibición del opio y sufrirá la buena voluntad internacional."
 
  cartel_button_deploy_general_name:0 "Despliegue a un Comandante"
- cartel_button_deploy_general_desc:0 "Seleccione un general para liderar operaciones de contracartel en <x id=0/ Conf."
+ cartel_button_deploy_general_desc:0 "Selecciona un general para dirigir las operaciones contra los cárteles en [ROOT.GetCountry.GetName]."
  cartel_need_general_tt:0 "Requiere al menos un general disponible"
 
  cartel_suppression_bar:0 "Cartel Suppression"
@@ -46,7 +46,7 @@
  cartel.3.t:0 "El Chapo ha escapado"
  cartel.3.d:0 "Lo imposible ha pasado. Joaquín 'El Chapo' Guzmán ha escapado de la prisión de máxima seguridad de Altiplano a través de un túnel excavado directamente en su celda, una hazaña de ingeniería que tardó meses en completar e implicar la complicidad de guardias, contratistas y funcionarios a múltiples niveles. La fuga es una humillación internacional. El gobierno de id=2/año ha tomado un golpe catastrófico a su credibilidad. Y en algún lugar en el territorio id=4/ título, el más poderoso narcotraficante del mundo es libre."
  cartel.3.f:0 "Siempre iba a escapar. La única pregunta era cuándo."
- cartel.3.a:0 "Esto es una indignación — los cabezales se lanzarán"
+ cartel.3.a:0 "Esto es una indignación, los cabezales se lanzarán"
 
  cartel.4.t:0 "Los carretes dividen id=0/"
  cartel.4.d:0 "Años de política estatal fallida o ausentes han dejado vacío. Las principales organizaciones cárteles han establecido ahora, mediante la violencia, la negociación y la corrupción selectiva de las autoridades locales, esferas territoriales reconocidas de influencia en todo el territorio id=0/año. El CJNG controla el centro y el oeste. El Cartel del Golfo tiene la costa noreste. El Cártel de Sinaloa es dominante en el noroeste. El Cártel del Nordeste ha excavado su propio territorio en Coahuila y Zacatecas. El estado id=3/propiado tiene, en efecto, soberanía cedida sobre partes de su propio país. Esto no puede soportar."
@@ -56,12 +56,12 @@
  cartel.5.t:0 "A Cartel Assassination"
  cartel.5.d_crackdown:0 "Se ha asesinado una campaña de contracartel de la policía o un funcionario militar de categoría superior, que tiene por objeto intimidar al Estado y señalar que los carteles pueden llegar a cualquiera. El funeral es mañana. La investigación ya ha identificado sospechosos. La pregunta es si El gobierno de id=2/año tiene la voluntad de perseguirlos."
  cartel.5.d_cooperation:0 "Un cártel rival ha asesinado a uno de los tenientes clave de sus socios criminales, y el golpe de espalda está aterrizando en el gobierno de id=0/año. The killing was carried out in broad daylight in a major city. Es imposible pretender que el estado no tiene nada que ver con los hombres que hicieron esto."
- cartel.5.d_default:0 "Una figura prominente —político, periodista o juez— ha sido asesinada por hombres armados vinculados a cárteles en idx id=0/año. El asesinato es descarado. El mensaje es claro: los cárteles operan sin temor al estado."
+ cartel.5.d_default:0 "Una figura prominente, político, periodista o juez, ha sido asesinada por hombres armados vinculados a cárteles en idx id=0/año. El asesinato es descarado. El mensaje es claro: los cárteles operan sin temor al estado."
  cartel.5.f:0 "La impunidad es el arma más grande del cártel."
  cartel.5.a:0 "Encontraremos a los responsables."
 
  cartel.6.t:0 "Cartel Money Laundering Exposed"
- cartel.6.d_crackdown:0 "Una unidad de inteligencia financiera id=0/tio ha descubierto evidencia de que el dinero del cártel está fluyendo a través de negocios legítimos — empresas de construcción, restaurantes, concesionarios de automóviles— en <x id=1/año. La escala de la operación de lavado sugiere una profunda penetración de la economía formal. Seguir el sendero será caro, políticamente peligroso, y puede llevar a lugares incómodos."
+ cartel.6.d_crackdown:0 "Una unidad de inteligencia financiera [ROOT.GetCountry.GetAdjective] ha descubierto pruebas de que el dinero de los cárteles fluye a través de negocios legítimos como constructoras, restaurantes y concesionarios de automóviles en [ROOT.GetCountry.GetCapital.GetCityHubName]. La escala de la operación de lavado sugiere una profunda penetración en la economía formal. Seguir el rastro será costoso, políticamente peligroso y podría llevar a lugares incómodos."
  cartel.6.d_cooperation:0 "Investigadores financieros internacionales han registrado transacciones sospechosas que fluyen a través de instituciones con vínculos conocidos con el gobierno de id=0/año. Los enlaces entre id=1/ La administración y la financiación de cárteles se están haciendo más difíciles de ocultar. Esto podría convertirse en un importante incidente diplomático."
  cartel.6.d_default:0 "Los periodistas investigadores han publicado evidencias de lavado de dinero a gran escala a través del sector bancario de id=0/propiedad, sospechoso de ser el producto del cártel que se limpia a través de inversiones inmobiliarias y comerciales. El banco central pide una investigación."
  cartel.6.f:0 "El dinero sucio está en todas partes si sabes dónde buscar."
@@ -69,16 +69,16 @@
  cartel.6.b:0 "Debe protegerse la estabilidad del sector bancario; déjalo"
 
  cartel.7.t:0 "Washington Es mirar"
- cartel.7.d:0 "El id=0/ El Departamento de Estado ha solicitado formalmente una reunión con el Ministro de Relaciones Exteriores de id=1/año. La agenda, comunicada en privado, se relaciona con el tráfico de drogas - específicamente la evaluación del gobierno de id=2/ título que <x id=3/año no está haciendo lo suficiente para interrumpir el flujo de narcóticos hacia el norte. Hay una sugerencia de que la asistencia financiera, de inteligencia y posiblemente militar podría ser próxima si ierex id=5/año coopera más activamente."
+ cartel.7.d:0 "El Departamento de Estado de [SCOPE.sCountry('c:USA').GetName] ha solicitado formalmente una reunión con el ministro de Asuntos Exteriores de [ROOT.GetCountry.GetName]. La agenda, comunicada en privado, se refiere al narcotráfico, en concreto a la valoración del gobierno [SCOPE.sCountry('c:USA').GetAdjective] de que [ROOT.GetCountry.GetName] no hace lo suficiente para frenar el flujo de narcóticos hacia el norte. Se sugiere que la ayuda [SCOPE.sCountry('c:USA').GetAdjective] (financiera, de inteligencia y posiblemente militar) podría llegar si [ROOT.GetCountry.GetName] coopera de forma más activa."
  cartel.7.f:0 "id=0/tio tiene apalancamiento. La pregunta es si dejar que se utilice."
  cartel.7.a:0 "Aceptar id=0/conferenciar - necesitamos el apoyo"
- cartel.7.b:0 "Decline — <x id=0/ título manejará sus propios asuntos"
+ cartel.7.b:0 "Rechazar. [ROOT.GetCountry.GetName] se ocupará de sus propios asuntos"
 
  cartel.8.t:0 "The Cartels Retaliate"
  cartel.8.d:0 "La represión ha sacado sangre, y ahora los cárteles están sacando la suya. Una serie coordinada de ataques entre las estaciones de policía, los puestos de control militares y las zonas civiles de las comunidades conocidas por prestar apoyo a las comisarías de policía, los puestos de control militares y las zonas civiles Identificax id=2/ campaña de título. Los ataques son un mensaje: los cárteles no pueden ser destruidos sin precio. id=3/ título debe decidir cómo responder."
  cartel.8.f:0 "Cada golpe aterrizó es un golpe invitando a regresar."
  cartel.8.a:0 "Escalada, no nos intimidarán"
- cartel.8.b:0 "Retirar por ahora — proteger a la población civil"
+ cartel.8.b:0 "Retirar por ahora, proteger a la población civil"
 
  cartel.9.t:0 "El comercio de drogas tiene su curso"
  cartel.9.d_crackdown:0 "La campaña de represión ha logrado sus objetivos inmediatos. El mercado de opio se ha endurecido significativamente, una consecuencia directa de la presión sostenida de id=0/jero sobre las redes de tráfico. Los cárteles están debilitados. Ha mejorado la posición internacional de id=1/año. La lucha está lejos de terminar, pero esta ronda pertenece al estado."
@@ -115,7 +115,7 @@
  cartel_fight.2.a:0 "Reagrupar y continuar"
 
  cartel_fight.3.t:0 "Informant Provides Key Intelligence"
- cartel_fight.3.d:0 "Un informante — motivado por el dinero, la queja personal, o el miedo— ha proporcionado id=0/año información detallada sobre casas seguras de cártel, rutas de suministro y personal. La información permite una serie de operaciones de precisión que degradan significativamente la capacidad operacional de los cárteles en la región."
+ cartel_fight.3.d:0 "Un informante, motivado por el dinero, la queja personal, o el miedo, ha proporcionado id=0/año información detallada sobre casas seguras de cártel, rutas de suministro y personal. La información permite una serie de operaciones de precisión que degradan significativamente la capacidad operacional de los cárteles en la región."
  cartel_fight.3.f:0 "La mayor vulnerabilidad de los cárteles es el uno al otro."
  cartel_fight.3.a:0 "Ley de inteligencia inmediatamente"
 
@@ -125,7 +125,7 @@
  cartel_fight.10.a:0 "Una victoria dura"
 
  cartel_cooperation_modifier:0 "Cartel Arrangement"
- cartel_cooperation_modifier_desc:0 "Un arreglo implícito con redes narco ha aportado considerables recursos y estabilidad a id=0/año — a un costo pronunciado para la legitimidad y la reputación internacional."
+ cartel_cooperation_modifier_desc:0 "Un arreglo implícito con redes narco ha aportado considerables recursos y estabilidad a id=0/año, a un costo pronunciado para la legitimidad y la reputación internacional."
 
  cartel_crackdown_modifier:0 "Campaña contra la trata"
  cartel_crackdown_modifier_desc:0 "id=0/año está buscando activamente redes de carteles. La autoridad está siendo consumida, pero la posición internacional está mejorando y se suprime el comercio de opio."
@@ -188,10 +188,10 @@
  cartel_fight_victory_desc:0 "La campaña militar contra los cárteles ha tenido éxito. Las redes están fragmentadas y se ha restablecido la autoridad estatal."
 
  je_mexican_drug_war:0 "La Guerra Mexicana de Drogas"
- je_mexican_drug_war_reason:0 "Los cárteles han dividido entre sí. CJNG, el Cártel del Golfo, el Cártel de Sinaloa y el Cártel del Noreste controlan cada territorio donde la escritura del gobierno es débil o ausente. Las industrias han disminuido. La gente se va. La violencia es endémica.Seguido id=1/ título indicax id=2/ títuloEl gobierno de <x id=3/ título id=4/año aún no se ha comprometido a enfrentar directamente a los cárteles. Pero la situación no puede dejarse para profundizar indefinidamente: el territorio cártel se está expandiendo, y cada mes de inacción hace que el cálculo final sea más difícil."
+ je_mexican_drug_war_reason:0 "Los cárteles se han repartido [ROOT.GetCountry.GetName]. El CJNG, el Cártel del Golfo, el Cártel de Sinaloa y el Cártel del Noreste controlan cada uno territorios donde la autoridad del gobierno es débil o inexistente. Las industrias se han frenado. La gente se marcha. La violencia es endémica.\n\nEl gobierno de [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetLastName] aún no se ha comprometido a enfrentarse directamente a los cárteles. Pero la situación no puede dejarse pudrir indefinidamente. El territorio de los cárteles sigue creciendo, y cada mes de inacción hace más difícil el ajuste de cuentas final."
 
  je_us_mexico_drug_war_support:0 "Apoyo a México"
- je_us_mexico_drug_war_support_desc:0 "Se trata de una lucha existencial contra las redes narcocartel que se han apoderado del control de partes significativas del país. id=1/año tiene un interés directo en el resultado: el flujo de narcóticos hacia el norte, la estabilidad de la frontera sur, y la integridad del estado id=2/ título están en juego. La firma de un acuerdo de asistencia militar con لx id=5/año proporcionaría recursos, inteligencia y legitimidad a لx id=6/ <x id=7/ gobierno de confianza - y profundizar la relación bilateral de maneras que se extienden mucho más allá de la guerra de drogas."
+ je_us_mexico_drug_war_support_desc:0 "[SCOPE.sCountry('c:MEX').GetName] libra una lucha existencial contra redes de narcocárteles que se han hecho con el control de partes importantes del país. [ROOT.GetCountry.GetName] tiene un interés directo en el resultado: el flujo de narcóticos hacia el norte, la estabilidad de la frontera sur y la integridad del Estado [SCOPE.sCountry('c:MEX').GetAdjective] están en juego.\n\nFirmar un acuerdo de asistencia militar con [SCOPE.sCountry('c:MEX').GetName] aportaría recursos, inteligencia y legitimidad al gobierno de [SCOPE.sCountry('c:MEX').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('c:MEX').GetRuler.GetLastName], y estrecharía la relación bilateral mucho más allá de la guerra contra las drogas."
 
  mdw_je_not_declared_tt:0 "El gobierno de id=0/año no ha declarado aún la guerra contra los cárteles. La situación está empeorando: las redes de cárteles están ampliando activamente su control territorial. Utilice el botón de abajo para comprometer el militar id=1/tio a la campaña."
  mdw_je_commander_needed_tt:0 "La guerra ha sido declarada. Ahora debe desplegar un comandante para dirigir operaciones en territorio controlado por el cártel."
@@ -214,7 +214,7 @@
  mdw_peril_bar_desc:0 "Operación Pérdida: id=0/ título id=1/ título indicax id=2/ título"
 
  mdw_bar_commander_active_tt:0 "Operaciones militares activas"
- mdw_bar_multiple_states_tt:0 "Múltiples estados controlados por el cártel — <x id=0 / iOS operaciones se distribuyen delgadamente"
+ mdw_bar_multiple_states_tt:0 "Varios estados en manos de los cárteles: las operaciones [ROOT.GetCountry.GetAdjective] están dispersas"
  mdw_bar_us_aid_tt:0 "La asistencia militar id=0/tio está proporcionando apoyo logístico y de inteligencia"
  mdw_bar_excess_authority_tt:0 "Una fuerte capacidad estatal está acelerando la campaña"
  mdw_bar_legitimacy_tt:0 "El alto apoyo público sostiene la moral militar de id=0"
@@ -241,28 +241,28 @@
  mdw_events.3.t:0 "Contacto en id=0/"
  mdw_events.3.d:0 "id=0/año reporta una serie de compromisos con las fuerzas del cártel en ierex id=1/año. Los cárteles luchan por mantener su territorio, utilizando barricadas, francotiradores y artefactos explosivos improvisados sobre enfoques de fortalezas conocidas. Se están logrando progresos, pero el costo en el tiempo y los recursos es significativo."
  mdw_events.3.f:0 "Cada kilómetro de camino es un kilómetro que los cárteles no pueden usar."
- mdw_events.3.a:0 "Empujar duro — tomar el territorio rápidamente"
- mdw_events.3.b:0 "Avance metódicamente — asegurar cada posición antes de seguir adelante"
+ mdw_events.3.a:0 "Empujar duro, tomar el territorio rápidamente"
+ mdw_events.3.b:0 "Avance metódicamente, asegurar cada posición antes de seguir adelante"
 
  mdw_events.4.t:0 "Se ha aclarado"
- mdw_events.4.d:0 "Un éxito operativo significativo: <x id=0/ título reporta que las fuerzas del cártel en יx id=1/ título han sido rotas. Su estructura de mando ha sido desmantelada, su corte logístico, y sus figuras clave están muertas o bajo custodia. Las fuerzas de ocupación militar se están moviendo para mantener el terreno. Un estado está bajo control del gobierno. Quedan más."
+ mdw_events.4.d:0 "Un éxito operativo significativo: [SCOPE.sCharacter('mdw_commander').GetFullName] informa de que las fuerzas de los cárteles en [SCOPE.sState('mdw_active_state').GetName] han sido quebradas. Su estructura de mando ha sido desmantelada, su logística cortada y sus figuras clave están muertas o detenidas. Las fuerzas de ocupación militar [ROOT.GetCountry.GetAdjective] avanzan para asegurar el terreno.\n\nUn estado vuelve a estar bajo control del gobierno. Quedan más."
  mdw_events.4.f:0 "El mapa está cambiando."
  mdw_events.4.a:0 "Muévete al siguiente: mantén el impulso"
 
- mdw_events.5.t:0 "Ambush — idx id=0 / título de columna está bajo ataque"
- mdw_events.5.d:0 "Los artilleros de cártel han emboscado una columna militar de id=0/año en Identificax id=1/año. El ataque fue coordinado — múltiples posiciones de disparo, rutas de retirada preplanificadas y conocimiento de los movimientos de la columna que sugieren un informante dentro de la cadena de mando militar de id=2/tio. Hay bajas. id=3/propiación está gestionando el compromiso."
+ mdw_events.5.t:0 "Ambush, idx id=0 / título de columna está bajo ataque"
+ mdw_events.5.d:0 "Los artilleros de cártel han emboscado una columna militar de id=0/año en Identificax id=1/año. El ataque fue coordinado, múltiples posiciones de disparo, rutas de retirada preplanificadas y conocimiento de los movimientos de la columna que sugieren un informante dentro de la cadena de mando militar de id=2/tio. Hay bajas. id=3/propiación está gestionando el compromiso."
  mdw_events.5.f:0 "Los carteles luchan como un ejército cuando eligen."
- mdw_events.5.a:0 "Luchar a través — perseguirlos y destruirlos"
+ mdw_events.5.a:0 "Luchar a través, perseguirlos y destruirlos"
  mdw_events.5.b:0 "Contacto de ruptura - reagrupar y barrer más tarde"
 
  mdw_events.6.t:0 "id=0/ Está en peligro."
  mdw_events.6.d:0 "La inteligencia ha confirmado lo que los informes sobre el terreno han estado sugiriendo: los cárteles han identificado como un objetivo prioritario. Se ha encomendado a un equipo profesional de asesinato. La amenaza es creíble. Retirar al comandante de nuevo a неx id=1/ título reduciría el riesgo, pero frenaría el impulso de la campaña en un momento crítico."
  mdw_events.6.f:0 "Los carteles estudian a sus enemigos."
  mdw_events.6.a:0 "Tire de id=0 / confianza atrás - la campaña puede esperar"
- mdw_events.6.b:0 "Pulse en — <x id=0/ título acepta el riesgo"
+ mdw_events.6.b:0 "Seguir adelante. [SCOPE.sCharacter('mdw_commander').GetFullName] asume el riesgo"
 
  mdw_events.10.t:0 "La Guerra de las Drogas es Won"
- mdw_events.10.d:0 "id=0/año envía el informe operativo final: el control territorial del cártel se ha roto a través de id=1/año. Las últimas fortalezas han sido limpiadas. La ocupación militar está en vigor. Las redes de cártel todavía existen — se reconstituirán a lo largo de años en forma debilitada— pero el estado id=2/año ha reafirmado la soberanía sobre su propio territorio. Esto no era inevitable. Requirió voluntad política, compromiso militar y, de muchas maneras, suerte. Lo que ha ganado id=5/ título id=6/ título ha ganado es tiempo — tiempo para abordar las condiciones que hicieron posible los cárteles en primer lugar."
+ mdw_events.10.d:0 "id=0/año envía el informe operativo final: el control territorial del cártel se ha roto a través de id=1/año. Las últimas fortalezas han sido limpiadas. La ocupación militar está en vigor. Las redes de cártel todavía existen, se reconstituirán a lo largo de años en forma debilitada, pero el estado id=2/año ha reafirmado la soberanía sobre su propio territorio. Esto no era inevitable. Requirió voluntad política, compromiso militar y, de muchas maneras, suerte. Lo que ha ganado id=5/ título id=6/ título ha ganado es tiempo, tiempo para abordar las condiciones que hicieron posible los cárteles en primer lugar."
  mdw_events.10.f:0 "Se ha reclamado lo que es suyo."
  mdw_events.10.a:0 "Una victoria dura y un comienzo"
 
@@ -272,11 +272,11 @@
  mdw_events.11.a:0 "No nos romperemos por esto: la lucha continúa"
 
  mdw_events.20.t:0 "Se ha firmado un acuerdo de asistencia militar"
- mdw_events.20.d:0 "Se ha movido. id=1/año ha firmado formalmente un acuerdo de asistencia militar con <x id=2/(conferir recursos de inteligencia, personal asesor, equipo y apoyo logístico a la campaña contra el cartel. El acuerdo es un desarrollo político significativo: indica que Identificax id=4 / administración del título se refiere a la estabilidad de id=5/conferencia como cuestión de interés nacional directo. Para неx id=8/tio, los beneficios prácticos son inmediatos: la autoridad es restaurada, el equipo está fluyendo, y los cárteles ahora se enfrentan a un enemigo con el aparato de inteligencia completo de неx id=9/año trabajando contra ellos."
+ mdw_events.20.d:0 "[SCOPE.sCountry('c:USA').GetCapital.GetCityHubName] ha dado el paso. [SCOPE.sCountry('c:USA').GetName] ha firmado formalmente un acuerdo de asistencia militar con [ROOT.GetCountry.GetName], comprometiendo recursos de inteligencia, personal asesor, equipamiento y apoyo logístico para la campaña contra los cárteles. El acuerdo es un acontecimiento político importante: indica que la administración de [SCOPE.sCountry('c:USA').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('c:USA').GetRuler.GetLastName] considera la estabilidad de [ROOT.GetCountry.GetName] un asunto de interés nacional directo.\n\nPara [ROOT.GetCountry.GetName], los beneficios prácticos son inmediatos: se restablece la autoridad, llega el equipamiento y los cárteles se enfrentan ahora a un enemigo con todo el aparato de inteligencia de [SCOPE.sCountry('c:USA').GetName] trabajando en su contra."
  mdw_events.20.f:0 "Cuando se compromete id=0/ título, el saldo cambia."
  mdw_events.20.a:0 "Esto cambia completamente la campaña"
 
- mdw_war_declared_modifier:0 "Guerra Mexicana de Drogas — Campaña activa"
+ mdw_war_declared_modifier:0 "Guerra Mexicana de Drogas, Campaña activa"
  mdw_war_declared_modifier_desc:0 "id=0/año ha comprometido su ejército a una campaña directa contra los narco-cartels. La autoridad está siendo consumida y el ejército está comprometido, pero el estado id=1 / título se está afirmando."
 
  mdw_us_aid_modifier:0 "Asistencia militar estadounidense"
@@ -302,13 +302,13 @@
  # usa war on drugs
 
  je_war_on_drugs:0 "La guerra contra las drogas"
- je_war_on_drugs_reason:0 "El flujo de narcóticos en id=0/año es una crisis nacional. La cocaína, la heroína y otras sustancias — producidas en gran parte en América Latina y traficadas a través de las fronteras de id=1/ título— son comunidades devastadoras, que alimentan delitos violentos y corrompen las instituciones públicas. Identificax id=5/ La administración del usuario se ha comprometido a una campaña integral: asociaciones internacionales para estrangular la oferta en la fuente, la ejecución nacional para cerrar las fronteras y la inversión social para hacer frente a la demanda. La campaña no es sin costo, los recursos que requiere pesan sobre la economía más amplia, pero la alternativa es un país cada vez más a merced de las redes criminales extranjeras. El territorio del cártel puede estar en expansión en México. Un acuerdo de asistencia militar con el gobierno mexicano es la piedra angular del componente internacional de esta campaña."
+ je_war_on_drugs_reason:0 "El flujo de narcóticos en id=0/año es una crisis nacional. La cocaína, la heroína y otras sustancias, producidas en gran parte en América Latina y traficadas a través de las fronteras de id=1/ título, son comunidades devastadoras, que alimentan delitos violentos y corrompen las instituciones públicas. Identificax id=5/ La administración del usuario se ha comprometido a una campaña integral: asociaciones internacionales para estrangular la oferta en la fuente, la ejecución nacional para cerrar las fronteras y la inversión social para hacer frente a la demanda. La campaña no es sin costo, los recursos que requiere pesan sobre la economía más amplia, pero la alternativa es un país cada vez más a merced de las redes criminales extranjeras. El territorio del cártel puede estar en expansión en México. Un acuerdo de asistencia militar con el gobierno mexicano es la piedra angular del componente internacional de esta campaña."
 
  narco_economy_plantation_bonus:0 "Narco Economy"
  narco_economy_plantation_bonus_desc:0 "El comercio de drogas se ha incorporado a la economía agrícola de id=0/año. La producción de plantación, en particular el opio, se encuentra por encima de los niveles normales, sostenida por la demanda de cárteles y la corriente corrupta del dinero narco hacia las comunidades rurales."
 
  war_on_drugs_active_modifier:0 "Guerra contra las drogas"
- war_on_drugs_active_modifier_desc:0 "El gobierno de id=0/año se ha comprometido a una campaña integral contra el narcotráfico. El esfuerzo de ejecución —policía interna, operaciones de interdicción y cooperación internacional— está aprovechando recursos de toda la economía e imponiendo un costo modesto pero real a la productividad nacional."
+ war_on_drugs_active_modifier_desc:0 "El gobierno de id=0/año se ha comprometido a una campaña integral contra el narcotráfico. El esfuerzo de ejecución, policía interna, operaciones de interdicción y cooperación internacional, está aprovechando recursos de toda la economía e imponiendo un costo modesto pero real a la productividad nacional."
 
  war_on_drugs_victory_modifier:0 "Guerra contra las drogas"
  war_on_drugs_victory_modifier_desc:0 "El id=0/ La guerra contra las drogas ha alcanzado sus objetivos declarados. Se ha suprimido el suministro, se aplican las fronteras y se ha establecido el marco institucional. La campaña ha fortalecido la autoridad y el prestigio de id=1/año, aunque no se han resuelto las condiciones subyacentes que producen demanda de drogas."

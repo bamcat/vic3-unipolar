@@ -15,6 +15,10 @@ io_join_un = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		is_country_type = recognized
 		NOT = { is_target_in_global_variable_list = { name = io_un_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_un }
@@ -36,6 +40,7 @@ io_leave_un = {
 	}
 	effect = {
 		remove_list_global_variable = { name = io_un_members target = ROOT }
+		je:je_united_nations ?= { remove_involved_country = ROOT }
 		every_country = {
 			limit = { is_target_in_global_variable_list = { name = io_un_members target = this } }
 			change_relations = { country = ROOT value = -20 }
@@ -54,6 +59,10 @@ io_join_nato = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { is_target_in_global_variable_list = { name = io_nato_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_nato }
 		NOT = { has_variable = io_pending_org }
@@ -111,6 +120,10 @@ io_join_g7 = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { is_target_in_global_variable_list = { name = io_g7_members target = ROOT } }
 		NOT = { has_variable = io_pending_org }
 		NOT = { has_variable = io_cooldown_g7 }
@@ -153,6 +166,10 @@ io_join_opec = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { is_target_in_global_variable_list = { name = io_opec_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_opec }
 		NOT = { has_variable = io_pending_org }
@@ -176,6 +193,7 @@ io_leave_opec = {
 	effect = {
 		remove_list_global_variable = { name = io_opec_members target = ROOT }
 		remove_modifier = io_opec_member
+		je:je_opec ?= { remove_involved_country = ROOT }
 		every_country = {
 			limit = { is_target_in_global_variable_list = { name = io_opec_members target = this } }
 			change_relations = { country = ROOT value = -20 }
@@ -195,6 +213,10 @@ io_join_eec = {
 		NOT = { has_global_variable = io_eec_dissolved }
 	}
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { is_target_in_global_variable_list = { name = io_eec_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_eec }
 		NOT = { has_variable = io_pending_org }
@@ -248,6 +270,10 @@ io_join_eu = {
 	scope = country
 	is_shown = { has_global_variable = io_eu_formed }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { is_target_in_global_variable_list = { name = io_eu_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_eu }
 		NOT = { has_variable = io_pending_org }
@@ -300,6 +326,10 @@ io_join_arab_league = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { is_target_in_global_variable_list = { name = io_arab_league_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_arab_league }
 		NOT = { has_variable = io_pending_org }
@@ -342,6 +372,10 @@ io_join_imf = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		is_country_type = recognized
 		NOT = { is_target_in_global_variable_list = { name = io_imf_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_imf }
@@ -387,6 +421,10 @@ io_join_esa = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { is_target_in_global_variable_list = { name = io_esa_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_esa }
 		capital = { is_in_geographic_region = geographic_region_europe }
@@ -425,6 +463,10 @@ io_join_asean = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { is_target_in_global_variable_list = { name = io_asean_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_asean }
 		capital = { is_in_geographic_region = geographic_region_south_east_asia }
@@ -463,6 +505,10 @@ io_join_saarc = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { is_target_in_global_variable_list = { name = io_saarc_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_saarc }
 		capital = { is_in_geographic_region = geographic_region_india }
@@ -501,6 +547,10 @@ io_join_cis = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { is_target_in_global_variable_list = { name = io_cis_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_cis }
 		OR = {
@@ -542,6 +592,10 @@ io_join_who = {
 	scope = country
 	is_shown = { always = yes }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		is_country_type = recognized
 		NOT = { is_target_in_global_variable_list = { name = io_who_members target = ROOT } }
 		NOT = { has_variable = io_cooldown_who }
@@ -628,6 +682,10 @@ io_join_csto = {
 	scope = country
 	is_shown = { has_global_variable = csto_founded }
 	is_valid = {
+		custom_tooltip = {
+			text = smd_io_eu_cannot_join_tt
+			NOT = { c:EUR ?= ROOT }
+		}
 		NOT = { c:RUS ?= this }
 		NOT = { is_target_in_global_variable_list = { name = io_csto_members target = ROOT } }
 		custom_description = {

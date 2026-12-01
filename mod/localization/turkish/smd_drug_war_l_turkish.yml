@@ -9,7 +9,7 @@
  cartel_je_cracking_down_tt:0 "Hükümet aktif olarak uyuşturucu kaçakçılığı üzerine çöküyor. Kampanya otoriteyi yok ediyor ancak [ROOT.GetCountry.GetName] uluslararası ayakta."
  cartel_je_no_policy_tt:0 "Hiçbir politika belirlenmedi. [ROOT.GetCountry.GetName]'nin kartelleri nasıl idare edeceğini seçmek için aşağıdaki düğmeleri kullanın."
  cartel_fight_je_commander_needed_tt:0 "Hiçbir komutan konuşamamıştır. Alana genel göndermek için aşağıdaki düğmeyi kullanın."
- cartel_fight_je_commander_active_tt:0 "[SCOPE.sCharacter('cartel_general_storage').GetFullName] [ROOT.GetCountry.GetName]'de önde gelen karşı-kartel işlemleridir."
+ cartel_fight_je_commander_active_tt:0 "[ROOT.GetCountry.Var('cartel_general_storage').GetCharacter.GetFullName] [ROOT.GetCountry.GetName]'de önde gelen karşı-kartel işlemleridir."
 
  mdw_events.7:0 "Test testi testi testi testi testi testi testi testi testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi test testi"
 
@@ -72,12 +72,12 @@
  cartel.7.d:0 "[SCOPE.sCountry('c:USA').GetName] Dışişleri Bakanlığı resmi olarak [ROOT.GetCountry.GetName] Dışişleri Bakanı ile bir toplantı talep etti. Gündelik, özel olarak iletişim kurmak, uyuşturucu kaçakçılığıyla ilgilidir - özellikle [SCOPE.sCountry('c:USA').GetAdjective] hükümetin [ROOT.GetCountry.GetName], narkotik kuzeye akışını bozmak için yeterli değildir. [SCOPE.sCountry('c:USA').GetAdjective] yardım - finansal, istihbarat ve muhtemelen askeri - [ROOT.GetCountry.GetName] daha aktif işbirliği halinde gelecek."
  cartel.7.f:0 "[SCOPE.sCountry('c:USA').GetName] kaldıraçlıdır. Soru, kullanılmış olmasına izin vermek."
  cartel.7.a:0 "[SCOPE.sCountry('c:USA').GetAdjective] işbirliğini kabul edin - desteğe ihtiyacımız var"
- cartel.7.b:0 "Decline – [ROOT.GetCountry.GetName] kendi işlerini idare edecek"
+ cartel.7.b:0 "Decline, [ROOT.GetCountry.GetName] kendi işlerini idare edecek"
 
  cartel.8.t:0 "Kartels Retaliate"
  cartel.8.d:0 "Çarpıcı kan çekti - ve şimdi karteller kendi çizimlerini yapıyor. [ROOT.GetCountry.GetName] ile koordineli bir dizi saldırı, polis istasyonları, askeri kontrol noktaları ve toplumdaki sivil alanları [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] desteklemek için bilinen [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetLastName]'ın kampanyası. Saldırılar bir mesaj: karteller bir fiyat olmadan yok edilemez. [ROOT.GetCountry.GetName] nasıl cevap vereceğine karar vermelidir."
  cartel.8.f:0 "Her darbe indi, davetli bir geri dönüş."
- cartel.8.a:0 "Escalate – biz korkutucu olmayacak"
+ cartel.8.a:0 "Escalate, biz korkutucu olmayacak"
  cartel.8.b:0 "Şimdi geri dönün - sivil nüfusun korunması"
 
  cartel.9.t:0 "Uyuşturucu Ticareti onun görevini yerine getiriyor"
@@ -188,14 +188,14 @@
  cartel_fight_victory_desc:0 "Kartellere karşı [ROOT.GetCountry.GetAdjective] askeri kampanya başarılı oldu. Ağlar parçalanmış ve devlet otoritesi restore edilmiştir."
 
  je_mexican_drug_war:0 "Meksikalı Uyuşturucu Savaşı"
- je_mexican_drug_war_reason:0 "Karteller aralarında [ROOT.GetCountry.GetName] bölünmüşlerdir. CJNG, Gulf Cartel, Sinaloa Cartel ve Cartel del Noreste her kontrol bölgesi hükümetin hırsızı zayıf veya yoksundur. Endüstriler yavaşladı. İnsanlar ayrılıyor. Şiddet endemik.\n\n [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetLastName] Henüz kartellerle yüzleşmeye karar vermedi. Ancak durum sonsuza kadar festere bırakılamaz – kartel bölgesi hala genişliyor ve her ay tepki verme olayı daha zor bir şekilde hesaplıyor."
+ je_mexican_drug_war_reason:0 "Karteller aralarında [ROOT.GetCountry.GetName] bölünmüşlerdir. CJNG, Gulf Cartel, Sinaloa Cartel ve Cartel del Noreste her kontrol bölgesi hükümetin hırsızı zayıf veya yoksundur. Endüstriler yavaşladı. İnsanlar ayrılıyor. Şiddet endemik.\n\n [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetLastName] Henüz kartellerle yüzleşmeye karar vermedi. Ancak durum sonsuza kadar festere bırakılamaz, kartel bölgesi hala genişliyor ve her ay tepki verme olayı daha zor bir şekilde hesaplıyor."
 
  je_us_mexico_drug_war_support:0 "Meksika'yı desteklemek"
  je_us_mexico_drug_war_support_desc:0 "[SCOPE.sCountry('c:MEX').GetName], ülkenin önemli porsiyonlarının kontrolünü ele alan narco-cartel ağlarına karşı varoluşsal bir mücadele ile ilgilidir. [ROOT.GetCountry.GetName] sonucu doğrudan ilgiye sahiptir: narkotik kuzeye, güney sınırının istikrarı ve [SCOPE.sCountry('c:MEX').GetAdjective] devletin bütünlüğü tehlikededir.\n [SCOPE.sCountry('c:MEX').GetName] ile bir askeri yardım anlaşması imzalamak, kaynaklar, istihbarat ve [SCOPE.sCountry('c:MEX').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('c:MEX').GetRuler.GetLastName] hükümeti - ve uyuşturucu savaşın ötesinde iyi bir şekilde ikili ilişkiyi derinleştirmek."
 
  mdw_je_not_declared_tt:0 "[ROOT.GetCountry.GetName] hükümeti henüz kartellerde savaş ilan etmedi. Durum kötüleşiyor - kartel ağları aktif olarak bölgesel kontrollerini genişletiyor. [ROOT.GetCountry.GetAdjective] kampanyaya askeri uygulamak için aşağıdaki düğmeyi kullanın."
  mdw_je_commander_needed_tt:0 "Savaş ilan edildi. [ROOT.GetCountry.GetRuler.GetPrimaryRoleTitle] [ROOT.GetCountry.GetRuler.GetLastName] Şimdi kartel tutulan bölgede operasyonları yürütmek için bir komutan dağıtmalıdır."
- mdw_je_active_tt:0 "[SCOPE.sCharacter('mdw_commander_storage').GetFullName], [ROOT.GetCountry.GetAdjective] kartellere karşı operasyonlardır. Cartel bölgesi hala rekabet ediliyor - tüm kontrollü devletler savaş ilan edilmeden önce temizlenmelidir."
+ mdw_je_active_tt:0 "[ROOT.GetCountry.Var('mdw_commander_storage').GetCharacter.GetFullName], [ROOT.GetCountry.GetAdjective] kartellere karşı operasyonlardır. Cartel bölgesi hala rekabet ediliyor - tüm kontrollü devletler savaş ilan edilmeden önce temizlenmelidir."
 
  us_mdw_je_no_pact_tt:0 "[SCOPE.sCountry('c:MEX').GetName] ile hiçbir askeri yardım anlaşması imzalandı. [SCOPE.sCountry('c:MEX').GetRuler.GetPrimaryRoleTitle] ile bir askeri yardım anlaşması önermek için diplomasi ekranından Navigate to the diplomasi screen to offer a askeri yardım anlaşması with [SCOPE.sCountry('c:MEX').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('c:MEX').GetRuler.GetLastName] hükümeti."
  us_mdw_je_pact_active_tt:0 "Bir askeri yardım anlaşması [SCOPE.sCountry('c:MEX').GetName] ile etkileniyor. [ROOT.GetCountry.GetAdjective] desteği, [SCOPE.sCountry('c:MEX').GetRuler.GetLastName] karşı-kartel kampanyasına yardımcı oluyor."
@@ -242,18 +242,18 @@
  mdw_events.3.d:0 "[SCOPE.sCharacter('mdw_commander').GetFullName] [SCOPE.sState('mdw_active_state').GetName]'de kartel güçlerle bir dizi ilişki bildiriyor. Karteller bölgelerini tutmak için savaşıyor - yolblocks, keskin nişancılar kullanarak ve güçlü inançlarla ilgili yaklaşımlarda IEDs. İlerleme yapılır, ancak zaman ve kaynaklardaki maliyet önemlidir."
  mdw_events.3.f:0 "Her kilometre yol temizlendi, kartellerin kullanabileceği bir kilometre."
  mdw_events.3.a:0 "Sıkıntı - bölgeyi çabucak alın"
- mdw_events.3.b:0 "Gelişmiş yöntemsel olarak – hareket etmeden önce her pozisyonu güvenli"
+ mdw_events.3.b:0 "Gelişmiş yöntemsel olarak, hareket etmeden önce her pozisyonu güvenli"
 
  mdw_events.4.t:0 "[SCOPE.sState('mdw_active_state').GetName] Cleared"
  mdw_events.4.d:0 "Önemli bir operasyonel başarı: [SCOPE.sCharacter('mdw_commander').GetFullName] [SCOPE.sState('mdw_active_state').GetName]'daki kartel kuvvetlerin kırılması. Onların komuta yapısı ortadan kaldırıldı, lojistik kesti ve anahtar rakamları öldü veya gözaltında. [ROOT.GetCountry.GetAdjective] askeri işgal güçleri zemini tutmak için hareket eder.\n\n Bir devlet hükümet kontrolü altında geri döndü. Daha fazla kalır."
  mdw_events.4.f:0 "Harita değişiyor."
- mdw_events.4.a:0 "Sonrakine devam edin – ivmeyi tut"
+ mdw_events.4.a:0 "Sonrakine devam edin, ivmeyi tut"
 
- mdw_events.5.t:0 "Ambush – [SCOPE.sCharacter('mdw_commander').GetFullName]'s Column Is Under Attack"
+ mdw_events.5.t:0 "Ambush, [SCOPE.sCharacter('mdw_commander').GetFullName]'s Column Is Under Attack"
  mdw_events.5.d:0 "Cartel tabancası [ROOT.GetCountry.GetAdjective] [SCOPE.sState('mdw_active_state').GetName] askeri sütunu pusulaladı. Saldırı koordine edildi - birden fazla ateş pozisyonu, önceden planlanan geri çekilme rotaları ve sütunun hareketlerinin bilgisi [ROOT.GetCountry.GetAdjective] askeri komuta zinciri içinde bilgi. Ölümler var. [SCOPE.sCharacter('mdw_commander').GetFullName] nişanı yönetiyor."
  mdw_events.5.f:0 "Karteller, seçtikleri zaman bir ordu gibi savaşırlar."
  mdw_events.5.a:0 "Savaş - onları takip et ve yok et"
- mdw_events.5.b:0 "Break contact – regrup ve süpür later"
+ mdw_events.5.b:0 "Break contact, regrup ve süpür later"
 
  mdw_events.6.t:0 "[SCOPE.sCharacter('mdw_commander').GetFullName] Tehlikededir"
  mdw_events.6.d:0 "İstihbarat, saha raporlarının önerdiği şeyi doğruladı: karteller [SCOPE.sCharacter('mdw_commander').GetFullName] öncelikli hedef olarak tespit edildi. Profesyonel bir suikast ekibi onlara karşı görevlendirilmiştir. Tehdit güvenilirdir. Komutanı [ROOT.GetCountry.GetCapital.GetCityHubName]'ye geri çekmek riski azaltacaktır - ancak kampanyanın kritik bir anda ivmesini durduracaktır."
@@ -269,7 +269,7 @@
  mdw_events.11.t:0 "[SCOPE.sCharacter('mdw_commander').GetFullName] Öldürüldü"
  mdw_events.11.d:0 "En kötüsü oldu. Cartel suikast operasyonu başarılı oldu. [SCOPE.sCharacter('mdw_commander').GetFullName] öldü - [ROOT.GetCountry.GetAdjective] güvenlik hizmetlerinin güvenilir uyarılara rağmen engellemediği bir saldırıda öldürüldü. Haber saatler içinde halktır. Karteller, kontrol ettikleri kasabalarda açıkça kutluyorlar.\n\n Kampanya bitmiyor. Ama ondan kurtarmak için aylar alacak bir darbe yaşadı. Yeni bir komutan bulunmalıdır - ve karteller konsolide etmek için zaman kullanacaklar."
  mdw_events.11.f:0 "Karteller henüz en önemli darbelerini vurdu."
- mdw_events.11.a:0 "Bu arada kırılmayacağız – savaş devam ediyor"
+ mdw_events.11.a:0 "Bu arada kırılmayacağız, savaş devam ediyor"
 
  mdw_events.20.t:0 "[SCOPE.sCountry('c:USA').GetName] Askeri Yardım Anlaşmasını İmzaladı"
  mdw_events.20.d:0 "[SCOPE.sCountry('c:USA').GetCapital.GetCityHubName] taşındı. [SCOPE.sCountry('c:USA').GetName] resmi olarak [ROOT.GetCountry.GetName] ile bir askeri yardım anlaşması imzaladı - istihbarat kaynakları, danışmanlık personeli, ekipman ve karşı-kartel kampanyasına lojistik destek. Anlaşma önemli bir siyasi gelişmedir: [SCOPE.sCountry('c:USA').GetRuler.GetPrimaryRoleTitle] [SCOPE.sCountry('c:USA').GetRuler.GetLastName] [ROOT.GetCountry.GetName] Doğrudan ulusal ilgi meselesi olarak, \n\n [ROOT.GetCountry.GetName] için, pratik faydalar hemen: Otorite restore edilir, ekipman akandır ve carteller artık [SCOPE.sCountry('c:USA').GetName]'nin tam istihbarat aygıtı ile bir düşmanla yüz yüze gelirler."

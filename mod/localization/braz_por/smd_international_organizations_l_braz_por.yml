@@ -1,6 +1,6 @@
 ﻿l_braz_por:
  je_united_nations: "Nações Unidas"
- je_united_nations_reason: "\n\nAs Nações Unidas servem como um organismo internacional de diplomacia, manutenção da paz e esforços humanitários.\n\nMembros do Conselho de Segurança Permanente:\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]\n\n\n As Nações Unidas servem como um organismo internacional para diplomacia, manutenção da paz e esforços humanitários. As decisões da ONU — especialmente do Conselho de Segurança — podem influenciar directamente os acontecimentos futuros no seu país."
+ je_united_nations_reason: "\n\nAs Nações Unidas servem como um organismo internacional de diplomacia, manutenção da paz e esforços humanitários.\n\nMembros do Conselho de Segurança Permanente:\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]\n\n\n As Nações Unidas servem como um organismo internacional para diplomacia, manutenção da paz e esforços humanitários. As decisões da ONU, especialmente do Conselho de Segurança, podem influenciar directamente os acontecimentos futuros no seu país."
 
  un_propose_motion_button: "Propor uma Resolução"
  un_propose_motion_button_desc: "Proponha uma resolução da ONU para que todos os Estados-Membros votem. Se a resolução for aprovada, todos os países terão os seus efeitos durante cinco anos. Só pode ser proposto uma vez por ano."
@@ -22,16 +22,16 @@
  smd_un_unsc_no_pending_tt: "No membership application pending, and no Security Council application in the past 10 years"
  io_vote_projection_unsc_tt: "#header Projected Security Council vote#!\nPermanent members who would veto us: #negative [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_against_projected')|0]#! out of [GetPlayer.MakeScope.ScriptValue('io_vote_unsc_members')|0]\nAny single permanent member can veto us, but only with a real reason: we are rivals, at war, under embargo, they are antagonistic or belligerent toward us, or relations are poor or worse."
 
- un_events.100.t: "Nações Unidas — Proponha uma Resolução"
+ un_events.100.t: "Nações Unidas, Proponha uma Resolução"
  un_events.100.d: "Como membro das Nações Unidas, [ROOT.GetCountry.GetName] pode propor uma resolução para a Assembleia Geral votar. Selecione a resolução a submeter para debate. Todos os Estados-Membros serão notificados e poderão votar utilizando os botões da entrada do diário das Nações Unidas."
  un_events.100.a: "Resolução sobre a protecção do ambiente"
  un_events.100.b: "Resolução sobre a Paz Mundial"
  un_events.100.c: "Resolução sobre o Desenvolvimento Económico"
  un_events.100.e: "Resolução sobre Tecnologia da UNESCO"
 
- un_events.101.t: "Nações Unidas — Resolução em Debate"
+ un_events.101.t: "Nações Unidas, Resolução em Debate"
  un_events.101.d: "Foi proposta uma resolução na Assembleia Geral das Nações Unidas. [ROOT.GetCountry.GetName] pode votar usando os botões Yay ou Nay na entrada do diário das Nações Unidas. Membros do Conselho de Segurança Permanente lançam votos de duplo peso. O resultado será anunciado em 120 dias."
- un_events.101.a: "Entendido — iremos deliberar"
+ un_events.101.a: "Entendido, iremos deliberar"
 
  un_motion_passed: "Aprovação da Resolução da ONU"
  un_motion_passed_desc: "Uma resolução das Nações Unidas foi aprovada. [ROOT.GetCountry.GetName] receberá os seus efeitos durante os próximos cinco anos."
@@ -41,29 +41,29 @@
 
  un_je_no_motion_tt: "Nenhuma resolução está actualmente em debate. Usar o #bold Propor um botão Resolução#! para trazer uma moção para a Assembleia Geral."
 
- un_je_voting_environment_tt: "#bold Resolução sobre Proteção Ambiental – votação em andamento.#! Os Estados-Membros estão a votar. Use os botões Yay ou Nay abaixo para votar. O resultado será anunciado quando o período de votação terminar."
+ un_je_voting_environment_tt: "#bold Resolução sobre Proteção Ambiental, votação em andamento.#! Os Estados-Membros estão a votar. Use os botões Yay ou Nay abaixo para votar. O resultado será anunciado quando o período de votação terminar."
 
- un_je_voting_peace_tt: "#bold Resolução sobre a Paz Mundial – votação em andamento.#! Os Estados-Membros estão a votar. Use os botões Yay ou Nay abaixo para votar. O resultado será anunciado quando o período de votação terminar."
+ un_je_voting_peace_tt: "#bold Resolução sobre a Paz Mundial, votação em andamento.#! Os Estados-Membros estão a votar. Use os botões Yay ou Nay abaixo para votar. O resultado será anunciado quando o período de votação terminar."
 
- un_je_voting_economy_tt: "#bold Resolução sobre Desenvolvimento Económico — votação em curso.#! Os Estados-Membros estão a votar. Use os botões Yay ou Nay abaixo para votar. O resultado será anunciado quando o período de votação terminar."
+ un_je_voting_economy_tt: "#bold Resolução sobre Desenvolvimento Económico, votação em curso.#! Os Estados-Membros estão a votar. Use os botões Yay ou Nay abaixo para votar. O resultado será anunciado quando o período de votação terminar."
 
- un_je_voting_technology_tt: "#bold Resolução sobre Tecnologia da UNESCO – votação em andamento.#! Os Estados-Membros estão a votar. Use os botões Yay ou Nay abaixo para votar. O resultado será anunciado quando o período de votação terminar."
+ un_je_voting_technology_tt: "#bold Resolução sobre Tecnologia da UNESCO, votação em andamento.#! Os Estados-Membros estão a votar. Use os botões Yay ou Nay abaixo para votar. O resultado será anunciado quando o período de votação terminar."
 
  un_motion_progress_bar: "Apoio à Resolução"
  un_motion_progress_bar_desc: "Partilha Favorável dos Votos: #v [JournalEntry.GetCurrentBarProgress(ScriptedProgressBar.Self)|%1]#! Votos em Favor: ([JournalEntry.GetCurrentBarValue(ScriptedProgressBar.Self)|0])"
  un_motion_progress_bar_second_desc: ""
  un_motion_progress_from_yes_votes: ""
 
- un_resolution_environment: "Resolução da ONU — Protecção do ambiente"
+ un_resolution_environment: "Resolução da ONU, Protecção do ambiente"
  un_resolution_environment_desc: "As Nações Unidas aprovaram uma resolução sobre a protecção do ambiente. [ROOT.GetCountry.GetName] comprometeu-se a reduzir a geração de poluição e melhorar os padrões ambientais para os próximos cinco anos."
 
- un_resolution_peace: "Resolução da ONU — Paz Mundial"
+ un_resolution_peace: "Resolução da ONU, Paz Mundial"
  un_resolution_peace_desc: "As Nações Unidas aprovaram uma resolução sobre a paz mundial. [ROOT.GetCountry.GetName] benefícios da redução da geração de infâmia e melhoria da posição diplomática para os próximos cinco anos."
 
- un_resolution_economy: "Resolução da ONU — Desenvolvimento Económico"
+ un_resolution_economy: "Resolução da ONU, Desenvolvimento Económico"
  un_resolution_economy_desc: "As Nações Unidas aprovaram uma resolução sobre o desenvolvimento económico. [ROOT.GetCountry.GetName] recebe bônus de construção e investimento refletindo cooperação econômica internacional para os próximos cinco anos."
 
- un_resolution_technology: "Resolução da ONU — Tecnologia da UNESCO"
+ un_resolution_technology: "Resolução da ONU, Tecnologia da UNESCO"
  un_resolution_technology_desc: "As Nações Unidas aprovaram uma resolução sobre tecnologia e educação. [ROOT.GetCountry.GetName] benefícios da melhoria do acesso à educação e das qualificações pop para os próximos cinco anos."
 
  sb_request_peacekeepers: "Solicitar pacificadores da ONU"
@@ -113,18 +113,18 @@
  defense_attache_desc: "Incorpore conselheiros militares e agentes de ligação com as forças armadas do país alvo. O alvo ganha experiência e reduz custos militares; a fonte ganha influência e posição diplomática. O país de origem deve manter uma projeção de energia maior do que o alvo."
 
  cultural_exchange: "Intercâmbio cultural"
- cultural_exchange_desc: "Estabelecer um programa formal de intercâmbio cultural — exposições compartilhadas, programas acadêmicos e contato de pessoas para pessoas. Ambos os países ganham prestígio, influência e tornam-se mais atraentes para os migrantes."
+ cultural_exchange_desc: "Estabelecer um programa formal de intercâmbio cultural, exposições compartilhadas, programas acadêmicos e contato de pessoas para pessoas. Ambos os países ganham prestígio, influência e tornam-se mais atraentes para os migrantes."
 
  research_partnership: "Parceria para a investigação"
  research_partnership_desc: "Um acordo formal para compartilhar programas de pesquisa e instituições acadêmicas. Ambos os países beneficiam de uma maior velocidade de investigação e de uma maior difusão tecnológica. Requer que ambas as partes sejam, pelo menos, poderes reconhecidos."
 
  human_development_collaboration: "Colaboração para o Desenvolvimento Humano"
- human_development_collaboration_desc: "O país mais rico financia programas de desenvolvimento no alvo — saúde, educação, bem-estar. A fonte paga custos contínuos em troca de influência e prestígio. O acordo quebra se a economia do país de origem cair abaixo da meta."
+ human_development_collaboration_desc: "O país mais rico financia programas de desenvolvimento no alvo, saúde, educação, bem-estar. A fonte paga custos contínuos em troca de influência e prestígio. O acordo quebra se a economia do país de origem cair abaixo da meta."
 
  research_partnership_rank_tt: "Ambos os países devem ter, pelo menos, poderes reconhecidos para entrar numa parceria de investigação"
 
  financial_sanctions: "Sanções financeiras"
- financial_sanctions_desc: "Cortar a relação financeira [ROOT.GetCountry.GetName] com o objetivo — bloquear o acesso aos mercados de crédito e restringir a negociação de títulos. Os sectores bancário e financeiro da meta sofrerão significativamente."
+ financial_sanctions_desc: "Cortar a relação financeira [ROOT.GetCountry.GetName] com o objetivo, bloquear o acesso aos mercados de crédito e restringir a negociação de títulos. Os sectores bancário e financeiro da meta sofrerão significativamente."
 
  condemn: "Condenado"
  condemn_desc: "Emite uma condenação pública formal das ações do país-alvo. O alvo sofre um sucesso duradouro ao prestígio, legitimidade e reputação diplomática. Requer que o alvo tenha infâmia significativa."
@@ -149,7 +149,7 @@
  condemn_requires_infamy_tt: "O alvo deve ter uma infâmia notável."
  propose_un_sanctions_perm_member_tt: "Só os membros permanentes do Conselho de Segurança podem propor sanções ou condenações da ONU"
 
- un_events.102.t: "Nações Unidas — Sanções"
+ un_events.102.t: "Nações Unidas, Sanções"
  un_events.102.d: "Um membro permanente do Conselho de Segurança propôs uma resolução contra um Estado-Membro. [ROOT.GetCountry.GetName] pode votar usando os botões Yay ou Nay na entrada do diário das Nações Unidas. O resultado será anunciado em 120 dias."
  un_events.102.a: "Vamos deliberar com cuidado."
 
@@ -171,9 +171,9 @@
  un_condemnation_target: "Condenação das Nações Unidas"
  un_condemnation_target_desc: "As Nações Unidas condenaram formalmente [ROOT.GetCountry.GetName]. Prestige, legitimidade e reputação diplomática sofreram. A condenação permanece registada durante cinco anos."
 
- un_je_voting_sanctions_tt: "#bold Sanções da ONU Votem – voto em andamento.#! Um membro permanente do Conselho de Segurança propôs sanções contra [GetGlobalVariable('un_sanction_target').GetCountry.GetName]. Use os botões Yay ou Nay abaixo para votar. Se a moção passar, o alvo enfrentará severas penalidades econômicas por cinco anos."
+ un_je_voting_sanctions_tt: "#bold Sanções da ONU Votem, voto em andamento.#! Um membro permanente do Conselho de Segurança propôs sanções contra [GetGlobalVariable('un_sanction_target').GetCountry.GetName]. Use os botões Yay ou Nay abaixo para votar. Se a moção passar, o alvo enfrentará severas penalidades econômicas por cinco anos."
 
- un_je_voting_condemnation_tt: "#bold Voto de Condenação da ONU — voto em andamento.#! Um membro permanente do Conselho de Segurança propôs uma condenação formal de [GetGlobalVariable('un_sanction_target').GetCountry.GetName]. Use os botões Yay ou Nay abaixo para votar. Se a moção passar, o alvo sofrerá danos duradouros ao seu prestígio e legitimidade."
+ un_je_voting_condemnation_tt: "#bold Voto de Condenação da ONU, voto em andamento.#! Um membro permanente do Conselho de Segurança propôs uma condenação formal de [GetGlobalVariable('un_sanction_target').GetCountry.GetName]. Use os botões Yay ou Nay abaixo para votar. Se a moção passar, o alvo sofrerá danos duradouros ao seu prestígio e legitimidade."
 
  un_je_under_sanctions_tt: "@warning! #bold [ROOT.GetCountry.GetName] está actualmente sob sanções das Nações Unidas.#! A comunidade internacional votou para impor sanções econômicas em [ROOT.GetCountry.GetName]. O rendimento bancário, o investimento e a construção são severamente reduzidos. As sanções permanecerão em vigor até ao seu termo."
 
@@ -225,7 +225,7 @@
  un_vetoed_desc: "O movimento '[GetGlobalVariable('un_current_motion_name')]' foi vetado por [GetGlobalVariable('un_motion_veto').GetCountry.GetName]."
 
  je_european_union: "União Europeia"
- je_european_union_reason: "A União Europeia é um dos projectos políticos e económicos mais ambiciosos da era moderna.\n\n Baseada nos princípios da integração económica, da governação partilhada e da segurança colectiva, a UE proporciona aos seus membros um mercado comum, uma política comercial coordenada e um lugar à mesa na definição do futuro do continente. A adesão traz a promessa de livre circulação de bens, serviços, capitais e pessoas — uma oportunidade sem precedentes de prosperidade.\n\n No entanto, a União não está isenta dos seus desafios. Os membros devem navegar por negociações complexas, respeitar os regulamentos supranacionais e comprometer os elementos da soberania nacional. Quanto mais profunda a integração cresce, mais o destino de cada membro está ligado ao do coletivo.\n\n Se um país prospera ou luta na UE depende da sua capacidade de equilibrar os interesses nacionais com o bem comum, forjando um caminho dentro de uma união que pretende ser mais do que a soma das suas partes."
+ je_european_union_reason: "A União Europeia é um dos projectos políticos e económicos mais ambiciosos da era moderna.\n\n Baseada nos princípios da integração económica, da governação partilhada e da segurança colectiva, a UE proporciona aos seus membros um mercado comum, uma política comercial coordenada e um lugar à mesa na definição do futuro do continente. A adesão traz a promessa de livre circulação de bens, serviços, capitais e pessoas, uma oportunidade sem precedentes de prosperidade.\n\n No entanto, a União não está isenta dos seus desafios. Os membros devem navegar por negociações complexas, respeitar os regulamentos supranacionais e comprometer os elementos da soberania nacional. Quanto mais profunda a integração cresce, mais o destino de cada membro está ligado ao do coletivo.\n\n Se um país prospera ou luta na UE depende da sua capacidade de equilibrar os interesses nacionais com o bem comum, forjando um caminho dentro de uma união que pretende ser mais do que a soma das suas partes."
 
  eu_events.1.t: "Convite à União Europeia"
  eu_events.1.d: "A União Europeia convidou o nosso país a aderir como membro de pleno direito."
@@ -283,7 +283,7 @@
  je_imf_loan_reason: "Um empréstimo do Fundo Monetário Internacional foi alargado para [ROOT.GetCountry.GetName]. Em troca de financiamento de emergência, o país aceitou condições significativas: altas taxas de juros, comércio livre obrigatório e obrigações para com as grandes potências que subscrevem o fundo."
 
  imf_je_obligations_active_tt: "Grandes obrigações de poder ainda estão em vigor. Os credores estrangeiros mantêm influência sobre as principais decisões de política económica."
- imf_je_obligations_met_tt: "Grandes obrigações de poder foram cumpridas. O país mantém total soberania econômica — embora as condições de empréstimo permaneçam em vigor."
+ imf_je_obligations_met_tt: "Grandes obrigações de poder foram cumpridas. O país mantém total soberania econômica, embora as condições de empréstimo permaneçam em vigor."
 
  decision_leave_imf: "Deixar o FMI"
  decision_leave_imf_desc: "Retirar do Fundo Monetário Internacional. O país deixará de ser elegível para apoio financeiro do FMI se se aproximar da falência, mas estará livre de obrigações e interferências do credor. Esta decisão não pode ser revertida.\n\n Nota: Você não pode sair enquanto estiver com um empréstimo ativo do FMI."
@@ -295,37 +295,37 @@
  imf_obligations_paid_tt: "Obrigações pagas cedo. Grandes relações de poder melhoraram."
 
  imf_events.1.t: "Intervenção do FMI"
- imf_events.1.d: "O tesouro de [ROOT.GetCountry.GetName] está em crise. A dívida atingiu um nível que deixa os mercados nervosos e os credores cautelosos. O Fundo Monetário Internacional tomou conhecimento — e enviou uma delegação para oferecer financiamento de emergência.\n\n Os termos não são generosos. As taxas de juro serão fixadas a níveis punitivos. O país será obrigado a adoptar o comércio livre, independentemente da sua política económica existente. E os grandes poderes que subscrevem o fundo esperarão que certas obrigações sejam cumpridas. Mas a alternativa — que se aproxima da falência sem uma rede de segurança — pode ser pior."
+ imf_events.1.d: "O tesouro de [ROOT.GetCountry.GetName] está em crise. A dívida atingiu um nível que deixa os mercados nervosos e os credores cautelosos. O Fundo Monetário Internacional tomou conhecimento, e enviou uma delegação para oferecer financiamento de emergência.\n\n Os termos não são generosos. As taxas de juro serão fixadas a níveis punitivos. O país será obrigado a adoptar o comércio livre, independentemente da sua política económica existente. E os grandes poderes que subscrevem o fundo esperarão que certas obrigações sejam cumpridas. Mas a alternativa, que se aproxima da falência sem uma rede de segurança, pode ser pior."
  imf_events.1.f: "A soberania e a solvência raramente estão disponíveis ao mesmo tempo."
- imf_events.1.a: "Aceite o empréstimo — precisamos do financiamento"
- imf_events.1.b: "Recusar — vamos gerir os nossos próprios assuntos"
+ imf_events.1.a: "Aceite o empréstimo, precisamos do financiamento"
+ imf_events.1.b: "Recusar, vamos gerir os nossos próprios assuntos"
 
  imf_events.2.t: "Empréstimo do FMI Estendido"
  imf_events.2.d: "[SCOPE.sCountry('imf_debtor_scope').GetName] aceitou um pacote de empréstimos do FMI. Como uma das grandes potências que subscrevem o fundo, [ROOT.GetCountry.GetName] agora detém obrigações da nação devedora. O acordo vem com implicações estratégicas e financeiras."
  imf_events.2.f: "A dívida é uma forma de diplomacia."
- imf_events.2.a: "Bom — isso nos dá influência"
- imf_events.2.b: "Infelizmente — os termos impostos são demasiado severos"
+ imf_events.2.a: "Bom, isso nos dá influência"
+ imf_events.2.b: "Infelizmente, os termos impostos são demasiado severos"
 
  imf_events.3.t: "Programa do FMI concluído"
- imf_events.3.d: "Cinco anos após a aceitação de um empréstimo do FMI, [ROOT.GetCountry.GetName] cumpriu as suas obrigações de programa. Os pagamentos de juros foram feitos, as condições suportadas, e os grandes credores de poder satisfeitos. O país emerge da experiência com sua soberania restaurada — e, esperamos, com suas finanças em melhor ordem do que quando começou."
+ imf_events.3.d: "Cinco anos após a aceitação de um empréstimo do FMI, [ROOT.GetCountry.GetName] cumpriu as suas obrigações de programa. Os pagamentos de juros foram feitos, as condições suportadas, e os grandes credores de poder satisfeitos. O país emerge da experiência com sua soberania restaurada, e, esperamos, com suas finanças em melhor ordem do que quando começou."
  imf_events.3.f: "O livro está equilibrado. As lições são mais difíceis de medir."
  imf_events.3.a: "Conseguimos passar por ela."
 
  imf_events.4.t: "Retirada do FMI"
- imf_events.4.d: "[ROOT.GetCountry.GetName] está retirando-se do Fundo Monetário Internacional. A decisão reflecte a convicção de que os custos da adesão — as condições, as obrigações, a perda da soberania económica durante uma crise — ultrapassam os benefícios do acesso ao financiamento de emergência.\n\n Os grandes poderes não ficarão satisfeitos. E se [ROOT.GetCountry.GetName] se aproximar novamente da falência, não haverá rede de segurança."
+ imf_events.4.d: "[ROOT.GetCountry.GetName] está retirando-se do Fundo Monetário Internacional. A decisão reflecte a convicção de que os custos da adesão, as condições, as obrigações, a perda da soberania económica durante uma crise, ultrapassam os benefícios do acesso ao financiamento de emergência.\n\n Os grandes poderes não ficarão satisfeitos. E se [ROOT.GetCountry.GetName] se aproximar novamente da falência, não haverá rede de segurança."
  imf_events.4.f: "A independência tem um preço. Assim como a dependência."
- imf_events.4.a: "Estamos sozinhos — como devemos"
+ imf_events.4.a: "Estamos sozinhos, como devemos"
 
  imf_events.5.t: "Um país deixou o FMI"
- imf_events.5.d: "[SCOPE.sCountry('imf_leaver_scope').GetName] retirou-se do Fundo Monetário Internacional. A decisão é uma repreensão à ordem financeira internacional — e sinaliza que [SCOPE.sCountry('imf_leaver_scope').GetName] pretende traçar seu próprio curso econômico, para melhor ou para pior."
+ imf_events.5.d: "[SCOPE.sCountry('imf_leaver_scope').GetName] retirou-se do Fundo Monetário Internacional. A decisão é uma repreensão à ordem financeira internacional, e sinaliza que [SCOPE.sCountry('imf_leaver_scope').GetName] pretende traçar seu próprio curso econômico, para melhor ou para pior."
  imf_events.5.f: "Um devedor a menos. Uma alavanca a menos."
  imf_events.5.a: "Anotado"
 
  imf_events.10.t: "Títulos de Guerra"
- imf_events.10.d: "Com o tesouro sobrecarregado e a guerra em curso, o Ministério das Finanças propôs uma medida de emergência: a emissão de títulos de guerra. Cidadãos e investidores seriam convidados a emprestar dinheiro ao Estado em troca de futuro reembolso com juros, proporcionando uma injeção imediata de dinheiro para financiar o esforço de guerra.\n\n As obrigações funcionarão — mas são dívidas, e dívidas nos compostos em tempo de guerra rapidamente. O consumo de suprimentos aumentará à medida que o dinheiro flui para a máquina militar."
+ imf_events.10.d: "Com o tesouro sobrecarregado e a guerra em curso, o Ministério das Finanças propôs uma medida de emergência: a emissão de títulos de guerra. Cidadãos e investidores seriam convidados a emprestar dinheiro ao Estado em troca de futuro reembolso com juros, proporcionando uma injeção imediata de dinheiro para financiar o esforço de guerra.\n\n As obrigações funcionarão, mas são dívidas, e dívidas nos compostos em tempo de guerra rapidamente. O consumo de suprimentos aumentará à medida que o dinheiro flui para a máquina militar."
  imf_events.10.f: "Uma nação toma emprestado contra seu futuro para defender seu presente."
- imf_events.10.a: "Emita as obrigações — precisamos do dinheiro agora"
- imf_events.10.b: "Decline — não vamos hipotecar o nosso futuro"
+ imf_events.10.a: "Emita as obrigações, precisamos do dinheiro agora"
+ imf_events.10.b: "Decline, não vamos hipotecar o nosso futuro"
 
  imf_loan_modifier: "Condições de empréstimo do FMI"
  imf_loan_modifier_desc: "Está em vigor um empréstimo do FMI. As taxas de juro são extremamente elevadas e o comércio livre é obrigatório. O investimento estrangeiro está a fluir, mas a soberania económica é limitada e a legitimidade sofreu."
@@ -337,7 +337,7 @@
  imf_refused_loan_modifier_desc: "O país recusou a assistência do FMI e vai gerir a sua dívida sozinho. As condições de crédito pioraram em consequência."
 
  imf_post_loan_stability: "Recuperação pós-programa"
- imf_post_loan_stability_desc: "O programa do FMI concluiu. Tendo cumprido as suas obrigações, o governo ganhou uma certa credibilidade — e as finanças do país estão em melhor ordem."
+ imf_post_loan_stability_desc: "O programa do FMI concluiu. Tendo cumprido as suas obrigações, o governo ganhou uma certa credibilidade, e as finanças do país estão em melhor ordem."
 
  imf_left_modifier: "Fora do FMI"
  imf_left_modifier_desc: "Este país retirou-se do FMI. Está isenta de obrigações de credor, mas sem financiamento internacional de emergência. Os fluxos de investimento são reduzidos."
@@ -349,7 +349,7 @@
  war_bonds_refused_modifier_desc: "O governo recusou-se a emitir títulos de guerra. A disciplina fiscal é mantida, mas o exército sente o aperto."
 
  un_events.6.t: "Nossas forças retornam da missão da ONU"
- un_events.6.d: "[ROOT.GetCountry.GetAdjective] forças completaram seu serviço na missão de manutenção de paz da ONU e estão retornando para casa. A contribuição foi modesta em termos militares, mas significativa diplomaticamente — [ROOT.GetCountry.GetName] estava presente quando importava. O general voltou."
+ un_events.6.d: "[ROOT.GetCountry.GetAdjective] forças completaram seu serviço na missão de manutenção de paz da ONU e estão retornando para casa. A contribuição foi modesta em termos militares, mas significativa diplomaticamente, [ROOT.GetCountry.GetName] estava presente quando importava. O general voltou."
  un_events.6.a: "Bem-vindo a casa"
 
  un_peacekeeping_contribution: "Contribuição da ONU para a manutenção da paz"
@@ -357,7 +357,7 @@
 
  un_events.300.t: "Aprovação da Resolução da ONU"
  un_events.300.d: "A Assembleia Geral acordou numa resolução para abordar questões mundiais e coordenar a cooperação global sobre um determinado tema"
- un_events.300.f: "A resolução tem o peso do consenso internacional — pelo que vale."
+ un_events.300.f: "A resolução tem o peso do consenso internacional, pelo que vale."
  un_events.300.a: "Anotado"
 
  UN_RES_DESC_ENVIRONMENT: "#bold Resolução sobre Proteção Ambiental#!\nEstados-Membros comprometem-se a coordenar normas ambientais e gestão sustentável dos recursos.\n\n#tooltip_separator!\n@green_checkmark! Todos os países recebem o modificador #bold da Resolução Ambiental da ONU#! por 12 meses."
@@ -520,7 +520,7 @@
  concept_nongovernmental_organization_desc: "Organizações não governamentais são instituições independentes que operam internacionalmente sem serem controladas por qualquer governo. Todas as nações são afiliadas a ONGs por padrão. Os governos podem optar por bani-los, tolerar ou subvencionar, o que afeta a opinião da ONG e os benefícios que proporcionam."
 
  concept_international_treaty: "Tratado Internacional"
- concept_international_treaty_desc: "Um Tratado Internacional é um acordo formal vinculativo entre nações soberanas. Ao contrário de [concept_intergovernmental_organization]s, os tratados não exigem a adesão organizacional contínua — uma nação é signatária ou não. Os signatários recebem benefícios diplomáticos, enquanto a retirada prejudica as relações com outros signatários."
+ concept_international_treaty_desc: "Um Tratado Internacional é um acordo formal vinculativo entre nações soberanas. Ao contrário de [concept_intergovernmental_organization]s, os tratados não exigem a adesão organizacional contínua, uma nação é signatária ou não. Os signatários recebem benefícios diplomáticos, enquanto a retirada prejudica as relações com outros signatários."
 
  international_treaty_type:0 "[concept_international_treaty]"
  concept_free_trade_agreement: "Acordo de Comércio Livre"
@@ -901,3 +901,4 @@
  notification_smd_un_condemnation_passed_name:0 "Condenação da ONU aprovada"
  notification_smd_un_condemnation_passed_desc:0 "As Nações Unidas condenaram formalmente [GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName]."
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
+ smd_io_eu_cannot_join_tt:0 "A União Europeia é um órgão supranacional e não pode aderir a organizações internacionais."

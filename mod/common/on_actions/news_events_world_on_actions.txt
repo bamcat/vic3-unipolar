@@ -650,22 +650,6 @@ news_events_world_monthly = {
                 set_variable = { name = news_world_last_gdp value = gdp }
             }
 
-            # First ever billion-pound GDP milestone.
-            if = {
-                limit = { NOT = { has_global_variable = news_world_first_billion_seen } any_country = { gdp >= 1000000000 } }
-                set_global_variable = news_world_first_billion_seen
-                ordered_country = {
-                    limit = { gdp >= 1000000000 }
-                    order_by = gdp
-                    position = 0
-                    check_range_bounds = no
-                    save_scope_as = news_source_country
-                    save_scope_value_as = { name = news_billion_gdp value = gdp }
-                    capital = { save_scope_as = news_event_state }
-                }
-                every_country = { limit = { is_player = yes } trigger_event = { id = news_events_world.21 } }
-            }
-
             # Power Bloc formation: detect the durable country transition from
             # non-leader to leader. Current leaders were baselined above, so blocs
             # existing at game start or before a v11 upgrade cannot generate papers.
