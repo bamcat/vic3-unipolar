@@ -1,6 +1,6 @@
 ﻿l_turkish:
  je_united_nations: "Birleşmiş Milletler"
- je_united_nations_reason: "\n\nBirleşmiş Milletler diplomasi, barışı koruma ve insani yardım çalışmaları için uluslararası bir kuruluş olarak hizmet eder.\n\nGüvenlik Konseyi Daimi Üyeleri:\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]\n\n\nBirleşmiş Milletler diplomasi, barışı koruma ve insani yardım çalışmaları için uluslararası bir kuruluş olarak hizmet eder. BM'nin, özellikle de Güvenlik Konseyi'nin kararları ülkenizdeki gelecek olayları doğrudan etkileyebilir."
+ je_united_nations_reason: "\n\nBirleşmiş Milletler diplomasi, barışı koruma ve insani yardım çalışmaları için uluslararası bir kuruluş olarak hizmet eder.\n\nGüvenlik Konseyi Daimi Üyeleri:[GetPlayer.GetCustom('smd_unsc_slot_1')][GetPlayer.GetCustom('smd_unsc_slot_2')][GetPlayer.GetCustom('smd_unsc_slot_3')][GetPlayer.GetCustom('smd_unsc_slot_4')][GetPlayer.GetCustom('smd_unsc_slot_5')][GetPlayer.GetCustom('smd_unsc_slot_6')][GetPlayer.GetCustom('smd_unsc_slot_7')][GetPlayer.GetCustom('smd_unsc_slot_8')]\n\nBM'nin, özellikle de Güvenlik Konseyi'nin kararları ülkenizdeki gelecek olayları doğrudan etkileyebilir."
 
  un_propose_motion_button: "Bir Karar"
  un_propose_motion_button_desc: "Tüm üye devletlerin oy kullanması için bir UN kararı. Karar geçerse, tüm ülkeler beş yıl boyunca etkilerini alacak. Sadece yılda bir kez önerilebilir."
@@ -902,3 +902,12 @@
  notification_smd_un_condemnation_passed_desc:0 "Birleşmiş Milletler [GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName] ülkesini resmen kınadı."
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
  smd_io_eu_cannot_join_tt:0 "Avrupa Birliği uluslarüstü bir kuruluştur ve uluslararası örgütlere katılamaz."
+ smd_unsc_slot_line_1:0 "\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]"
+ smd_unsc_slot_line_2:0 "\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]"
+ smd_unsc_slot_line_3:0 "\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]"
+ smd_unsc_slot_line_4:0 "\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]"
+ smd_unsc_slot_line_5:0 "\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]"
+ smd_unsc_slot_line_6:0 "\n- [GetGlobalVariable('permanent_members_6').GetCountry.GetName]"
+ smd_unsc_slot_line_7:0 "\n- [GetGlobalVariable('permanent_members_7').GetCountry.GetName]"
+ smd_unsc_slot_line_8:0 "\n- [GetGlobalVariable('permanent_members_8').GetCountry.GetName]"
+ smd_unsc_slot_empty:0 ""

@@ -1,6 +1,6 @@
 ﻿l_russian:
  je_united_nations: "Организация Объединенных Наций"
- je_united_nations_reason: "\n\n Организация Объединенных Наций служит международным органом по дипломатии, поддержанию мира и гуманитарным усилиям.\n\n Постоянные члены Совета Безопасности:\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]\n\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]\n\n Организация Объединенных Наций служит международным органом для дипломатии, поддержания мира и гуманитарных усилий. Решения ООН, особенно Совета Безопасности, могут напрямую влиять на будущие события в вашей стране."
+ je_united_nations_reason: "\n\nОрганизация Объединённых Наций служит международным органом для дипломатии, поддержания мира и гуманитарной деятельности.\n\nПостоянные члены Совета Безопасности:[GetPlayer.GetCustom('smd_unsc_slot_1')][GetPlayer.GetCustom('smd_unsc_slot_2')][GetPlayer.GetCustom('smd_unsc_slot_3')][GetPlayer.GetCustom('smd_unsc_slot_4')][GetPlayer.GetCustom('smd_unsc_slot_5')][GetPlayer.GetCustom('smd_unsc_slot_6')][GetPlayer.GetCustom('smd_unsc_slot_7')][GetPlayer.GetCustom('smd_unsc_slot_8')]\n\nРешения ООН, особенно Совета Безопасности, могут напрямую влиять на будущие события в вашей стране."
 
  un_propose_motion_button: "Предложить резолюцию"
  un_propose_motion_button_desc: "Предложить резолюцию ООН для голосования всех государств-членов. Если резолюция будет принята, все страны получат ее последствия в течение пяти лет. Его можно предлагать только один раз в год."
@@ -900,3 +900,12 @@
  notification_smd_un_condemnation_passed_desc:0 "Организация Объединённых Наций официально осудила [GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName]."
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
  smd_io_eu_cannot_join_tt:0 "Европейский союз является наднациональным органом и не может вступать в международные организации."
+ smd_unsc_slot_line_1:0 "\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]"
+ smd_unsc_slot_line_2:0 "\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]"
+ smd_unsc_slot_line_3:0 "\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]"
+ smd_unsc_slot_line_4:0 "\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]"
+ smd_unsc_slot_line_5:0 "\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]"
+ smd_unsc_slot_line_6:0 "\n- [GetGlobalVariable('permanent_members_6').GetCountry.GetName]"
+ smd_unsc_slot_line_7:0 "\n- [GetGlobalVariable('permanent_members_7').GetCountry.GetName]"
+ smd_unsc_slot_line_8:0 "\n- [GetGlobalVariable('permanent_members_8').GetCountry.GetName]"
+ smd_unsc_slot_empty:0 ""

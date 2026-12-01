@@ -1,6 +1,6 @@
 ﻿l_english:
  je_united_nations: "United Nations"
- je_united_nations_reason: "\n\nThe United Nations serves as an international body for diplomacy, peacekeeping, and humanitarian efforts.\n\nPermanent Security Council Members:\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]\n\n\nThe United Nations serves as an international body for diplomacy, peacekeeping, and humanitarian efforts. Decisions by the UN, particularly the Security Council, can directly influence future events in your country."
+ je_united_nations_reason: "\n\nThe United Nations serves as an international body for diplomacy, peacekeeping, and humanitarian efforts.\n\nPermanent Security Council Members:[GetPlayer.GetCustom('smd_unsc_slot_1')][GetPlayer.GetCustom('smd_unsc_slot_2')][GetPlayer.GetCustom('smd_unsc_slot_3')][GetPlayer.GetCustom('smd_unsc_slot_4')][GetPlayer.GetCustom('smd_unsc_slot_5')][GetPlayer.GetCustom('smd_unsc_slot_6')][GetPlayer.GetCustom('smd_unsc_slot_7')][GetPlayer.GetCustom('smd_unsc_slot_8')]\n\nDecisions by the UN, particularly the Security Council, can directly influence future events in your country."
 
  un_propose_motion_button: "Propose a Resolution"
  un_propose_motion_button_desc: "Propose a UN resolution for all member states to vote on. If the resolution passes, all countries will receive its effects for five years. Can only be proposed once per year."
@@ -910,3 +910,12 @@
  notification_smd_un_condemnation_passed_desc:0 "The United Nations has formally condemned [GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName]."
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
  smd_io_eu_cannot_join_tt:0 "The European Union is a supranational body and cannot join international organizations."
+ smd_unsc_slot_line_1:0 "\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]"
+ smd_unsc_slot_line_2:0 "\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]"
+ smd_unsc_slot_line_3:0 "\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]"
+ smd_unsc_slot_line_4:0 "\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]"
+ smd_unsc_slot_line_5:0 "\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]"
+ smd_unsc_slot_line_6:0 "\n- [GetGlobalVariable('permanent_members_6').GetCountry.GetName]"
+ smd_unsc_slot_line_7:0 "\n- [GetGlobalVariable('permanent_members_7').GetCountry.GetName]"
+ smd_unsc_slot_line_8:0 "\n- [GetGlobalVariable('permanent_members_8').GetCountry.GetName]"
+ smd_unsc_slot_empty:0 ""

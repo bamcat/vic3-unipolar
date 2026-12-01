@@ -60,6 +60,7 @@ cartel_fight.11 = {
 	option = {
 		name = cartel_fight.0.a
 		default_option = yes
+		custom_tooltip = smd_cartel_general_bar_effects_tt
 		scope:cartel_general_1 = {
 			set_variable = cartel_general_var
 			set_character_busy_and_immortal = yes
@@ -73,6 +74,7 @@ cartel_fight.11 = {
 	option = {
 		name = cartel_fight.0.b
 		trigger = { exists = scope:cartel_general_2 }
+		custom_tooltip = smd_cartel_general_bar_effects_tt
 		scope:cartel_general_2 = {
 			set_variable = cartel_general_var
 			set_character_busy_and_immortal = yes
@@ -86,6 +88,7 @@ cartel_fight.11 = {
 	option = {
 		name = cartel_fight.0.c
 		trigger = { exists = scope:cartel_general_3 }
+		custom_tooltip = smd_cartel_general_bar_effects_tt
 		scope:cartel_general_3 = {
 			set_variable = cartel_general_var
 			set_character_busy_and_immortal = yes
@@ -132,8 +135,11 @@ cartel_fight.1 = {
 	option = {
 		name = cartel_fight.1.a
 		default_option = yes
-		je:je_fighting_cartels = {
-			add_progress = { name = cartel_suppression_bar value = 10 }
+		custom_tooltip = smd_bar_tt_cartel_suppression_bar_p10
+		hidden_effect = {
+			je:je_fighting_cartels = {
+				add_progress = { name = cartel_suppression_bar value = 10 }
+			}
 		}
 	}
 }
@@ -176,8 +182,11 @@ cartel_fight.2 = {
 	option = {
 		name = cartel_fight.2.a
 		default_option = yes
-		je:je_fighting_cartels = {
-			add_progress = { name = cartel_suppression_bar value = -5 }
+		custom_tooltip = smd_bar_tt_cartel_suppression_bar_m5
+		hidden_effect = {
+			je:je_fighting_cartels = {
+				add_progress = { name = cartel_suppression_bar value = -5 }
+			}
 		}
 		add_modifier = {
 			name = cartel_fight_ambush
@@ -221,8 +230,11 @@ cartel_fight.3 = {
 	option = {
 		name = cartel_fight.3.a
 		default_option = yes
-		je:je_fighting_cartels = {
-			add_progress = { name = cartel_suppression_bar value = 15 }
+		custom_tooltip = smd_bar_tt_cartel_suppression_bar_p15
+		hidden_effect = {
+			je:je_fighting_cartels = {
+				add_progress = { name = cartel_suppression_bar value = 15 }
+			}
 		}
 	}
 }

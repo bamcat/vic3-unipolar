@@ -1,6 +1,6 @@
 ﻿l_braz_por:
  je_united_nations: "Nações Unidas"
- je_united_nations_reason: "\n\nAs Nações Unidas servem como um organismo internacional de diplomacia, manutenção da paz e esforços humanitários.\n\nMembros do Conselho de Segurança Permanente:\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]\n\n\n As Nações Unidas servem como um organismo internacional para diplomacia, manutenção da paz e esforços humanitários. As decisões da ONU, especialmente do Conselho de Segurança, podem influenciar directamente os acontecimentos futuros no seu país."
+ je_united_nations_reason: "\n\nAs Nações Unidas servem como um organismo internacional de diplomacia, manutenção da paz e esforços humanitários.\n\nMembros Permanentes do Conselho de Segurança:[GetPlayer.GetCustom('smd_unsc_slot_1')][GetPlayer.GetCustom('smd_unsc_slot_2')][GetPlayer.GetCustom('smd_unsc_slot_3')][GetPlayer.GetCustom('smd_unsc_slot_4')][GetPlayer.GetCustom('smd_unsc_slot_5')][GetPlayer.GetCustom('smd_unsc_slot_6')][GetPlayer.GetCustom('smd_unsc_slot_7')][GetPlayer.GetCustom('smd_unsc_slot_8')]\n\nAs decisões da ONU, especialmente do Conselho de Segurança, podem influenciar diretamente os acontecimentos futuros no seu país."
 
  un_propose_motion_button: "Propor uma Resolução"
  un_propose_motion_button_desc: "Proponha uma resolução da ONU para que todos os Estados-Membros votem. Se a resolução for aprovada, todos os países terão os seus efeitos durante cinco anos. Só pode ser proposto uma vez por ano."
@@ -902,3 +902,12 @@
  notification_smd_un_condemnation_passed_desc:0 "As Nações Unidas condenaram formalmente [GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName]."
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
  smd_io_eu_cannot_join_tt:0 "A União Europeia é um órgão supranacional e não pode aderir a organizações internacionais."
+ smd_unsc_slot_line_1:0 "\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]"
+ smd_unsc_slot_line_2:0 "\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]"
+ smd_unsc_slot_line_3:0 "\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]"
+ smd_unsc_slot_line_4:0 "\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]"
+ smd_unsc_slot_line_5:0 "\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]"
+ smd_unsc_slot_line_6:0 "\n- [GetGlobalVariable('permanent_members_6').GetCountry.GetName]"
+ smd_unsc_slot_line_7:0 "\n- [GetGlobalVariable('permanent_members_7').GetCountry.GetName]"
+ smd_unsc_slot_line_8:0 "\n- [GetGlobalVariable('permanent_members_8').GetCountry.GetName]"
+ smd_unsc_slot_empty:0 ""

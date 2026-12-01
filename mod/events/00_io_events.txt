@@ -199,6 +199,7 @@ io_events.2 = {
 			limit = { var:io_pending_org = 14 }
 			add_modifier = { name = permanent_unsc_member days = -1 }
 			add_to_global_variable_list = { name = io_unsc_members target = ROOT }
+			smd_rebuild_unsc_member_slots = yes
 		}
 
 		remove_variable = io_pending_org

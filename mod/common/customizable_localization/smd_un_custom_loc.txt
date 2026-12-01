@@ -18,3 +18,99 @@
 		trigger = { var:un_last_motion_type = flag:motion_technology }
 	}
 }
+
+smd_unsc_slot_1 = {
+	type = country
+
+	text = {
+		localization_key = smd_unsc_slot_line_1
+		trigger = { global_var:permanent_members_1 ?= { exists = yes } }
+	}
+	text = {
+		localization_key = smd_unsc_slot_empty
+	}
+}
+
+smd_unsc_slot_2 = {
+	type = country
+
+	text = {
+		localization_key = smd_unsc_slot_line_2
+		trigger = { global_var:permanent_members_2 ?= { exists = yes } }
+	}
+	text = {
+		localization_key = smd_unsc_slot_empty
+	}
+}
+
+smd_unsc_slot_3 = {
+	type = country
+
+	text = {
+		localization_key = smd_unsc_slot_line_3
+		trigger = { global_var:permanent_members_3 ?= { exists = yes } }
+	}
+	text = {
+		localization_key = smd_unsc_slot_empty
+	}
+}
+
+smd_unsc_slot_4 = {
+	type = country
+
+	text = {
+		localization_key = smd_unsc_slot_line_4
+		trigger = { global_var:permanent_members_4 ?= { exists = yes } }
+	}
+	text = {
+		localization_key = smd_unsc_slot_empty
+	}
+}
+
+smd_unsc_slot_5 = {
+	type = country
+
+	text = {
+		localization_key = smd_unsc_slot_line_5
+		trigger = { global_var:permanent_members_5 ?= { exists = yes } }
+	}
+	text = {
+		localization_key = smd_unsc_slot_empty
+	}
+}
+
+smd_unsc_slot_6 = {
+	type = country
+
+	text = {
+		localization_key = smd_unsc_slot_line_6
+		trigger = { global_var:permanent_members_6 ?= { exists = yes } }
+	}
+	text = {
+		localization_key = smd_unsc_slot_empty
+	}
+}
+
+smd_unsc_slot_7 = {
+	type = country
+
+	text = {
+		localization_key = smd_unsc_slot_line_7
+		trigger = { global_var:permanent_members_7 ?= { exists = yes } }
+	}
+	text = {
+		localization_key = smd_unsc_slot_empty
+	}
+}
+
+smd_unsc_slot_8 = {
+	type = country
+
+	text = {
+		localization_key = smd_unsc_slot_line_8
+		trigger = { global_var:permanent_members_8 ?= { exists = yes } }
+	}
+	text = {
+		localization_key = smd_unsc_slot_empty
+	}
+}

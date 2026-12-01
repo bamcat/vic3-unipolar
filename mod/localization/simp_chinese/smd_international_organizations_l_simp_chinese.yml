@@ -1,6 +1,6 @@
 ﻿l_simp_chinese:
  je_united_nations: "联 合 国"
- je_united_nations_reason: "\n\n 联合国是外交、维持和平和人道主义努力的国际机构. \n\n 安全理事会常任理事国: \n- > [GetGlobalVariable('permanent_members_1').GetCountry.GetName]\n- >x id=7/><x x=x=x=x=x=x=x=x=x=x=x9/x9/x10/x10/x><x><x><x><x=x=x=x=x=x=x=x=/12/>x><x><x><x><x><x><x><x><x><x=x=x=x=x=x=x=x=x><x><x><x><x><x><x><x><x><x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x=x/x=x=x= 联合国是外交、维持和平和人道主义努力的国际机构。 联合国，特别是安全理事会，的决定可直接影响贵国今后的事件。"
+ je_united_nations_reason: "\n\n联合国是负责外交、维和与人道主义事务的国际机构。\n\n安全理事会常任理事国：[GetPlayer.GetCustom('smd_unsc_slot_1')][GetPlayer.GetCustom('smd_unsc_slot_2')][GetPlayer.GetCustom('smd_unsc_slot_3')][GetPlayer.GetCustom('smd_unsc_slot_4')][GetPlayer.GetCustom('smd_unsc_slot_5')][GetPlayer.GetCustom('smd_unsc_slot_6')][GetPlayer.GetCustom('smd_unsc_slot_7')][GetPlayer.GetCustom('smd_unsc_slot_8')]\n\n联合国，特别是安全理事会的决定，可能直接影响贵国未来的事件。"
 
  un_propose_motion_button: "提出一项决议"
  un_propose_motion_button_desc: "提出由所有会员国投票表决的联合国决议。 如果决议获得通过,所有国家将获得五年的生效。 每年只能提议一次。"
@@ -902,3 +902,12 @@
  notification_smd_un_condemnation_passed_desc:0 "联合国已正式谴责[GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName]。"
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
  smd_io_eu_cannot_join_tt:0 "欧洲联盟是超国家机构，不能加入国际组织。"
+ smd_unsc_slot_line_1:0 "\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]"
+ smd_unsc_slot_line_2:0 "\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]"
+ smd_unsc_slot_line_3:0 "\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]"
+ smd_unsc_slot_line_4:0 "\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]"
+ smd_unsc_slot_line_5:0 "\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]"
+ smd_unsc_slot_line_6:0 "\n- [GetGlobalVariable('permanent_members_6').GetCountry.GetName]"
+ smd_unsc_slot_line_7:0 "\n- [GetGlobalVariable('permanent_members_7').GetCountry.GetName]"
+ smd_unsc_slot_line_8:0 "\n- [GetGlobalVariable('permanent_members_8').GetCountry.GetName]"
+ smd_unsc_slot_empty:0 ""

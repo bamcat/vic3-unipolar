@@ -1,6 +1,6 @@
 ﻿l_spanish:
  je_united_nations: "Naciones Unidas"
- je_united_nations_reason: "id=0/id=0/egimos id=1/conferenciaLas Naciones Unidas sirven como un organismo internacional para la diplomacia, el mantenimiento de la paz y los esfuerzos humanitarios.Seax id=2/sentidox id=3/ &gt; Miembros del Consejo de Seguridad Permanentes: identificadox id=4/año- id=5/id seguiste id=6/no- id=13 Las Naciones Unidas son un órgano internacional de diplomacia, mantenimiento de la paz y actividades humanitarias. Las decisiones de la ONU, en particular el Consejo de Seguridad, pueden influir directamente en los acontecimientos futuros en su país."
+ je_united_nations_reason: "\n\nLas Naciones Unidas sirven como organismo internacional para la diplomacia, el mantenimiento de la paz y la labor humanitaria.\n\nMiembros permanentes del Consejo de Seguridad:[GetPlayer.GetCustom('smd_unsc_slot_1')][GetPlayer.GetCustom('smd_unsc_slot_2')][GetPlayer.GetCustom('smd_unsc_slot_3')][GetPlayer.GetCustom('smd_unsc_slot_4')][GetPlayer.GetCustom('smd_unsc_slot_5')][GetPlayer.GetCustom('smd_unsc_slot_6')][GetPlayer.GetCustom('smd_unsc_slot_7')][GetPlayer.GetCustom('smd_unsc_slot_8')]\n\nLas decisiones de la ONU, en particular las del Consejo de Seguridad, pueden influir directamente en los acontecimientos futuros de su país."
 
  un_propose_motion_button: "Proponer una resolución"
  un_propose_motion_button_desc: "Proponer una resolución de la ONU para que todos los Estados miembros voten. Si la resolución pasa, todos los países recibirán sus efectos durante cinco años. Sólo se puede proponer una vez al año."
@@ -902,3 +902,12 @@
  notification_smd_un_condemnation_passed_desc:0 "Las Naciones Unidas han condenado formalmente a [GetGlobalVariable('smd_un_last_punitive_target').GetCountry.GetName]."
  notification_smd_un_condemnation_passed_tooltip:0 "#header $notification_smd_un_condemnation_passed_name$#!\n$TOOLTIP_DELIMITER$\n$notification_smd_un_condemnation_passed_desc$"
  smd_io_eu_cannot_join_tt:0 "La Unión Europea es un organismo supranacional y no puede unirse a organizaciones internacionales."
+ smd_unsc_slot_line_1:0 "\n- [GetGlobalVariable('permanent_members_1').GetCountry.GetName]"
+ smd_unsc_slot_line_2:0 "\n- [GetGlobalVariable('permanent_members_2').GetCountry.GetName]"
+ smd_unsc_slot_line_3:0 "\n- [GetGlobalVariable('permanent_members_3').GetCountry.GetName]"
+ smd_unsc_slot_line_4:0 "\n- [GetGlobalVariable('permanent_members_4').GetCountry.GetName]"
+ smd_unsc_slot_line_5:0 "\n- [GetGlobalVariable('permanent_members_5').GetCountry.GetName]"
+ smd_unsc_slot_line_6:0 "\n- [GetGlobalVariable('permanent_members_6').GetCountry.GetName]"
+ smd_unsc_slot_line_7:0 "\n- [GetGlobalVariable('permanent_members_7').GetCountry.GetName]"
+ smd_unsc_slot_line_8:0 "\n- [GetGlobalVariable('permanent_members_8').GetCountry.GetName]"
+ smd_unsc_slot_empty:0 ""

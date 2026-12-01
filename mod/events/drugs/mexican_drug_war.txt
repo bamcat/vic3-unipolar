@@ -106,6 +106,7 @@ mdw_events.2 = {
 	option = {
 		name = mdw_events.2.a
 		default_option = yes
+		custom_tooltip = smd_mdw_commander_bar_effects_tt
 		scope:mdw_commander_1 = {
 			set_variable = mdw_commander_var
 			set_character_busy_and_immortal = yes
@@ -122,6 +123,7 @@ mdw_events.2 = {
 	option = {
 		name = mdw_events.2.b
 		trigger = { exists = scope:mdw_commander_2 }
+		custom_tooltip = smd_mdw_commander_bar_effects_tt
 		scope:mdw_commander_2 = {
 			set_variable = mdw_commander_var
 			set_character_busy_and_immortal = yes
@@ -138,6 +140,7 @@ mdw_events.2 = {
 	option = {
 		name = mdw_events.2.c
 		trigger = { exists = scope:mdw_commander_3 }
+		custom_tooltip = smd_mdw_commander_bar_effects_tt
 		scope:mdw_commander_3 = {
 			set_variable = mdw_commander_var
 			set_character_busy_and_immortal = yes
@@ -199,9 +202,13 @@ mdw_events.3 = {
 
 	option = {
 		name = mdw_events.3.a
-		je:je_mexican_drug_war = {
-			add_progress = { name = mdw_suppression_bar value = 10 }
-			add_progress = { name = mdw_peril_bar value = 6 }
+		custom_tooltip = smd_bar_tt_mdw_suppression_bar_p10
+		custom_tooltip = smd_bar_tt_mdw_peril_bar_p6
+		hidden_effect = {
+			je:je_mexican_drug_war = {
+				add_progress = { name = mdw_suppression_bar value = 10 }
+				add_progress = { name = mdw_peril_bar value = 6 }
+			}
 		}
 		ai_chance = { base = 40 }
 	}
@@ -209,9 +216,13 @@ mdw_events.3 = {
 	option = {
 		name = mdw_events.3.b
 		default_option = yes
-		je:je_mexican_drug_war = {
-			add_progress = { name = mdw_suppression_bar value = 6 }
-			add_progress = { name = mdw_peril_bar value = 2 }
+		custom_tooltip = smd_bar_tt_mdw_suppression_bar_p6
+		custom_tooltip = smd_bar_tt_mdw_peril_bar_p2
+		hidden_effect = {
+			je:je_mexican_drug_war = {
+				add_progress = { name = mdw_suppression_bar value = 6 }
+				add_progress = { name = mdw_peril_bar value = 2 }
+			}
 		}
 		ai_chance = { base = 60 }
 	}
@@ -291,9 +302,13 @@ mdw_events.4 = {
 			}
 			add_loyalists_in_state = { value = large_radicals }
 		}
-		je:je_mexican_drug_war = {
-			add_progress = { name = mdw_suppression_bar value = 15 }
-			add_progress = { name = mdw_peril_bar value = 3 }
+		custom_tooltip = smd_bar_tt_mdw_suppression_bar_p15
+		custom_tooltip = smd_bar_tt_mdw_peril_bar_p3
+		hidden_effect = {
+			je:je_mexican_drug_war = {
+				add_progress = { name = mdw_suppression_bar value = 15 }
+				add_progress = { name = mdw_peril_bar value = 3 }
+			}
 		}
 	}
 }
@@ -347,9 +362,13 @@ mdw_events.5 = {
 
 option = {
 		name = mdw_events.5.a
-		je:je_mexican_drug_war = {
-			add_progress = { name = mdw_suppression_bar value = 8 }
-			add_progress = { name = mdw_peril_bar value = 18 }
+		custom_tooltip = smd_bar_tt_mdw_suppression_bar_p8
+		custom_tooltip = smd_bar_tt_mdw_peril_bar_p18
+		hidden_effect = {
+			je:je_mexican_drug_war = {
+				add_progress = { name = mdw_suppression_bar value = 8 }
+				add_progress = { name = mdw_peril_bar value = 18 }
+			}
 		}
 		add_modifier = {
 			name = mdw_troops_ambushed
@@ -361,9 +380,13 @@ option = {
 	option = {
 		name = mdw_events.5.b
 		default_option = yes
-		je:je_mexican_drug_war = {
-			add_progress = { name = mdw_suppression_bar value = 1 }
-			add_progress = { name = mdw_peril_bar value = 8 }
+		custom_tooltip = smd_bar_tt_mdw_suppression_bar_p1
+		custom_tooltip = smd_bar_tt_mdw_peril_bar_p8
+		hidden_effect = {
+			je:je_mexican_drug_war = {
+				add_progress = { name = mdw_suppression_bar value = 1 }
+				add_progress = { name = mdw_peril_bar value = 8 }
+			}
 		}
 		ai_chance = { base = 65 }
 	}
@@ -414,8 +437,11 @@ mdw_events.6 = {
 		}
 		remove_variable = mdw_commander_storage
 		remove_variable = mdw_commander_under_fire
-		je:je_mexican_drug_war = {
-			add_progress = { name = mdw_peril_bar value = -20 }
+		custom_tooltip = smd_bar_tt_mdw_peril_bar_m20
+		hidden_effect = {
+			je:je_mexican_drug_war = {
+				add_progress = { name = mdw_peril_bar value = -20 }
+			}
 		}
 		ai_chance = { base = 60 }
 	}
@@ -423,8 +449,11 @@ mdw_events.6 = {
 	option = {
 		name = mdw_events.6.b
 		default_option = yes
-		je:je_mexican_drug_war = {
-			add_progress = { name = mdw_peril_bar value = 15 }
+		custom_tooltip = smd_bar_tt_mdw_peril_bar_p15
+		hidden_effect = {
+			je:je_mexican_drug_war = {
+				add_progress = { name = mdw_peril_bar value = 15 }
+			}
 		}
 		ai_chance = { base = 40 }
 	}
@@ -566,8 +595,11 @@ mdw_events.20 = {
 			name = mdw_us_aid_modifier
 			months = 60
 		}
-		je:je_mexican_drug_war = {
-			add_progress = { name = mdw_suppression_bar value = 10 }
+		custom_tooltip = smd_bar_tt_mdw_suppression_bar_p10
+		hidden_effect = {
+			je:je_mexican_drug_war = {
+				add_progress = { name = mdw_suppression_bar value = 10 }
+			}
 		}
 	}
 }
