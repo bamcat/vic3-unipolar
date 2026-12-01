@@ -7,60 +7,45 @@
 	remove_global_variable = permanent_members_6
 	remove_global_variable = permanent_members_7
 	remove_global_variable = permanent_members_8
+	set_global_variable = { name = smd_unsc_slot_counter value = 0 }
 	ordered_country = {
 		limit = { has_modifier = permanent_unsc_member }
 		order_by = prestige
-		position = 0
+		max = 8
 		check_range_bounds = no
-		set_global_variable = { name = permanent_members_1 value = this }
+		change_global_variable = { name = smd_unsc_slot_counter add = 1 }
+		if = {
+			limit = { global_var:smd_unsc_slot_counter = 1 }
+			set_global_variable = { name = permanent_members_1 value = this }
+		}
+		if = {
+			limit = { global_var:smd_unsc_slot_counter = 2 }
+			set_global_variable = { name = permanent_members_2 value = this }
+		}
+		if = {
+			limit = { global_var:smd_unsc_slot_counter = 3 }
+			set_global_variable = { name = permanent_members_3 value = this }
+		}
+		if = {
+			limit = { global_var:smd_unsc_slot_counter = 4 }
+			set_global_variable = { name = permanent_members_4 value = this }
+		}
+		if = {
+			limit = { global_var:smd_unsc_slot_counter = 5 }
+			set_global_variable = { name = permanent_members_5 value = this }
+		}
+		if = {
+			limit = { global_var:smd_unsc_slot_counter = 6 }
+			set_global_variable = { name = permanent_members_6 value = this }
+		}
+		if = {
+			limit = { global_var:smd_unsc_slot_counter = 7 }
+			set_global_variable = { name = permanent_members_7 value = this }
+		}
+		if = {
+			limit = { global_var:smd_unsc_slot_counter = 8 }
+			set_global_variable = { name = permanent_members_8 value = this }
+		}
 	}
-	ordered_country = {
-		limit = { has_modifier = permanent_unsc_member }
-		order_by = prestige
-		position = 1
-		check_range_bounds = no
-		set_global_variable = { name = permanent_members_2 value = this }
-	}
-	ordered_country = {
-		limit = { has_modifier = permanent_unsc_member }
-		order_by = prestige
-		position = 2
-		check_range_bounds = no
-		set_global_variable = { name = permanent_members_3 value = this }
-	}
-	ordered_country = {
-		limit = { has_modifier = permanent_unsc_member }
-		order_by = prestige
-		position = 3
-		check_range_bounds = no
-		set_global_variable = { name = permanent_members_4 value = this }
-	}
-	ordered_country = {
-		limit = { has_modifier = permanent_unsc_member }
-		order_by = prestige
-		position = 4
-		check_range_bounds = no
-		set_global_variable = { name = permanent_members_5 value = this }
-	}
-	ordered_country = {
-		limit = { has_modifier = permanent_unsc_member }
-		order_by = prestige
-		position = 5
-		check_range_bounds = no
-		set_global_variable = { name = permanent_members_6 value = this }
-	}
-	ordered_country = {
-		limit = { has_modifier = permanent_unsc_member }
-		order_by = prestige
-		position = 6
-		check_range_bounds = no
-		set_global_variable = { name = permanent_members_7 value = this }
-	}
-	ordered_country = {
-		limit = { has_modifier = permanent_unsc_member }
-		order_by = prestige
-		position = 7
-		check_range_bounds = no
-		set_global_variable = { name = permanent_members_8 value = this }
-	}
+	remove_global_variable = smd_unsc_slot_counter
 }
