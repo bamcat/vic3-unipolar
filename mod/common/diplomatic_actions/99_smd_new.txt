@@ -211,6 +211,7 @@ REPLACE_OR_CREATE:propose_un_sanctions = {
 			NOT = { is_country_type = decentralized }
 		}
 		has_modifier = permanent_unsc_member
+		NOT = { c:EUR ?= root }
 	}
 
 	possible = {
@@ -238,6 +239,7 @@ REPLACE_OR_CREATE:propose_un_sanctions = {
 		}
 		set_global_variable = { name = un_motion_active value = yes }
 		set_global_variable = { name = un_current_motion_type value = flag:motion_sanctions }
+		set_global_variable = { name = un_motion_proposer value = root }
 		set_global_variable = { name = un_motion_yes_votes value = 0 }
 		set_global_variable = { name = un_motion_no_votes value = 0 }
 		every_country = {
@@ -245,7 +247,7 @@ REPLACE_OR_CREATE:propose_un_sanctions = {
 			remove_variable = un_voted_on_motion
 		}
 		every_country = {
-			trigger_event = { id = un_events.102 days = 7 }
+			trigger_event = { id = un_events.101 days = 7 }
 		}
 		trigger_event = { id = un_events.202 days = 35 }
 	}
@@ -302,6 +304,7 @@ REPLACE_OR_CREATE:propose_un_condemnation = {
 		scope:target_country = {
 			NOT = { is_country_type = decentralized }
 		}
+		NOT = { c:EUR ?= root }
 	}
 
 	possible = {
@@ -329,6 +332,7 @@ REPLACE_OR_CREATE:propose_un_condemnation = {
 		}
 		set_global_variable = { name = un_motion_active value = yes }
 		set_global_variable = { name = un_current_motion_type value = flag:motion_condemnation }
+		set_global_variable = { name = un_motion_proposer value = root }
 		set_global_variable = { name = un_motion_yes_votes value = 0 }
 		set_global_variable = { name = un_motion_no_votes value = 0 }
 		every_country = {
@@ -336,7 +340,7 @@ REPLACE_OR_CREATE:propose_un_condemnation = {
 			remove_variable = un_voted_on_motion
 		}
 		every_country = {
-			trigger_event = { id = un_events.102 days = 7 }
+			trigger_event = { id = un_events.101 days = 7 }
 		}
 		trigger_event = { id = un_events.202 days = 35 }
 	}

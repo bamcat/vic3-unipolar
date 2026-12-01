@@ -58,7 +58,6 @@ on_yearly_events = {
 		20 = technology_events.20
 		20 = technology_events.30
 		20 = technology_events.40
-		20 = technology_events.50
 
 		10 = industrial_accident_events.1
 		5 = industrial_accident_events.2
@@ -369,7 +368,7 @@ on_memento_mori = {
 				if = {
 					limit = {
 						any_scope_character = {
-							has_role = agitator
+							has_role_of_type = agitator
 							is_immortal = no
 							NOT = { has_variable = memento_mori_immunity }
 						}
@@ -379,7 +378,7 @@ on_memento_mori = {
 						1 = {
 							random_scope_character = {
 								limit = {
-									has_role = agitator
+									has_role_of_type = agitator
 									is_immortal = no
 									NOT = { has_variable = memento_mori_immunity }
 								}
@@ -396,7 +395,7 @@ on_memento_mori = {
 				if = {
 					limit = {
 						any_scope_character = {
-							has_role = executive
+							has_role_of_type = executive
 							is_historical = no
 							is_immortal = no
 							NOT = { has_variable = memento_mori_immunity }
@@ -407,7 +406,7 @@ on_memento_mori = {
 						1 = {
 							random_scope_character = {
 								limit = {
-									has_role = executive
+									has_role_of_type = executive
 									is_historical = no
 									is_immortal = no
 									NOT = { has_variable = memento_mori_immunity }

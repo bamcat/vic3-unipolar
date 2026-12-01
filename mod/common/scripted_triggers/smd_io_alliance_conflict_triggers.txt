@@ -1,6 +1,6 @@
 smd_io_no_alliance_conflict = {
-	custom_description = {
-		text = smd_io_no_alliance_conflict
+	custom_tooltip = {
+		text = smd_io_no_alliance_conflict_tt
 		NOT = {
 			AND = {
 				is_target_in_global_variable_list = { name = io_nato_members target = this }

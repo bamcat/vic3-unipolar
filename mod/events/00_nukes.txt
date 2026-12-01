@@ -1,8 +1,4 @@
-﻿# ============================================================
-# SMD: Nuclear Programme Events
-# events/smd_nuclear_events.txt
-# ============================================================
-
+﻿
 namespace = nuclear_events
 
 nuclear_events.1 = {
@@ -121,6 +117,7 @@ nuclear_events.4 = {
  
 	option = {
 		name = nuclear_events.4.a
+		remove_variable = nuclear_launch_pending
 		change_infamy = 85
 		hidden_effect = {
 			set_variable = {
@@ -160,6 +157,7 @@ nuclear_events.4 = {
  
 			every_in_list = {
 				variable = wmd_target_list_c
+				set_variable = { name = nuclear_last_attacker value = ROOT days = 60 }
 				trigger_event = { id = nuclear_events.5 days = 1 }
 			}
  
@@ -179,6 +177,7 @@ nuclear_events.4 = {
 	option = {
 		name = nuclear_events.4.b
 		default_option = yes
+		remove_variable = nuclear_launch_pending
 		ai_chance = { base = 0 }
 	}
 }
@@ -271,18 +270,13 @@ nuclear_events.5 = {
 					set_variable = { name = nukes value = 0 }
 				}
 
-				random_country = {
-					limit = {
-						any_in_list = {
-							variable = wmd_target_list_c
-							owner = ROOT
-						}
-						has_war_with = ROOT
-					}
+				var:nuclear_last_attacker ?= {
 					save_scope_as = nuclear_attacker
 
-					every_scope_state = {
-						limit = { owner = scope:nuclear_attacker }
+					ordered_scope_state = {
+						order_by = state_population
+						max = smd_nuclear_retaliation_count_sv
+						check_range_bounds = no
 						state_region = {
 							spawn_entity_effect = {
 							 name = "env_nuke_explosion"
@@ -736,24 +730,11 @@ nuclear_events.13 = {
 		has_variable = nuclear_capable
 		has_variable = nukes
 		var:nukes >= 1
-		any_country = {
-			any_in_list = {
-				variable = wmd_target_list_c
-				owner = ROOT
-			}
-			has_war_with = ROOT
-		}
+		exists = var:nuclear_last_attacker
 	}
 
 	immediate = {
-		random_country = {
-			limit = {
-				any_in_list = {
-					variable = wmd_target_list_c
-					owner = ROOT
-				}
-				has_war_with = ROOT
-			}
+		var:nuclear_last_attacker = {
 			save_scope_as = nuclear_attacker
 		}
 	}
@@ -791,8 +772,10 @@ nuclear_events.13 = {
 			}
 
 			scope:nuclear_attacker = {
-				every_scope_state = {
-					limit = { owner = scope:nuclear_attacker }
+				ordered_scope_state = {
+					order_by = state_population
+					max = smd_nuclear_retaliation_count_sv
+					check_range_bounds = no
 
 					state_region = {
 						spawn_entity_effect = {

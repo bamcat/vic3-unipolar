@@ -176,8 +176,8 @@ outcome = {
 						NOT = {
 							any_scope_character = {
 								OR = {
-									has_role = politician
-									has_role = agitator
+									has_role_of_type = politician
+									has_role_of_type = agitator
 								}
 								OR = {
 									has_ideology = ideology:ideology_liberal_leader
@@ -290,7 +290,7 @@ outcome = {
 											has_ideology = ideology:ideology_liberal_leader
 											has_ideology = ideology:ideology_progressive_leader
 										}
-										has_role = agitator
+										has_role_of_type = agitator
 									}
 								}
 							}

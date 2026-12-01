@@ -39,6 +39,7 @@ REPLACE_OR_CREATE:military_tank_light_generic_diorama_entity = {
 
 	trigger = {
 		scope:combat_unit_type = unit_type:combat_unit_type_armored_infantry
+		scope:country = { NOT = { smd_uses_t72 = yes } }
 	}
 }
 

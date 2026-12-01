@@ -5,7 +5,7 @@
 
 smd_oa_nuclear_monthly_pulse_country = {
 	effect = {
-		every_country = {
+		if = {
 			limit = {
 				is_at_war = yes
 				OR = {

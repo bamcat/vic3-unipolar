@@ -30,9 +30,12 @@
         ship_visibility_add = 100
         ship_detection_add = 50
         ship_blockade_strength_add = 500
-		
+
         ship_battle_against_ship_type_submarine_accuracy_mult = -0.8
+        ship_battle_against_ship_type_nuclear_submarine_accuracy_mult = -0.8
         ship_battle_against_ship_type_destroyer_accuracy_mult = -0.6
+        ship_battle_against_ship_type_stealth_destroyer_accuracy_mult = -0.6
+        ship_battle_against_ship_type_littoral_combat_ship_accuracy_mult = -0.5
     }
 
     construction_goods = {
@@ -122,24 +125,28 @@ REPLACE_OR_CREATE:ship_type_aircraft_carrier = {
         ship_crew_max_add = 600
         ship_movement_speed_add = 5
         ship_supply_capacity_add = 75
-        ship_hull_damage_add = 112
-        ship_crew_damage_add = 15
+        ship_hull_damage_add = 150
+        ship_crew_damage_add = 40
         ship_armor_add = 93
         ship_critical_hit_chance_add = 0.3
         ship_critical_hit_multiplier_add = 2.5
-        ship_vulnerability_add = 100
+        ship_vulnerability_add = 70
         ship_screening_add = 10
         ship_readiness_gain_add = 10
         ship_accuracy_add = 30
         ship_visibility_add = 100
         ship_detection_add = 300
         ship_blockade_strength_add = 300
+
+        ship_battle_against_ship_type_battleship_hull_damage_mult = 0.5
+        ship_battle_against_ship_type_submarine_accuracy_mult = 0.5
+        ship_battle_against_ship_type_nuclear_submarine_accuracy_mult = 0.5
     }
 
     construction_goods = {
-        goods_input_steel_add = 1950
-        goods_input_iron_add = 650
-        goods_input_engines_add = 650
+        goods_input_steel_add = 1540
+        goods_input_iron_add = 560
+        goods_input_engines_add = 560
     }
 
     materiel_goods = {
@@ -150,9 +157,6 @@ REPLACE_OR_CREATE:ship_type_aircraft_carrier = {
         goods_input_steel_add = 0.1
     }
 
-    unlocking_technologies = {
-        carrier_tech
-    }
 
     icon = "gfx/interface/icons/ships/ship_category/ship_group_capital_ships.dds"
     profile_texture = "gfx/interface/icons/ships/ship_types/smd/silhouette_aircraft_carrier.dds"
@@ -209,30 +213,34 @@ ship_type_supercarrier = {
 
     modifier = {
 
-        ship_power_projection_add = 465
+        ship_power_projection_add = 520
         ship_construction_progress_max_add = 25
-        ship_hit_points_max_add = 2200
+        ship_hit_points_max_add = 3000
         ship_crew_max_add = 1000
         ship_movement_speed_add = 5
         ship_supply_capacity_add = 100
-        ship_hull_damage_add = 112
-        ship_crew_damage_add = 15
+        ship_hull_damage_add = 190
+        ship_crew_damage_add = 50
         ship_armor_add = 125
         ship_critical_hit_chance_add = 0.3
         ship_critical_hit_multiplier_add = 2.5
-        ship_vulnerability_add = 100
+        ship_vulnerability_add = 80
         ship_screening_add = 10
-        ship_readiness_gain_add = 10
+        ship_readiness_gain_add = 15
         ship_accuracy_add = 30
         ship_visibility_add = 100
         ship_detection_add = 600
         ship_blockade_strength_add = 300
+
+        ship_battle_against_ship_type_battleship_hull_damage_mult = 0.5
+        ship_battle_against_ship_type_submarine_accuracy_mult = 0.5
+        ship_battle_against_ship_type_nuclear_submarine_accuracy_mult = 0.5
     }
 
     construction_goods = {
-        goods_input_steel_add = 1950
-        goods_input_iron_add = 650
-        goods_input_engines_add = 650
+        goods_input_steel_add = 2600
+        goods_input_iron_add = 900
+        goods_input_engines_add = 900
     }
 
     materiel_goods = {
@@ -371,16 +379,16 @@ REPLACE_OR_CREATE:ship_type_frigate = {
         ship_power_projection_add = 220
         ship_construction_progress_max_add = 25
         ship_hit_points_max_add = 1800
-        ship_crew_max_add = 800
+        ship_crew_max_add = 750
         ship_movement_speed_add = 5
         ship_supply_capacity_add = 50
-        ship_hull_damage_add = 76
+        ship_hull_damage_add = 95
         ship_crew_damage_add = 20
         ship_armor_add = 63
         ship_critical_hit_chance_add = 0.2
         ship_critical_hit_multiplier_add = 1.75
-        ship_vulnerability_add = 60
-        ship_screening_add = 35
+        ship_vulnerability_add = 9
+        ship_screening_add = 105
         ship_readiness_gain_add = 10
         ship_accuracy_add = 10
         ship_visibility_add = 10
@@ -388,11 +396,14 @@ REPLACE_OR_CREATE:ship_type_frigate = {
         ship_blockade_strength_add = 60
         ship_carrying_capacity_add = 0.15
         ship_marine_capacity_add = 0.075
+
+        ship_battle_against_ship_type_submarine_accuracy_mult = 0.5
+        ship_battle_against_ship_type_nuclear_submarine_accuracy_mult = 0.5
     }
 
     construction_goods = {
-        goods_input_steel_add = 1300
-        goods_input_engines_add = 650
+        goods_input_steel_add = 810
+        goods_input_engines_add = 410
     }
 
     materiel_goods = {
@@ -467,13 +478,13 @@ REPLACE_OR_CREATE:ship_type_armored_cruiser = {
         ship_crew_max_add = 700
         ship_movement_speed_add = 4.5
         ship_supply_capacity_add = 60
-        ship_hull_damage_add = 91
-        ship_crew_damage_add = 25
+        ship_hull_damage_add = 115
+        ship_crew_damage_add = 30
         ship_armor_add = 75
         ship_critical_hit_chance_add = 0.2
         ship_critical_hit_multiplier_add = 2.0
-        ship_vulnerability_add = 10
-        ship_screening_add = 45
+        ship_vulnerability_add = 4
+        ship_screening_add = 140
         ship_readiness_gain_add = 10
         ship_accuracy_add = 10
         ship_visibility_add = 10
@@ -481,11 +492,14 @@ REPLACE_OR_CREATE:ship_type_armored_cruiser = {
         ship_blockade_strength_add = 80
         ship_carrying_capacity_add = 0.3
         ship_marine_capacity_add = 0.15
+
+        ship_battle_against_ship_type_submarine_accuracy_mult = 0.5
+        ship_battle_against_ship_type_nuclear_submarine_accuracy_mult = 0.5
     }
 
     construction_goods = {
-        goods_input_steel_add = 1709
-        goods_input_engines_add = 569
+        goods_input_steel_add = 1060
+        goods_input_engines_add = 350
     }
 
     materiel_goods = {
@@ -551,13 +565,13 @@ REPLACE_OR_CREATE:ship_type_light_cruiser = {
         ship_crew_max_add = 500
         ship_movement_speed_add = 5
         ship_supply_capacity_add = 65
-        ship_hull_damage_add = 102
-        ship_crew_damage_add = 25
+        ship_hull_damage_add = 115
+        ship_crew_damage_add = 35
         ship_armor_add = 85
         ship_critical_hit_chance_add = 0.2
         ship_critical_hit_multiplier_add = 2
-        ship_vulnerability_add = 10
-        ship_screening_add = 50
+        ship_vulnerability_add = 4
+        ship_screening_add = 150
         ship_readiness_gain_add = 10
         ship_accuracy_add = 10
         ship_visibility_add = 15
@@ -565,11 +579,14 @@ REPLACE_OR_CREATE:ship_type_light_cruiser = {
         ship_blockade_strength_add = 100
         ship_carrying_capacity_add = 0.3
         ship_marine_capacity_add = 0.15
+
+        ship_battle_against_ship_type_submarine_accuracy_mult = 0.5
+        ship_battle_against_ship_type_nuclear_submarine_accuracy_mult = 0.5
     }
 
     construction_goods = {
-        goods_input_steel_add = 1645
-        goods_input_engines_add = 822
+        goods_input_steel_add = 1020
+        goods_input_engines_add = 510
     }
 
     materiel_goods = {
@@ -630,23 +647,25 @@ REPLACE_OR_CREATE:ship_type_submarine = {
         ship_crew_max_add = 200
         ship_movement_speed_add = 3
         ship_supply_capacity_add = 9
-        ship_hull_damage_add = 50
-        ship_crew_damage_add = 20
+        ship_hull_damage_add = 65
+        ship_crew_damage_add = 30
         ship_armor_add = 10
         ship_critical_hit_chance_add = 0.3
         ship_critical_hit_multiplier_add = 2.5
-        ship_vulnerability_add = 5
+        ship_vulnerability_add = 4
         ship_screening_add = 5
         ship_readiness_gain_add = 10
         ship_accuracy_add = 20
         ship_visibility_add = 5
         ship_detection_add = 20
         ship_blockade_strength_add = 25
+
+        ship_battle_against_ship_type_battleship_hull_damage_mult = 1
     }
 
     construction_goods = {
-        goods_input_steel_add = 1658
-        goods_input_engines_add = 553
+        goods_input_steel_add = 1020
+        goods_input_engines_add = 340
     }
 
     materiel_goods = {
@@ -697,27 +716,32 @@ ship_type_nuclear_submarine = {
 
         ship_power_projection_add = 110
         ship_construction_progress_max_add = 25
-        ship_hit_points_max_add = 2500
-        ship_crew_max_add = 200
-        ship_movement_speed_add = 3
-        ship_supply_capacity_add = 9
-        ship_hull_damage_add = 50
-        ship_crew_damage_add = 20
-        ship_armor_add = 10
-        ship_critical_hit_chance_add = 0.3
+        ship_hit_points_max_add = 3000
+        ship_crew_max_add = 220
+        ship_movement_speed_add = 6
+        ship_supply_capacity_add = 30
+        ship_hull_damage_add = 85
+        ship_crew_damage_add = 40
+        ship_armor_add = 15
+        ship_critical_hit_chance_add = 0.35
         ship_critical_hit_multiplier_add = 2.5
-        ship_vulnerability_add = 5
+        ship_vulnerability_add = 4
         ship_screening_add = 5
-        ship_readiness_gain_add = 10
-        ship_accuracy_add = 20
-        ship_visibility_add = 5
+        ship_readiness_gain_add = 15
+        ship_accuracy_add = 25
+        ship_visibility_add = 3
         ship_detection_add = 20
         ship_blockade_strength_add = 25
+
+        ship_battle_against_ship_type_battleship_hull_damage_mult = 1
+        ship_battle_against_ship_type_aircraft_carrier_hull_damage_mult = 0.5
+        ship_battle_against_ship_type_supercarrier_hull_damage_mult = 0.5
+        ship_battle_against_ship_type_helicopter_carrier_hull_damage_mult = 0.5
     }
 
     construction_goods = {
-        goods_input_steel_add = 1658
-        goods_input_engines_add = 553
+        goods_input_steel_add = 1700
+        goods_input_engines_add = 600
     }
 
     materiel_goods = {
@@ -771,14 +795,14 @@ REPLACE_OR_CREATE:ship_type_destroyer = {
         ship_construction_progress_max_add = 25
         ship_hit_points_max_add = 2500
         ship_crew_max_add = 200
-        ship_movement_speed_add = 4
+        ship_movement_speed_add = 10
         ship_supply_capacity_add = 40
-        ship_hull_damage_add = 50
-        ship_crew_damage_add = 20
+        ship_hull_damage_add = 65
+        ship_crew_damage_add = 30
         ship_armor_add = 25
         ship_critical_hit_chance_add = 0.25
         ship_critical_hit_multiplier_add = 2.5
-        ship_vulnerability_add = 50
+        ship_vulnerability_add = 28
         ship_screening_add = 150
         ship_readiness_gain_add = 10
         ship_accuracy_add = 20
@@ -788,12 +812,15 @@ REPLACE_OR_CREATE:ship_type_destroyer = {
         ship_carrying_capacity_add = 0.15
         ship_marine_capacity_add = 0.075
 
+        ship_battle_against_ship_type_battleship_hull_damage_mult = 1
+        ship_battle_against_ship_type_submarine_accuracy_mult = 1
+        ship_battle_against_ship_type_nuclear_submarine_accuracy_mult = 1
     }
 
     construction_goods = {
-        goods_input_steel_add = 1300
-        goods_input_iron_add = 650
-        goods_input_engines_add = 650
+        goods_input_steel_add = 800
+        goods_input_iron_add = 400
+        goods_input_engines_add = 400
     }
 
     materiel_goods = {
@@ -851,28 +878,32 @@ ship_type_littoral_combat_ship = {
         ship_power_projection_add = 145
         ship_construction_progress_max_add = 25
         ship_hit_points_max_add = 1800
-        ship_crew_max_add = 800
-        ship_movement_speed_add = 5
+        ship_crew_max_add = 300
+        ship_movement_speed_add = 12
         ship_supply_capacity_add = 50
-        ship_hull_damage_add = 80
-        ship_crew_damage_add = 20
-        ship_armor_add = 30
-        ship_critical_hit_chance_add = 0.2
+        ship_hull_damage_add = 85
+        ship_crew_damage_add = 25
+        ship_armor_add = 35
+        ship_critical_hit_chance_add = 0.25
         ship_critical_hit_multiplier_add = 1.75
-        ship_vulnerability_add = 60
-        ship_screening_add = 35
-        ship_readiness_gain_add = 10
-        ship_accuracy_add = 10
-        ship_visibility_add = 10
+        ship_vulnerability_add = 15
+        ship_screening_add = 90
+        ship_readiness_gain_add = 15
+        ship_accuracy_add = 15
+        ship_visibility_add = 8
         ship_detection_add = 30
         ship_blockade_strength_add = 60
         ship_carrying_capacity_add = 0.15
         ship_marine_capacity_add = 0.075
+
+        ship_battle_against_ship_type_battleship_hull_damage_mult = 0.5
+        ship_battle_against_ship_type_submarine_accuracy_mult = 0.5
+        ship_battle_against_ship_type_nuclear_submarine_accuracy_mult = 0.5
     }
 
     construction_goods = {
-        goods_input_steel_add = 1300
-        goods_input_engines_add = 650
+        goods_input_steel_add = 700
+        goods_input_engines_add = 350
     }
 
     materiel_goods = {
@@ -968,35 +999,40 @@ ship_type_helicopter_carrier = {
 
     can_be_flagship = yes
 
-    combat_power_multiplier = 3.0
+    combat_power_multiplier = 1.5
 
     modifier = {
 
         ship_power_projection_add = 175
         ship_construction_progress_max_add = 25
-        ship_hit_points_max_add = 1400
-        ship_crew_max_add = 150
-        ship_movement_speed_add = 10
+        ship_hit_points_max_add = 2200
+        ship_crew_max_add = 400
+        ship_movement_speed_add = 6
         ship_supply_capacity_add = 750
         ship_hull_damage_add = 65
-        ship_crew_damage_add = 15
-        ship_armor_add = 90
+        ship_crew_damage_add = 25
+        ship_armor_add = 60
         ship_critical_hit_chance_add = 0.3
         ship_critical_hit_multiplier_add = 2.5
-        ship_vulnerability_add = 100
+        ship_vulnerability_add = 30
         ship_screening_add = 200
         ship_readiness_gain_add = 10
         ship_accuracy_add = 30
         ship_visibility_add = 100
         ship_detection_add = 500
-		 ship_battle_against_ship_type_submarine_accuracy_mult = 0.35
         ship_blockade_strength_add = 300
+        ship_marine_capacity_add = 1
+
+        ship_battle_against_ship_type_submarine_hull_damage_mult = 1
+        ship_battle_against_ship_type_nuclear_submarine_hull_damage_mult = 1
+        ship_battle_against_ship_type_submarine_accuracy_mult = 1
+        ship_battle_against_ship_type_nuclear_submarine_accuracy_mult = 1
     }
 
     construction_goods = {
-        goods_input_steel_add = 1950
-        goods_input_iron_add = 650
-        goods_input_engines_add = 650
+        goods_input_steel_add = 1100
+        goods_input_iron_add = 400
+        goods_input_engines_add = 400
     }
 
     materiel_goods = {
@@ -1061,16 +1097,16 @@ ship_type_stealth_destroyer = {
     modifier = {
         ship_power_projection_add = 230
         ship_construction_progress_max_add = 25
-        ship_hit_points_max_add = 2500
-        ship_crew_max_add = 200
-        ship_movement_speed_add = 4
+        ship_hit_points_max_add = 2700
+        ship_crew_max_add = 220
+        ship_movement_speed_add = 10
         ship_supply_capacity_add = 40
-        ship_hull_damage_add = 50
-        ship_crew_damage_add = 20
-        ship_armor_add = 25
-        ship_critical_hit_chance_add = 0.25
+        ship_hull_damage_add = 80
+        ship_crew_damage_add = 35
+        ship_armor_add = 30
+        ship_critical_hit_chance_add = 0.3
         ship_critical_hit_multiplier_add = 2.5
-        ship_vulnerability_add = 50
+        ship_vulnerability_add = 20
         ship_screening_add = 200
         ship_readiness_gain_add = 15
         ship_accuracy_add = 20
@@ -1080,12 +1116,15 @@ ship_type_stealth_destroyer = {
         ship_carrying_capacity_add = 0.15
         ship_marine_capacity_add = 0.075
 
+        ship_battle_against_ship_type_battleship_hull_damage_mult = 1
+        ship_battle_against_ship_type_submarine_accuracy_mult = 1
+        ship_battle_against_ship_type_nuclear_submarine_accuracy_mult = 1
     }
 
     construction_goods = {
-        goods_input_steel_add = 1650
-        goods_input_iron_add = 1000
-        goods_input_engines_add = 650
+        goods_input_steel_add = 1050
+        goods_input_iron_add = 525
+        goods_input_engines_add = 525
     }
 
     materiel_goods = {

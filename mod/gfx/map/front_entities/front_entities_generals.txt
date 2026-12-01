@@ -39,7 +39,14 @@ REPLACE_OR_CREATE:military_infantry_european_general_diorama_entity = {
 	
 	trigger = {
 		scope:culture ?= {
-			has_culture_graphics = european
+			OR = {
+				has_culture_graphics = european
+				has_culture_graphics = french
+				has_culture_graphics = brazilian
+				has_culture_graphics = balkan
+				has_culture_graphics = decentralised_americas
+				has_culture_graphics = polynesian
+			}
 		}
 	}
 }
@@ -73,9 +80,11 @@ REPLACE_OR_CREATE:military_infantry_arabic_general_diorama_entity = {
 	
 	trigger = {
 		scope:culture ?= {
-			has_culture_graphics = arabic
+			OR = {
+				has_culture_graphics = arabic
+				has_culture_graphics = mideast_indian
+			}
 		}
-		scope:combat_unit_type ?= unit_type:combat_unit_type_irregular_infantry
 	}
 }
 
@@ -93,7 +102,6 @@ REPLACE_OR_CREATE:military_infantry_eastasian_general_diorama_entity = {
 		scope:culture ?= {
 			has_culture_graphics = east_asian
 		}
-		scope:combat_unit_type ?= unit_type:combat_unit_type_irregular_infantry
 	}
 }
 
@@ -111,6 +119,5 @@ REPLACE_OR_CREATE:military_infantry_southasian_general_diorama_entity = {
 		scope:culture ?= {
 			has_culture_graphics = south_asian
 		}
-		scope:combat_unit_type ?= unit_type:combat_unit_type_irregular_infantry
 	}
 }

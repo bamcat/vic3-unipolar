@@ -149,24 +149,25 @@ REPLACE_OR_CREATE:PLC = {
 		STATE_WEST_PRUSSIA
 	}
 
-	required_states_fraction = 1
+	required_states_fraction = 1.0
 	
 	ai_will_do = { always = yes }
 }
 
-REPLACE_OR_CREATE:KOR = {
-	states = {
-		STATE_YANGHO
-		STATE_SARIWON
-		STATE_PYONGYANG
-		STATE_BUSAN
-		STATE_SEOUL
-	}
-
-	required_states_fraction = 1
-	
-	ai_will_do = { always = yes }
-}
+#REPLACE_OR_CREATE:KOR = {
+#
+#	states = {
+#		STATE_YANGHO
+#		STATE_SARIWON
+#		STATE_PYONGYANG
+#		STATE_BUSAN
+#		STATE_SEOUL
+#	}
+#
+#	required_states_fraction = 1
+#	
+#	ai_will_do = { always = yes }
+#}
 
 REPLACE_OR_CREATE:PRU = {
 	states = { 

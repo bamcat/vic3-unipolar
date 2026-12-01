@@ -58,21 +58,36 @@ io_ai_request_join_nato = {
 	}
 
 	ai_chance = {
-		base = 1
-		modifier = {
-			trigger = {
-				OR = {
-					has_attitude = { who = c:USA attitude = attitude_friendly }
-					has_attitude = { who = c:USA attitude = attitude_amicable }
-					has_attitude = { who = c:USA attitude = attitude_cooperative }
-				}
-			}
-			add = 4
+		value = 1
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:USA } }
+			add = 6
 		}
-		modifier = {
-			trigger = { legitimacy > 60 }
+		if = {
+			limit = { smd_ai_attitude_hostile_to = { WHO = c:RUS } }
+			add = 5
+		}
+		if = {
+			limit = { smd_ai_attitude_wary_of = { WHO = c:RUS } }
+			add = 3
+		}
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:RUS } }
+			add = -6
+		}
+		if = {
+			limit = { is_target_in_global_variable_list = { name = io_eu_members target = this } }
+			add = 3
+		}
+		if = {
+			limit = { legitimacy > 60 }
 			add = 2
 		}
+		if = {
+			limit = { is_at_war = yes }
+			add = -3
+		}
+		min = 0
 	}
 
 	cooldown = { days = 365 }
@@ -107,15 +122,28 @@ io_ai_request_join_g7 = {
 	}
 
 	ai_chance = {
-		base = 1
-		modifier = {
-			trigger = { prestige > 100 }
+		value = 0.5
+		if = {
+			limit = { country_rank = rank_value:great_power }
+			add = 4
+		}
+		if = {
+			limit = { global_country_ranking <= 8 }
+			add = 4
+		}
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:USA } }
+			add = 3
+		}
+		if = {
+			limit = { legitimacy > 60 }
 			add = 2
 		}
-		modifier = {
-			trigger = { legitimacy > 60 }
-			add = 2
+		if = {
+			limit = { smd_ai_attitude_hostile_to = { WHO = c:USA } }
+			add = -6
 		}
+		min = 0
 	}
 
 	cooldown = { days = 1095 }
@@ -143,11 +171,20 @@ io_ai_request_join_opec = {
 	}
 
 	ai_chance = {
-		base = 2
-		modifier = {
-			trigger = { any_scope_state = { has_building = building_oil_rig } }
+		value = 1
+		if = {
+			limit = { any_scope_state = { any_scope_building = { is_building_type = building_oil_rig level >= 5 } } }
 			add = 6
 		}
+		if = {
+			limit = { capital = { is_in_geographic_region = geographic_region_middle_east } }
+			add = 4
+		}
+		if = {
+			limit = { any_primary_culture = { has_discrimination_trait = language_arabic } }
+			add = 2
+		}
+		min = 0
 	}
 
 	cooldown = { days = 730 }
@@ -180,15 +217,32 @@ io_ai_request_join_eec = {
 	}
 
 	ai_chance = {
-		base = 2
-		modifier = {
-			trigger = { io_meets_eec_accession_criteria = yes }
+		value = 2
+		if = {
+			limit = { io_meets_eec_accession_criteria = yes }
 			add = 10
 		}
-		modifier = {
-			trigger = { legitimacy > 60 }
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:GER } }
+			add = 3
+		}
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:FRA } }
+			add = 3
+		}
+		if = {
+			limit = { is_target_in_global_variable_list = { name = io_nato_members target = this } }
 			add = 2
 		}
+		if = {
+			limit = { legitimacy > 60 }
+			add = 2
+		}
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:RUS } }
+			add = -4
+		}
+		min = 0
 	}
 
 	cooldown = { days = 1095 }
@@ -221,15 +275,32 @@ io_ai_request_join_eu = {
 	}
 
 	ai_chance = {
-		base = 2
-		modifier = {
-			trigger = { io_meets_eu_accession_criteria = yes }
+		value = 2
+		if = {
+			limit = { io_meets_eu_accession_criteria = yes }
 			add = 12
 		}
-		modifier = {
-			trigger = { legitimacy > 60 }
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:GER } }
+			add = 3
+		}
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:FRA } }
+			add = 3
+		}
+		if = {
+			limit = { is_target_in_global_variable_list = { name = io_nato_members target = this } }
 			add = 2
 		}
+		if = {
+			limit = { legitimacy > 60 }
+			add = 2
+		}
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:RUS } }
+			add = -4
+		}
+		min = 0
 	}
 
 	cooldown = { days = 1095 }
@@ -263,7 +334,24 @@ io_ai_request_join_arab_league = {
 	}
 
 	ai_chance = {
-		base = 2
+		value = 1
+		if = {
+			limit = { any_primary_culture = { has_discrimination_trait = language_arabic } }
+			add = 8
+		}
+		if = {
+			limit = { OR = { country_has_state_religion = rel:sunni country_has_state_religion = rel:shiite country_has_state_religion = rel:ibadi } }
+			add = 3
+		}
+		if = {
+			limit = { capital = { is_in_geographic_region = geographic_region_middle_east } }
+			add = 2
+		}
+		if = {
+			limit = { NOT = { any_primary_culture = { has_discrimination_trait = language_arabic } } }
+			add = -4
+		}
+		min = 0
 	}
 
 	cooldown = { days = 730 }
@@ -291,11 +379,24 @@ io_ai_request_join_imf = {
 	}
 
 	ai_chance = {
-		base = 3
-		modifier = {
-			trigger = { is_country_type = recognized }
-			add = 5
+		value = 3
+		if = {
+			limit = { scaled_debt > 0.3 }
+			add = 4
 		}
+		if = {
+			limit = { is_target_in_global_variable_list = { name = io_un_members target = this } }
+			add = 2
+		}
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:USA } }
+			add = 2
+		}
+		if = {
+			limit = { smd_ai_attitude_hostile_to = { WHO = c:USA } }
+			add = -5
+		}
+		min = 0
 	}
 
 	cooldown = { days = 730 }
@@ -323,7 +424,20 @@ io_ai_request_join_asean = {
 	}
 
 	ai_chance = {
-		base = 3
+		value = 2
+		if = {
+			limit = { is_at_war = no }
+			add = 2
+		}
+		if = {
+			limit = { legitimacy > 60 }
+			add = 2
+		}
+		if = {
+			limit = { smd_ai_attitude_hostile_to = { WHO = c:PRC } }
+			add = 2
+		}
+		min = 0
 	}
 
 	cooldown = { days = 730 }
@@ -351,7 +465,16 @@ io_ai_request_join_saarc = {
 	}
 
 	ai_chance = {
-		base = 3
+		value = 2
+		if = {
+			limit = { is_at_war = no }
+			add = 2
+		}
+		if = {
+			limit = { legitimacy > 60 }
+			add = 1
+		}
+		min = 0
 	}
 
 	cooldown = { days = 730 }
@@ -385,7 +508,32 @@ io_ai_request_join_cis = {
 	}
 
 	ai_chance = {
-		base = 3
+		value = 1
+		if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = c:RUS } }
+			add = 6
+		}
+		if = {
+			limit = { capital = { is_in_geographic_region = geographic_region_central_asia } }
+			add = 3
+		}
+		if = {
+			limit = { any_primary_culture = { this = cu:russian } }
+			add = 3
+		}
+		if = {
+			limit = { smd_ai_attitude_hostile_to = { WHO = c:RUS } }
+			add = -8
+		}
+		if = {
+			limit = { is_target_in_global_variable_list = { name = io_nato_members target = this } }
+			add = -8
+		}
+		if = {
+			limit = { is_target_in_global_variable_list = { name = io_eu_members target = this } }
+			add = -8
+		}
+		min = 0
 	}
 
 	cooldown = { days = 730 }
@@ -413,11 +561,12 @@ io_ai_request_join_who = {
 	}
 
 	ai_chance = {
-		base = 3
-		modifier = {
-			trigger = { is_country_type = recognized }
-			add = 5
+		value = 5
+		if = {
+			limit = { is_target_in_global_variable_list = { name = io_un_members target = this } }
+			add = 3
 		}
+		min = 0
 	}
 
 	cooldown = { days = 730 }

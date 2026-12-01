@@ -1,0 +1,10 @@
+﻿smd_is_nuclear_power = {
+	has_variable = nukes
+	var:nukes >= 1
+}
+
+smd_ai_has_nuclear_rival = {
+	any_rival_country = {
+		smd_is_nuclear_power = yes
+	}
+}

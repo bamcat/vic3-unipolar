@@ -409,6 +409,50 @@ velvet_divorce.15 = {
 		if = {
 			limit = {
 				exists = c:CZC
+				exists = c:EUR
+			}
+			c:CZC = {
+				create_treaty = {
+					name = smd_treaty_name_czechia_eu_transit
+					first_country = c:CZC
+					second_country = c:EUR
+					is_draft = no
+					binding_period = { years = 20 }
+					articles_to_create = {
+						{
+							article = transit_rights
+							source_country = c:EUR
+							target_country = c:CZC
+						}
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				exists = c:SVK
+				exists = c:EUR
+			}
+			c:SVK = {
+				create_treaty = {
+					name = smd_treaty_name_slovakia_eu_transit
+					first_country = c:SVK
+					second_country = c:EUR
+					is_draft = no
+					binding_period = { years = 20 }
+					articles_to_create = {
+						{
+							article = transit_rights
+							source_country = c:EUR
+							target_country = c:SVK
+						}
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				exists = c:CZC
 				c:CZC = { is_player = yes }
 			}
 			c:CZC = {

@@ -49,28 +49,39 @@ mdw_events.2 = {
 	duration = 3
 
 	trigger = {
-		any_scope_character = {
-			is_busy = no
-			is_ruler = no
-			has_role = general
-		}
 	}
 
 	immediate = {
+		if = {
+			limit = {
+				NOT = {
+					any_scope_character = {
+						is_busy = no
+						is_ruler = no
+						has_role_of_type = general
+					}
+				}
+			}
+			create_character = {
+				is_general = yes
+				interest_group = ig_armed_forces
+				ig_leader = no
+			}
+		}
 		random_scope_character = {
-			limit = { is_busy = no is_ruler = no has_role = general }
+			limit = { is_busy = no is_ruler = no has_role_of_type = general }
 			save_scope_as = mdw_commander_1
 		}
 		random_scope_character = {
 			limit = {
-				is_busy = no is_ruler = no has_role = general
+				is_busy = no is_ruler = no has_role_of_type = general
 				NOT = { this = scope:mdw_commander_1 }
 			}
 			save_scope_as = mdw_commander_2
 		}
 		random_scope_character = {
 			limit = {
-				is_busy = no is_ruler = no has_role = general
+				is_busy = no is_ruler = no has_role_of_type = general
 				NOR = {
 					this = scope:mdw_commander_1
 					this = scope:mdw_commander_2

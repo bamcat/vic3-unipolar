@@ -61,6 +61,20 @@ smd_attack_helicopter_diorama_entity = {
 	group = "aerialrecon"
 
 	trigger = {
+		scope:country = { NOT = { smd_is_western = yes } }
+		scope:military_formation = {
+			has_mobilization_option = mobilization_option:mobilization_option_attack_helicopter
+		}
+	}
+}
+
+smd_attack_helicopter_western_diorama_entity = {
+	entity = "smd_blackhawk_entity"
+
+	group = "aerialrecon"
+
+	trigger = {
+		scope:country = { smd_is_western = yes }
 		scope:military_formation = {
 			has_mobilization_option = mobilization_option:mobilization_option_attack_helicopter
 		}
@@ -79,7 +93,12 @@ REPLACE_OR_CREATE:military_support_european_machinegunner_diorama_entity = {
 	trigger = {
 
 		scope:culture = {
-			has_culture_graphics = european
+			OR = {
+				has_culture_graphics = european
+				has_culture_graphics = french
+				has_culture_graphics = brazilian
+				has_culture_graphics = balkan
+			}
 		}
 
 		scope:military_formation = {
@@ -113,7 +132,10 @@ REPLACE_OR_CREATE:military_support_arabic_machinegunner_diorama_entity = {
 	trigger = {
 
 		scope:culture = {
-			has_culture_graphics = arabic
+			OR = {
+				has_culture_graphics = arabic
+				has_culture_graphics = mideast_indian
+			}
 		}
 
 		scope:military_formation = {
@@ -164,7 +186,10 @@ REPLACE_OR_CREATE:military_support_nativeamerican_machinegunner_diorama_entity =
 	trigger = {
 
 		scope:culture = {
-			has_culture_graphics = decentralised_americas
+			OR = {
+				has_culture_graphics = decentralised_americas
+				has_culture_graphics = polynesian
+			}
 		}
 
 		scope:military_formation = {

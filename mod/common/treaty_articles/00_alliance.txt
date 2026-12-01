@@ -36,6 +36,7 @@
 		scope:other_country = {
 			save_temporary_scope_as = target_country
 		}
+		smd_io_no_alliance_conflict = yes
 		custom_tooltip = {
 			text = DIPLO_ACTION_RELATIONS_AMICABLE_OR_GREATER
 			scope:target_country.relations:root >= relations_threshold:amicable
@@ -62,6 +63,12 @@
 	}
 
 	can_ratify = {
+		scope:second_country = {
+			save_temporary_scope_as = target_country
+		}
+		scope:first_country = {
+			smd_io_no_alliance_conflict = yes
+		}
 		custom_tooltip = {
 			text = "alliance_multilateral_alliances_first_country_tt"
 			OR = {

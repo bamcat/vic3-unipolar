@@ -397,6 +397,7 @@ nuclear_targetlist_contract_country = {
 nuclear_can_fire = {
 	scope = country
 	is_shown = {
+		NOT = { has_variable = nuclear_launch_pending }
 		has_variable = nuclear_capable
 		var:nukes >= 1
 		has_variable = nuclear_deployment_percentage
@@ -416,11 +417,13 @@ nuclear_fire_execute = {
 		any_in_list = { variable = wmd_target_list always = yes }
 	}
 	is_valid = {
+		NOT = { has_variable = nuclear_launch_pending }
 		has_variable = nuclear_capable
 		var:nukes >= 1
 		any_in_list = { variable = wmd_target_list always = yes }
 	}
 	effect = {
+		set_variable = { name = nuclear_launch_pending days = 30 }
 		trigger_event = { id = nuclear_events.4 popup = yes }
 	}
 	ai_is_valid = { always = no }
@@ -1058,7 +1061,7 @@ produce_missiles = {
 	is_shown = { always = yes }
 	is_valid = {
 		in_default = no
-		country_rank >= rank_value:recognized
+		is_country_type = recognized
 	}
 	effect = {
 		smd_missile_produce_salvo = yes
@@ -1077,7 +1080,7 @@ missile_queue_add = {
 	is_shown = { always = yes }
 	is_valid = {
 		in_default = no
-		country_rank >= rank_value:recognized
+		is_country_type = recognized
 	}
 	effect = {
 		if = {

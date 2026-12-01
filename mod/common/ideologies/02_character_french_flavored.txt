@@ -67,7 +67,7 @@
 	}
 
 	non_interest_group_leader_trigger = {
-		NOT = { has_role = agitator }
+		NOT = { has_role_of_type = agitator }
 		ideology_orleanist_valid_trigger = yes
 	}
 
@@ -243,7 +243,7 @@ REPLACE_OR_CREATE:ideology_legitimist = {
 	}
 
 	non_interest_group_leader_trigger = {
-		NOT = { has_role = agitator }
+		NOT = { has_role_of_type = agitator }
 		ideology_legitimist_valid_trigger = yes
 	}
 
@@ -390,7 +390,7 @@ REPLACE_OR_CREATE:ideology_bonapartist = {
 	}
 
 	non_interest_group_leader_trigger = {
-		NOT = { has_role = agitator }
+		NOT = { has_role_of_type = agitator }
 		ideology_bonapartist_valid_trigger = yes
 	}
 

@@ -2,9 +2,6 @@
 	exists = global_var:un_sanction_target
 	OR = {
 		this = global_var:un_sanction_target
-		has_diplomatic_pact = {
-			who = global_var:un_sanction_target
-			type = alliance
-		}
+		smd_has_alliance_treaty_with = { TARGET = global_var:un_sanction_target }
 	}
 }

@@ -3,7 +3,7 @@
 	desc = "sb_request_peacekeepers_desc"
 
 	visible = {
-		always = yes
+		NOT = { c:EUR ?= this }
 	}
 
 	cooldown = { days = 730 }
@@ -58,6 +58,7 @@ un_propose_motion_button = {
 			NOT = { has_global_variable = un_motion_active }
 		}
 		NOT = { has_variable = cannot_propose_un_motions }
+		NOT = { c:EUR ?= this }
 	}
  
 	possible = {
@@ -94,6 +95,7 @@ un_vote_yay_button = {
 		has_global_variable = un_motion_active
 		NOT = { has_variable = un_voted_on_motion }
 		NOT = { has_global_variable = smd_un_motion_vetoed }
+		NOT = { c:EUR ?= this }
 		NOT = {
 			AND = {
 				is_player = no
@@ -108,17 +110,7 @@ un_vote_yay_button = {
 	}
  
 	ai_chance = {
-		value = 60
-		modifier = {
-			trigger = {
-				OR = {
-					c:USA ?= this
-					c:GBR ?= this
-					c:FRA ?= this
-				}
-			}
-			add = 20
-		}
+		value = smd_un_ai_vote_yay_chance
 	}
  
 	effect = {
@@ -157,6 +149,7 @@ un_vote_nay_button = {
 		has_global_variable = un_motion_active
 		NOT = { has_variable = un_voted_on_motion }
 		NOT = { has_global_variable = smd_un_motion_vetoed }
+		NOT = { c:EUR ?= this }
 		NOT = {
 			AND = {
 				is_player = no
@@ -171,16 +164,7 @@ un_vote_nay_button = {
 	}
  
 	ai_chance = {
-		value = 40
-		modifier = {
-			trigger = {
-				OR = {
-					c:RUS ?= this
-					c:PRC ?= this
-				}
-			}
-			add = 20
-		}
+		value = smd_un_ai_vote_nay_chance
 	}
  
 	effect = {

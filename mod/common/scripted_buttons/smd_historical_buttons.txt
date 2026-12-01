@@ -359,14 +359,7 @@ cartel_button_deploy_general = {
 	}
 
 	possible = {
-		custom_tooltip = {
-			text = cartel_need_general_tt
-			any_scope_character = {
-				is_busy = no
-				is_ruler_of_own_country = no
-				has_role = general
-			}
-		}
+		always = yes
 	}
 
 	effect = {
@@ -416,14 +409,7 @@ mdw_button_deploy_commander = {
 	}
 
 	possible = {
-		custom_tooltip = {
-			text = mdw_need_general_tt
-			any_scope_character = {
-				is_busy = no
-				is_ruler_of_own_country = no
-				has_role = general
-			}
-		}
+		always = yes
 	}
 
 	effect = {

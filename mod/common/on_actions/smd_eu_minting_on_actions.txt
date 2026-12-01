@@ -1,0 +1,28 @@
+﻿on_game_started_after_lobby = {
+	on_actions = { smd_eu_apply_minting }
+}
+
+on_monthly_pulse_country = {
+	on_actions = { smd_eu_apply_minting_monthly }
+}
+
+smd_eu_apply_minting = {
+	effect = {
+		c:EUR ?= {
+			if = {
+				limit = { NOT = { has_modifier = smd_eu_minting } }
+				add_modifier = { name = smd_eu_minting }
+			}
+		}
+	}
+}
+
+smd_eu_apply_minting_monthly = {
+	trigger = {
+		c:EUR ?= this
+		NOT = { has_modifier = smd_eu_minting }
+	}
+	effect = {
+		add_modifier = { name = smd_eu_minting }
+	}
+}

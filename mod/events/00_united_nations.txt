@@ -102,6 +102,7 @@ un_events.100 = {
 	option = {
 		name = un_events.100.a
 		set_global_variable = { name = un_motion_active value = yes }
+		set_global_variable = { name = un_motion_proposer value = ROOT }
 		set_global_variable = { name = un_current_motion_type value = flag:motion_environment }
 		set_global_variable = { name = un_motion_yes_votes value = 0 }
 		set_global_variable = { name = un_motion_no_votes value = 0 }
@@ -119,6 +120,7 @@ un_events.100 = {
 	option = {
 		name = un_events.100.b
 		set_global_variable = { name = un_motion_active value = yes }
+		set_global_variable = { name = un_motion_proposer value = ROOT }
 		set_global_variable = { name = un_current_motion_type value = flag:motion_peace }
 		set_global_variable = { name = un_motion_yes_votes value = 0 }
 		set_global_variable = { name = un_motion_no_votes value = 0 }
@@ -136,6 +138,7 @@ un_events.100 = {
 	option = {
 		name = un_events.100.c
 		set_global_variable = { name = un_motion_active value = yes }
+		set_global_variable = { name = un_motion_proposer value = ROOT }
 		set_global_variable = { name = un_current_motion_type value = flag:motion_economy }
 		set_global_variable = { name = un_motion_yes_votes value = 0 }
 		set_global_variable = { name = un_motion_no_votes value = 0 }
@@ -153,6 +156,7 @@ un_events.100 = {
 	option = {
 		name = un_events.100.e
 		set_global_variable = { name = un_motion_active value = yes }
+		set_global_variable = { name = un_motion_proposer value = ROOT }
 		set_global_variable = { name = un_current_motion_type value = flag:motion_technology }
 		set_global_variable = { name = un_motion_yes_votes value = 0 }
 		set_global_variable = { name = un_motion_no_votes value = 0 }
@@ -219,6 +223,7 @@ un_events.201 = {
 			}
 		}
 		remove_global_variable = un_motion_active
+		remove_global_variable = un_motion_proposer
 		set_global_variable = { name = un_motion_yes_votes value = 0 }
 		set_global_variable = { name = un_motion_no_votes value = 0 }
 	}
@@ -258,13 +263,14 @@ un_events.202 = {
 				every_country = {
 					set_variable = { name = un_last_motion_type value = global_var:un_current_motion_type }
 				}
+				set_global_variable = { name = smd_un_last_punitive_target value = global_var:un_sanction_target }
 				global_var:un_sanction_target = {
 					add_modifier = { name = un_sanctions_target months = 60 }
 					trigger_event = { id = un_events.302 days = 1 }
 				}
 				every_country = {
 					limit = { NOT = { this = global_var:un_sanction_target } }
-					trigger_event = { id = un_events.304 days = 1 }
+					post_notification = smd_un_sanctions_passed
 				}
 			}
 			else_if = {
@@ -275,13 +281,14 @@ un_events.202 = {
 				every_country = {
 					set_variable = { name = un_last_motion_type value = global_var:un_current_motion_type }
 				}
+				set_global_variable = { name = smd_un_last_punitive_target value = global_var:un_sanction_target }
 				global_var:un_sanction_target = {
 					add_modifier = { name = un_condemnation_target months = 60 }
 					trigger_event = { id = un_events.303 days = 1 }
 				}
 				every_country = {
 					limit = { NOT = { this = global_var:un_sanction_target } }
-					trigger_event = { id = un_events.304 days = 1 }
+					post_notification = smd_un_condemnation_passed
 				}
 			}
 		}
@@ -300,6 +307,7 @@ un_events.202 = {
 			}
 		}
 		remove_global_variable = un_motion_active
+		remove_global_variable = un_motion_proposer
 		remove_global_variable = smd_un_motion_vetoed
 		remove_global_variable = un_sanction_target
 		set_global_variable = { name = un_motion_yes_votes value = 0 }
@@ -336,6 +344,8 @@ un_events.1 = {
 			limit = { has_modifier = permanent_unsc_member }
 			trigger_event = { id = un_events.2 }
 		}
+		trigger_event = { id = un_events.3 days = 35 }
+		trigger_event = { id = un_events.4 days = 35 }
 		every_country = {
 		limit = { has_variable = already_got_participation_trophy }
 		remove_variable = already_got_participation_trophy
@@ -350,31 +360,18 @@ un_events.2 = {
 	icon = "gfx/interface/icons/event_icons/event_united_nations.dds"
 	event_image = { video = "africa_diplomats_negotiating" }
 	duration = 1
-	cooldown = { days = normal_modifier_time }
 	option = {
 		name = un_events.2.a
 		default_option = yes
 		custom_tooltip = you_vote_yes
 		change_global_variable = { name = un_peacekeeping_votes add = 1 }
 		change_global_variable = { name = un_peacekeeping_num_votes add = 1 }
-		hidden_effect = { 
-			global_var:peacekeeper_requestor = {
-				trigger_event = { id = un_events.3 days = 35 } 
-				trigger_event = { id = un_events.4 days = 35 }
-				}
-		}
 	}
 	
 	option = {
 		name = un_events.2.b
 		custom_tooltip = you_abstain
 		change_global_variable = { name = un_peacekeeping_num_votes add = 1 }
-		hidden_effect = { 
-			global_var:peacekeeper_requestor = {
-				trigger_event = { id = un_events.3 days = 35 } 
-				trigger_event = { id = un_events.4 days = 35 }
-				}
-		}
 	}
 	
 	option = {
@@ -382,12 +379,6 @@ un_events.2 = {
 		custom_tooltip = you_vote_no
 		change_global_variable = { name = un_peacekeeping_votes add = -1 }
 		change_global_variable = { name = un_peacekeeping_num_votes add = 1 }
-		hidden_effect = { 
-			global_var:peacekeeper_requestor = {
-				trigger_event = { id = un_events.3 days = 35 } 
-				trigger_event = { id = un_events.4 days = 35 }
-				}
-		}
 	}
 	
 	option = {
@@ -395,12 +386,6 @@ un_events.2 = {
 		custom_tooltip = you_veto
 		change_global_variable = { name = un_peacekeeping_votes add = -5 }
 		change_global_variable = { name = un_peacekeeping_num_votes add = 1 }
-		hidden_effect = { 
-			global_var:peacekeeper_requestor = {
-				trigger_event = { id = un_events.3 days = 35 } 
-				trigger_event = { id = un_events.4 days = 35 }
-				}
-		}
 	}
 }
 
@@ -414,7 +399,6 @@ un_events.3 = {
 	
 	trigger = { 
 		global_var:un_peacekeeping_votes >= 2.5
-		global_var:un_peacekeeping_num_votes >= global_var:un_p5_count
 		NOT = { has_variable = already_got_peacekeep }
 	}
 
@@ -446,7 +430,6 @@ un_events.4 = {
 	
 	trigger = {
 		global_var:un_peacekeeping_votes < 2.5
-		global_var:un_peacekeeping_num_votes >= global_var:un_p5_count
 		NOT = { has_variable = already_got_peacekeep }
 	}
 	
@@ -481,7 +464,7 @@ un_events.5 = {
 		any_scope_character = {
 				is_busy = no
 				is_ruler = no
-				has_role = general
+				has_role_of_type = general
 			}
 	}
  
@@ -491,7 +474,7 @@ un_events.5 = {
 			limit = {
 				is_busy = no
 				is_ruler = no
-				has_role = general
+				has_role_of_type = general
 			}
 			save_scope_as = peacekeeper_general_1
 		}
@@ -499,7 +482,7 @@ un_events.5 = {
 			limit = {
 				is_busy = no
 				is_ruler = no
-				has_role = general
+				has_role_of_type = general
 				NOT = { this = scope:peacekeeper_general_1 }
 			}
 			save_scope_as = peacekeeper_general_2
@@ -512,7 +495,7 @@ option = {
 			any_scope_character = {
 				is_busy = no
 				is_ruler = no
-				has_role = general
+				has_role_of_type = general
 			}
 		}
  
@@ -563,18 +546,18 @@ option = {
 		trigger_event = { id = un_events.6 days = 60 }
  
 		ai_chance = {
-			value = 25
+			base = 50
 			modifier = {
 				trigger = {
 					NOT = {
 						any_scope_character = {
 							is_busy = no
 							is_ruler = no
-							has_role = general
+							has_role_of_type = general
 						}
 					}
 				}
-				add = -60
+				factor = 0
 			}
 		}
 	}
@@ -586,7 +569,7 @@ option = {
 			value = -5
 		}
  
-		ai_chance = { value = 75 }
+		ai_chance = { base = 50 }
 	}
 }
  

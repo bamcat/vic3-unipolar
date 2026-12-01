@@ -146,7 +146,6 @@ nuclear_rebuild_enemy_list = {
 			limit = {
 				has_war_with = scope:smd_wmd_owner
 				is_subject = no
-				country_rank >= rank_value:unrecognized
 			}
 			scope:smd_wmd_owner = {
 				add_to_variable_list = {
@@ -320,6 +319,12 @@ conventional_missile_strike = {
 	every_in_list = {
 		variable = conventional_target_list
 		add_devastation = scope:smd_missile_devastation
+		state_region = {
+					spawn_entity_effect = {
+					 name = "env_missile_strike"
+					 duration = 15
+					}
+				}
 		kill_population_percent_in_state = { percent = scope:smd_missile_casualties }
 		if = {
 			limit = { scope:smd_missiles_per_target >= 10 }

@@ -335,7 +335,7 @@ interest_group_leader_trigger = {
 			multiply = 140
 		}
 		if = {
-			limit = { has_role = agitator }
+			limit = { has_role_of_type = agitator }
 			add = 30
 		}
 	

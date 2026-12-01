@@ -1,0 +1,196 @@
+﻿smd_ai_withdraw_npt = {
+	remove_variable = io_treaty_npt_signed
+	remove_modifier = io_treaty_npt_signatory
+	io_treaty_withdrawal_penalty = { T = npt INFAMY = 15 }
+}
+
+smd_ai_npt_review = {
+	if = {
+		limit = {
+			has_variable = io_treaty_npt_signed
+			smd_is_nuclear_power = no
+			smd_ai_has_nuclear_rival = yes
+		}
+		if = {
+			limit = {
+				any_rival_country = {
+					smd_is_nuclear_power = yes
+					has_attitude = {
+						who = root
+						attitude = belligerent
+					}
+				}
+			}
+			smd_ai_withdraw_npt = yes
+		}
+		else_if = {
+			limit = {
+				any_rival_country = {
+					smd_is_nuclear_power = yes
+					OR = {
+						has_attitude = {
+							who = root
+							attitude = domineering
+						}
+						has_attitude = {
+							who = root
+							attitude = antagonistic
+						}
+					}
+				}
+			}
+			random = {
+				chance = 6
+				smd_ai_withdraw_npt = yes
+			}
+		}
+		else_if = {
+			limit = {
+				any_rival_country = {
+					smd_is_nuclear_power = yes
+					OR = {
+						has_attitude = {
+							who = root
+							attitude = wary
+						}
+						has_attitude = {
+							who = root
+							attitude = defiant
+						}
+						has_attitude = {
+							who = root
+							attitude = cautious
+						}
+					}
+				}
+			}
+			random = {
+				chance = 2
+				smd_ai_withdraw_npt = yes
+			}
+		}
+		else = {
+			random = {
+				chance = 1
+				smd_ai_withdraw_npt = yes
+			}
+		}
+	}
+}
+
+smd_ai_nuclear_programme_review = {
+	if = {
+		limit = {
+			NOT = { has_variable = io_treaty_npt_signed }
+			NOT = { has_variable = nuclear_enrichment_active }
+			NOT = { has_variable = nuclear_capable }
+			NOT = { has_variable = nuclear_production_active }
+			country_has_building_type_levels = {
+				target = bt:building_nuclear_plant
+				value >= 3
+			}
+			country_rank >= rank_value:major_power
+			in_default = no
+		}
+		set_variable = nuclear_enrichment_active
+		set_variable = {
+			name = uranium_enrichment_progress
+			value = 0
+		}
+		add_journal_entry = { type = je_uranium_enrichment }
+	}
+	else_if = {
+		limit = {
+			NOT = { has_variable = io_treaty_npt_signed }
+			has_variable = nuclear_capable
+			NOT = { has_variable = nuclear_production_active }
+			in_default = no
+		}
+		if = {
+			limit = {
+				any_scope_state = {
+					is_incorporated = yes
+					has_building = building_nuclear_silo
+				}
+			}
+			set_variable = nuclear_production_active
+			set_variable = {
+				name = nuclear_production_progress
+				value = 0
+			}
+			add_journal_entry = { type = je_nuclear_production }
+		}
+		else_if = {
+			limit = {
+				NOT = { has_variable = smd_ai_silo_ordered }
+				exists = capital
+			}
+			capital = {
+				start_building_construction = building_nuclear_silo
+			}
+			set_variable = {
+				name = smd_ai_silo_ordered
+				months = 24
+			}
+		}
+	}
+}
+
+smd_ai_missile_stockpile = {
+	if = {
+		limit = { NOT = { has_variable = conventional_missiles } }
+		set_variable = {
+			name = conventional_missiles
+			value = 0
+		}
+	}
+	change_variable = {
+		name = conventional_missiles
+		add = 45
+	}
+}
+
+smd_ai_missile_review = {
+	if = {
+		limit = {
+			is_at_war = yes
+			has_variable = conventional_missiles
+			var:conventional_missiles >= 10
+			NOT = { has_variable = missile_cooldown }
+		}
+		nuclear_rebuild_enemy_list = yes
+		clear_variable_list = conventional_target_list
+		clear_variable_list = conventional_target_list_c
+		ordered_in_list = {
+			variable = nuclear_ranged_states_list
+			order_by = gdp
+			max = 3
+			check_range_bounds = no
+			root = {
+				add_to_variable_list = {
+					name = conventional_target_list
+					target = prev
+				}
+			}
+		}
+		if = {
+			limit = {
+				any_in_list = {
+					variable = conventional_target_list
+					always = yes
+				}
+			}
+			set_variable = {
+				name = conv_deployment_percentage
+				value = 10
+			}
+			conventional_missile_strike = yes
+			clear_variable_list = conventional_target_list
+			clear_variable_list = conventional_target_list_c
+			set_variable = {
+				name = missile_cooldown
+				days = 60
+			}
+		}
+	}
+}

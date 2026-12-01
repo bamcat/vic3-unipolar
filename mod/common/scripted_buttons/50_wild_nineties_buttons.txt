@@ -830,6 +830,10 @@ rus_econ_imf_button = {
 	possible = {
 		NOT = { has_modifier = rus_econ_imf }
 		authority >= 50
+		custom_tooltip = {
+			text = smd_rus_imf_requires_membership_tt
+			is_target_in_global_variable_list = { name = io_imf_members target = this }
+		}
 	}
 
 	ai_chance = {

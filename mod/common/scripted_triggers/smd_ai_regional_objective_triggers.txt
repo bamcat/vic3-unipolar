@@ -1,0 +1,24 @@
+﻿smd_aro_is_acquire_states_candidate = {
+	state_region = {
+		NOT = {
+			any_scope_state = { owner = root }
+		}
+	}
+	root = { can_reach_target_state_to_conquer = { TARGET_STATE = prev } }
+	OR = {
+		owner = {
+			OR = {
+				is_country_type = unrecognized
+				is_country_type = decentralized
+			}
+		}
+		has_claim_by = root
+		is_homeland_of_country_cultures = root
+		owner = {
+			has_diplomatic_pact = {
+				who = root
+				type = rivalry
+			}
+		}
+	}
+}

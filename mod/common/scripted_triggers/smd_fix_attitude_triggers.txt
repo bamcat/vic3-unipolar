@@ -1,0 +1,45 @@
+﻿smd_has_alliance_treaty_with = {
+	any_scope_treaty = {
+		binds = $TARGET$
+		any_scope_article = {
+			has_type = alliance
+		}
+	}
+}
+
+smd_ai_attitude_friendly_to = {
+	exists = $WHO$
+	OR = {
+		has_attitude = { who = $WHO$ attitude = genial }
+		has_attitude = { who = $WHO$ attitude = cooperative }
+		has_attitude = { who = $WHO$ attitude = protective }
+		has_attitude = { who = $WHO$ attitude = loyal }
+		has_attitude = { who = $WHO$ attitude = conciliatory }
+	}
+}
+
+smd_ai_attitude_hostile_to = {
+	exists = $WHO$
+	OR = {
+		has_attitude = { who = $WHO$ attitude = antagonistic }
+		has_attitude = { who = $WHO$ attitude = belligerent }
+		has_attitude = { who = $WHO$ attitude = domineering }
+	}
+}
+
+smd_ai_attitude_wary_of = {
+	exists = $WHO$
+	OR = {
+		has_attitude = { who = $WHO$ attitude = wary }
+		has_attitude = { who = $WHO$ attitude = cautious }
+		has_attitude = { who = $WHO$ attitude = defiant }
+	}
+}
+
+smd_un_motion_is_punitive = {
+	exists = global_var:un_sanction_target
+	OR = {
+		global_var:un_current_motion_type ?= flag:motion_sanctions
+		global_var:un_current_motion_type ?= flag:motion_condemnation
+	}
+}

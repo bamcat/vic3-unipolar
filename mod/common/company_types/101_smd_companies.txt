@@ -321,6 +321,10 @@ REPLACE_OR_CREATE:company_openai = {
 	}
  
 	possible = {
+		custom_tooltip = {
+			text = smd_company_requires_ai_tech_tt
+			has_technology_researched = rotary_valve_engine
+		}
 		any_scope_state = {
 			state_region = s:STATE_CALIFORNIA
 			is_incorporated = yes
@@ -365,6 +369,10 @@ REPLACE_OR_CREATE:company_anthropic = {
 	}
  
 	possible = {
+		custom_tooltip = {
+			text = smd_company_requires_ai_tech_tt
+			has_technology_researched = rotary_valve_engine
+		}
 		any_scope_state = {
 			state_region = s:STATE_CALIFORNIA
 			is_incorporated = yes

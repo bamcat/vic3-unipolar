@@ -70,12 +70,12 @@ arab_spring.18 = {
 		if = {
 			limit = {
 				scope:protest_movement ?= {
-					any_supporting_character = { has_role = agitator }
+					any_supporting_character = { has_role_of_type = agitator }
 				}
 			}
 			scope:protest_movement ?= {
 				random_supporting_character = {
-					limit = { has_role = agitator }
+					limit = { has_role_of_type = agitator }
 					save_scope_as = protest_ig_leader
 				}
 			}
@@ -668,8 +668,8 @@ arab_spring.8 = {
 				NOT = {
 					any_scope_character = {
 						OR = {
-							has_role = politician
-							has_role = agitator
+							has_role_of_type = politician
+							has_role_of_type = agitator
 						}
 						OR = {
 							has_ideology = ideology:ideology_liberal_leader

@@ -36,28 +36,28 @@ entity = {
 	default_state = "move"
 
 	state = { name = "idle"
-		event = { time = 0 trigger_once = yes keep_sound = yes sound  = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_idle" } }
+		event = { time = 0 trigger_once = yes keep_sound = no sound  = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_idle" } }
 	}
 
 	state = { name = "move"
-		event = { time = 0 trigger_once = yes keep_sound = yes sound  = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_moving" } }
+		event = { time = 0 trigger_once = yes keep_sound = no sound  = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_moving" } }
 		event = { time = 0 trigger_once = yes keep_sound = no sound = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_moving_start" } }
 	}
 
 	state = { name = "move_local"
-		event = { time = 0 trigger_once = yes keep_sound = yes sound = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_moving_local" } }
+		event = { time = 0 trigger_once = yes keep_sound = no sound = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_moving_local" } }
 		event = { time = 0 trigger_once = yes keep_sound = no sound  = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_moving_start" } }
 	}
 
 	state = { name = "move_ship_viewer"
-		event = { time = 0 trigger_once = yes keep_sound = yes sound = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_moving_ship_viewer" } }
+		event = { time = 0 trigger_once = yes keep_sound = no sound = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_moving_ship_viewer" } }
 	}
 
 	state = { name = "combat"
-		event = { time = 0 trigger_once = yes keep_sound = yes sound  = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_combat" } }
+		event = { time = 0 trigger_once = yes keep_sound = no sound  = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_combat" } }
 	}
 	
 	state = { name = "destroyed"
-		event = { time = 0 trigger_once = yes keep_sound = yes sound  = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_destroyed" } }
+		event = { time = 0 trigger_once = yes keep_sound = no sound  = { soundeffect = "event:/SFX/Animation/vehicles/naval/fleet/cruisers/aircraft_carrier/anm_ship_aircraftcarrier_destroyed" } }
 	}	
 }

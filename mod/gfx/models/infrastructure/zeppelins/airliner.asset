@@ -26,9 +26,8 @@ entity = {
 
     state = {
         name = "moving"
-        next_state = "moving"
-
-        start_event = { sound  = { soundeffect = "event:/SFX/Vehicles/zeppelin" } keep_sound = yes }
+        state_time = 10
+        looping = yes
     }
     scale = 0.14
 }

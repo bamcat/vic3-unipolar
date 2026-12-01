@@ -1,0 +1,54 @@
+﻿smd_un_ai_vote_yay_chance = {
+	value = 50
+	if = {
+		limit = { smd_un_motion_is_punitive = yes }
+		if = {
+			limit = { smd_ai_attitude_hostile_to = { WHO = global_var:un_sanction_target } }
+			add = 40
+		}
+		else_if = {
+			limit = { smd_ai_attitude_wary_of = { WHO = global_var:un_sanction_target } }
+			add = 20
+		}
+		else_if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = global_var:un_sanction_target } }
+			add = -45
+		}
+		if = {
+			limit = { smd_has_alliance_treaty_with = { TARGET = global_var:un_sanction_target } }
+			add = -40
+		}
+		if = {
+			limit = { this = global_var:un_sanction_target }
+			multiply = 0
+		}
+	}
+	else_if = {
+		limit = { exists = global_var:un_motion_proposer }
+		if = {
+			limit = { this = global_var:un_motion_proposer }
+			add = 45
+		}
+		else_if = {
+			limit = { smd_ai_attitude_friendly_to = { WHO = global_var:un_motion_proposer } }
+			add = 25
+		}
+		else_if = {
+			limit = { smd_ai_attitude_hostile_to = { WHO = global_var:un_motion_proposer } }
+			add = -30
+		}
+		else_if = {
+			limit = { smd_ai_attitude_wary_of = { WHO = global_var:un_motion_proposer } }
+			add = -10
+		}
+	}
+	min = 2
+	max = 98
+}
+
+smd_un_ai_vote_nay_chance = {
+	value = 100
+	subtract = smd_un_ai_vote_yay_chance
+	min = 2
+	max = 98
+}

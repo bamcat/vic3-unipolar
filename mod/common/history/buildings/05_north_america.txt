@@ -22256,6 +22256,19 @@
 	s:STATE_CHIHUAHUA={
 		region_state:MEX={
 			create_building={
+				building="building_opium_plantation"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:MEX"
+						levels=4
+						region="STATE_SINALOA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_opium_plantation" "pm_steam_rail_transport" }
+			}
+			create_building={
 				building="building_construction_sector"
 				add_ownership={
 					country={
@@ -23097,6 +23110,19 @@
 	}
 	s:STATE_DURANGO={
 		region_state:MEX={
+			create_building={
+				building="building_opium_plantation"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:MEX"
+						levels=5
+						region="STATE_SINALOA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_opium_plantation" "pm_steam_rail_transport" }
+			}
 			create_building={
 				building="building_arms_industry"
 				add_ownership={
@@ -25279,6 +25305,19 @@
 	s:STATE_GUERRERO={
 		region_state:MEX={
 			create_building={
+				building="building_opium_plantation"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:MEX"
+						levels=8
+						region="STATE_SINALOA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_opium_plantation" "pm_steam_rail_transport" }
+			}
+			create_building={
 				building="building_construction_sector"
 				add_ownership={
 					country={
@@ -25488,6 +25527,19 @@
 	}
 	s:STATE_OAXACA={
 		region_state:MEX={
+			create_building={
+				building="building_opium_plantation"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:MEX"
+						levels=3
+						region="STATE_SINALOA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_opium_plantation" "pm_steam_rail_transport" }
+			}
 			create_building={
 				building="building_construction_sector"
 				add_ownership={
@@ -25781,6 +25833,19 @@
 	}
 	s:STATE_JALISCO={
 		region_state:MEX={
+			create_building={
+				building="building_opium_plantation"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:MEX"
+						levels=3
+						region="STATE_SINALOA"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_opium_plantation" "pm_steam_rail_transport" }
+			}
 			create_building={
 				building="building_construction_sector"
 				add_ownership={

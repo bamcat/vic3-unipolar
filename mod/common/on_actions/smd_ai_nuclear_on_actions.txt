@@ -1,0 +1,33 @@
+﻿smd_oa_ai_nuclear_monthly = {
+	trigger = {
+		is_ai = yes
+	}
+	effect = {
+		smd_ai_npt_review = yes
+		smd_ai_nuclear_programme_review = yes
+		smd_ai_missile_review = yes
+	}
+}
+
+smd_oa_ai_missile_yearly = {
+	trigger = {
+		is_ai = yes
+		in_default = no
+		is_country_type = recognized
+	}
+	effect = {
+		smd_ai_missile_stockpile = yes
+	}
+}
+
+on_monthly_pulse_country = {
+	on_actions = {
+		smd_oa_ai_nuclear_monthly
+	}
+}
+
+on_yearly_pulse_country = {
+	on_actions = {
+		smd_oa_ai_missile_yearly
+	}
+}

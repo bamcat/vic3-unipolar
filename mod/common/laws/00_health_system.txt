@@ -63,6 +63,7 @@ law_private_health_insurance = {
 	progressiveness = 75
 
 	modifier = {
+		interest_group_ig_professionals_pol_str_mult = 0.10
 		country_institution_cost_institution_health_system_mult = -0.4
 		country_institution_health_system_max_investment_add = 2
 	}
@@ -92,6 +93,8 @@ REPLACE_OR_CREATE:law_public_health_insurance = {
 	progressiveness = 100
 
 	modifier = {
+		interest_group_ig_trade_unions_pol_str_mult = 0.05
+		interest_group_ig_professionals_pol_str_mult = 0.05
 		country_institution_health_system_max_investment_add = 2
 	}
 

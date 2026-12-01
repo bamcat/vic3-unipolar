@@ -2500,6 +2500,25 @@ ai_strategy_default = {
 
 			if = {
 				limit = {
+					c:RUS ?= this
+					has_variable = ecumenical_question_var
+					scope:target_state.state_region = {
+						is_homeland = cu:greek
+					}
+					scope:target_country = {
+						NOT = {
+							country_has_state_religion = rel:orthodox
+						}
+					}
+				}
+				add = {
+					value = 50
+					desc = "STATE_VALUE_ECUMENICAL_QUESTION"
+				}
+			}
+
+			if = {
+				limit = {
 					has_journal_entry = je_eastern_question_austria
 					scope:target_state = { state_region = s:STATE_BOSNIA }
 				}
@@ -3406,13 +3425,13 @@ ai_strategy_default = {
 						}
 					}
 
-					value = 50
-
-					add = {
-						value = scope:target_country.gdp
-						divide = 200000
-						max = 50
+					scope:target_country = {
+						every_scope_state = {
+							add = ai_state_value:root
+						}
 					}
+
+					multiply = ai_subject_value_state_value_fraction
 				}
 
 				if = {
@@ -6078,35 +6097,19 @@ ai_strategy_default = {
 	# How many levels of barracks with non-marine units should the AI have
 	# Using this value in other strategies will function additively
 	wanted_army_size = {
-		value = wanted_army_size_script_value # moved to script_values so this can be called outside of AI
-		subtract = wanted_marines_size_script_value
+		value = wanted_army_size_script_value
+		subtract = smd_ai_wanted_infantry_size
 	}
 
 	# How many  levels of barracks with marine units should the AI have
 	# Using this value in other strategies will function additively
 	wanted_marines  = {
-		value = wanted_marines_size_script_value # moved to script_values so this can be called outside of AI
+		value = smd_ai_wanted_infantry_size
 	}
 
 	# Target number of units per marine formation
 	target_marine_formation_size = {
-		value = 5
-
-		add = {
-			value = total_marine_capacity
-			divide = 5
-			max = 5
-		}
-
-		if = {
-			limit = { has_technology_researched = ironclad_tech }
-			add = 5
-		}
-
-		if = {
-			limit = { has_technology_researched = landing_craft }
-			add = 5
-		}
+		value = smd_ai_target_infantry_formation_size
 	}
 
 	# How many levels of naval administration should the AI have
@@ -6133,12 +6136,7 @@ ai_strategy_default = {
 	# root = country
 	ai_ship_category_weights = {
 		ai_ship_category_battle_line = {
-			value = 30
-
-			if = {
-				limit = { has_technology_researched = self_propelled_torpedoes }
-				subtract = 10
-			}
+			value = 20
 
 			if = {
 				limit = { has_law_or_variant = law_type:law_professional_navy }
@@ -6155,8 +6153,7 @@ ai_strategy_default = {
 
 			if = { # Are we in the coastal defense ship era? Swap some capital ships for coastal defense ones under some laws
 				limit = {
-					 has_technology_researched = ironclad_tech
-					 NOT = { has_technology_researched = pre_dreadnought_tech }
+					 has_technology_researched = jeune_ecole
 				}
 
 				if = {
@@ -6175,7 +6172,7 @@ ai_strategy_default = {
 
 			if = { # Are we in the coastal defense ship era?
 				limit = {
-					NOT = { has_technology_researched = pre_dreadnought_tech }
+					has_technology_researched = jeune_ecole
 				}
 
 				if = {
@@ -6189,15 +6186,10 @@ ai_strategy_default = {
 			}
 		}
 		ai_ship_category_screens = {
-			value = 30
-			if = {
-				limit = { has_technology_researched = self_propelled_torpedoes }
-				subtract = 10
-			}
+			value = 20
 
 			if = { # Submarines take some of the cruisers' raiding role
 				limit = {
-					has_technology_researched = submarine
 					OR = {
 						has_law_or_variant = law_type:law_jeune_ecole
 						has_law_or_variant = law_type:law_merchant_navy
@@ -6235,7 +6227,6 @@ ai_strategy_default = {
 
 			if = { # Submarines take some of the torpedo craft weight
 				limit = {
-					has_technology_researched = submarine
 					OR = {
 						has_law_or_variant = law_type:law_jeune_ecole
 						has_law_or_variant = law_type:law_merchant_navy
@@ -6248,7 +6239,6 @@ ai_strategy_default = {
 			value = 0
 			if = {
 				limit = {
-					has_technology_researched = submarine
 					OR = {
 						has_law_or_variant = law_type:law_jeune_ecole
 						has_law_or_variant = law_type:law_merchant_navy
@@ -6273,7 +6263,6 @@ ai_strategy_default = {
 
 			if = { # Carriers
 				limit = {
-					has_technology_researched = carrier_tech
 					has_law_or_variant = law_type:law_professional_navy
 				}
 
@@ -6439,6 +6428,42 @@ ai_strategy_default = {
 				multiply = 0.5
 			}
 		}
+		combat_unit_group_aircraft = {
+			value = 0
+			if = {
+				limit = { has_technology_researched = standing_army }
+				add = 10
+			}
+			if = {
+				limit = { has_technology_researched = line_infantry }
+				add = 5
+			}
+			if = {
+				limit = { has_technology_researched = general_staff }
+				add = 5
+			}
+			if = {
+				limit = { has_technology_researched = modern_nursing }
+				add = 5
+			}
+			if = {
+				limit = { has_technology_researched = military_statistics }
+				add = 5
+			}
+
+			if = {
+				limit = { has_law_or_variant = law_type:law_national_militia }
+				multiply = 0.5
+			}
+			else_if = {
+				limit = { has_law_or_variant = law_type:law_professional_army }
+				multiply = 1.25
+			}
+			else_if = {
+				limit = { has_law_or_variant = law_type:law_peasant_levies }
+				multiply = 0.5
+			}
+		}
 	}
 
 	# How many conscript battalions should the AI aim to have for each regular battalion in a formation?
@@ -6570,8 +6595,6 @@ ai_strategy_default = {
 					has_technology_researched = nco_training
 					has_technology_researched = mobile_armor
 					has_technology_researched = defense_in_depth
-					has_technology_researched = battleship_tech
-					has_technology_researched = carrier_tech
 				}
 			}
 		}

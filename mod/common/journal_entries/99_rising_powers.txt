@@ -58,7 +58,7 @@ outcome = {
 	}
 	is_progressing = {
 		is_subject = no
-		country_rank >= rank_value:recognized
+		is_country_type = recognized
 	}
 
 	weight = 4001

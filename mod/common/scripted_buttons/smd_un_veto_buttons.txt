@@ -3,6 +3,7 @@
 	desc = "smd_un_veto_motion_button_desc"
 
 	visible = {
+		NOT = { c:EUR ?= this }
 		has_modifier = permanent_unsc_member
 		has_global_variable = un_motion_active
 		NOT = { has_global_variable = smd_un_motion_vetoed }
@@ -43,6 +44,7 @@ smd_un_apply_unsc_button = {
 	desc = "smd_un_apply_unsc_button_desc"
 
 	visible = {
+		NOT = { c:EUR ?= this }
 		NOT = { has_modifier = permanent_unsc_member }
 		is_target_in_global_variable_list = { name = io_un_members target = this }
 	}

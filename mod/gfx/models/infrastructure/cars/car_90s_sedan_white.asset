@@ -28,8 +28,6 @@ entity = {
 		animation = "idle_animation"
 		looping = no
 
-		start_event = { sound = { soundeffect = "event:/SFX/Vehicles/car" } keep_sound = yes }
-
 		next_state = "idle"
 	}
 
@@ -38,10 +36,8 @@ entity = {
 		animation = "moving_animation"
 		looping = yes
 
-		start_event = { sound = { soundeffect = "event:/SFX/Vehicles/car" } keep_sound = yes }
-
 		event = { time = 0 node = "locator_wheel_back_02" particle = "vehicles/european_car_effects" trigger_once = yes }
 	}
 
-	scale = 0.16
+	scale = 0.08
 }

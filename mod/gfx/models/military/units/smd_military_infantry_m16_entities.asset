@@ -17,14 +17,12 @@ entity = {
 		animation = "infantry_blunderbuss_idle_01_animation"
 		looping = yes
 		propagate_state = { weapon = "idle" }
-		event = { time = 0.0 keep_sound = no sound = { soundeffect = "event:/SFX/Animation/generic/infantry/anm_infantry_blunderbuss_idle_01_animation" }}
 	}
 
 	state = { name = "walk"
 		animation = "infantry_blunderbuss_walk_01_animation"
 		looping = yes
 		propagate_state = { weapon = "idle" }
-		event = { time = 0.0 keep_sound = no sound = { soundeffect = "event:/SFX/Animation/generic/infantry/anm_infantry_blunderbuss_walk_01_animation" }}
 	}
 
 	state = { name = "victory"
@@ -78,14 +76,12 @@ entity = {
 		animation = "infantry_blunderbuss_idle_01_animation"
 		looping = yes
 		propagate_state = { weapon = "idle" }
-		event = { time = 0.0 keep_sound = no sound = { soundeffect = "event:/SFX/Animation/generic/infantry/anm_infantry_blunderbuss_idle_01_animation" }}
 	}
 
 	state = { name = "walk"
 		animation = "infantry_blunderbuss_walk_01_animation"
 		looping = yes
 		propagate_state = { weapon = "idle" }
-		event = { time = 0.0 keep_sound = no sound = { soundeffect = "event:/SFX/Animation/generic/infantry/anm_infantry_blunderbuss_walk_01_animation" }}
 	}
 
 	state = { name = "victory"

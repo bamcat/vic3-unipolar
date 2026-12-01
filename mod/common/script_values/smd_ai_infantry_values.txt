@@ -1,0 +1,13 @@
+﻿smd_ai_wanted_infantry_size = {
+	value = wanted_army_size_script_value
+	multiply = 0.5
+	min = 1
+}
+
+smd_ai_target_infantry_formation_size = {
+	value = smd_ai_wanted_infantry_size
+	divide = 3
+	add = 10
+	min = 15
+	max = 50
+}
